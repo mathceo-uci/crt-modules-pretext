@@ -3,7 +3,7 @@
 # What This Repo Adds on Top of Stock PreTeXt
 
 This project is ordinary PreTeXt with a set of deliberate overrides, styles, and conventions added on top.
-Everything here is built to work with **PreTeXt CLI 2.49.1**.
+Everything here is built to work with **PreTeXt CLI 2.57.0**.
 A different PreTeXt version may behave differently: some overrides exist to correct specific stock behavior and could become unnecessary, or need adjusting, after an upgrade.
 
 This page lists everything the repo adds or changes on top of stock PreTeXt, one line each, linking to the file that explains it.
@@ -58,6 +58,7 @@ See the files for details. Some notable rules:
 - **`<tabular>` 100% width rule**: allows tables to have a full `width="100%"` instead of shrinking to their content. → [how to use it](conventions.md#tables)
 - **Exercise number runs in** (SW only, `tacoma` override): re-inlines an exercise's number with its first line, which the `tacoma` theme otherwise breaks onto a line of its own.
 - **Front-colophon menu ordering**: CSS reorders the Credits and License page last in the HTML Front Matter menu. → [authors & credits](conventions.md#authors-and-credits)
+- **Caption stays under a figure beside text**: stock PreTeXt puts the caption of a figure or table in a second row of the side-by-side, so beside a tall text panel the caption lands below all the text, far from its image. In a side-by-side that has a text panel, the CSS lays the figure or table panel out as one block, so the caption follows its image. → [version baseline](reference/version-baseline.md)
 
 ## Chapter introduction on the chapter page (`xsl/custom-html-sw.xsl`)
 

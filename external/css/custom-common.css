@@ -73,3 +73,21 @@ span[style*="margin-right:-25em"] {
 .ptx-toc .toc-frontmatter > ul.toc-item-list > .toc-colophon {
   order: 1;
 }
+
+/* A figure beside a text panel: keep the caption under its image.
+
+   PreTeXt lays a side-by-side out as a grid with two rows. A panel that is a
+   figure or a table is split in two: its content goes in the first row and
+   its caption in the second, so the captions of several figures line up. When
+   the panel beside it is text, the first row is as tall as that text, and the
+   caption ends up below all of it, far from its image.
+
+   These rules apply only to a row that has a text panel. In such a row a
+   figure panel is laid out as one block again, so its caption follows its
+   image. A row that holds only figures keeps PreTeXt's aligned captions.
+
+   HTML only. Print never reads CSS. */
+.sbsrow:has(> .sbspanel > .para) > .sbspanel:has(.figure-like, .table-like),
+.sbsrow:has(> .sbspanel > .para) > .sbspanel > :is(.figure-like, .table-like) {
+  display: block;
+}

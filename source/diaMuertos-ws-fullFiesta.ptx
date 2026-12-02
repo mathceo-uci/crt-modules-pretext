@@ -4,7 +4,7 @@
 
   <exercise>
     <!-- <title>Building all the músicos</title> -->
-    <!-- <introduction> -->
+    <introduction>
       <p>At the full fiesta:
         <ul>
           <li><p>All músicos are different</p></li>
@@ -20,27 +20,25 @@
         <row><cell># of Jaranas</cell><cell>2, 1, 0</cell><cell>2, 1, 0</cell></row>
         <row><cell>Gift</cell><cell>bread, chocolate, dalia</cell><cell>br, ch, da</cell></row>
       </tabular>
-    <!-- </introduction> -->
+    </introduction>
     
-    <p>
-    <ol>
-      <li workspace="6cm">
-        <p>We want to build <alert>all</alert> the músicos in the fiesta. What is a good strategy we can use to make sure that (i) we do not forget anyone, and (ii) we do not repeat anyone? Illustrate the process with 1 picture (or more!).</p>
-      </li>
-      <li workspace="2cm">
-        <p>
-        Complete the sentence: <q>I made sure that I built all the músicos and without repeating any of them because . . . </q>
-        </p>
-      </li>
-    </ol>
-    </p>
+    <task workspace="6cm">
+      <p>We want to build <alert>all</alert> the músicos in the fiesta. What is a good strategy we can use to make sure that (i) we do not forget anyone, and (ii) we do not repeat anyone? Illustrate the process with 1 picture (or more!).</p>
+    </task>
+
+    <task workspace="2cm">
+      <p>
+      Complete the sentence: <q>I made sure that I built all the músicos and without repeating any of them because . . . </q>
+      </p>
+    </task>
   </exercise>
 
   <exercise workspace="8cm">
     <!-- <title>How many músicos are at the fiesta?</title> -->
     <statement>
       <p>All the músicos came to the fiesta. How many of them are there?</p>
-      <ol>
+      <p>
+      <ul>
         <li><p>Make your own prediction.</p></li>
         <li><p>Find an effective way of counting them.</p></li>
         <li><p>Explain your method to everyone!</p></li>
@@ -48,7 +46,8 @@
             <line>Bonus: can you generalize?</line> 
             <line>(What if there are more aspects? Or more choices in one aspect?)</line>
           </p></li>
-      </ol>
+      </ul>
+      </p>
     </statement>
   </exercise>
 

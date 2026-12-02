@@ -168,17 +168,17 @@
             <image source="espanglishemos-door-puerta.png" width="60%">
               <shortdescription></shortdescription>
             </image>
-            <paragraphs>              
-              <image source="espanglishemos-exampleEngToSpa.png" width="30%">
-                <shortdescription>(for accessibility)</shortdescription>
-              </image>              
+            <image source="espanglishemos-exampleEngToSpa.png" width="30%">
+              <shortdescription>(for accessibility)</shortdescription>
+            </image>
+            <p>
               <ul>
                 <li><p>Think about a number I can multiply 4 by to get 6. (<m>1.5</m>.)</p></li>
                 <li><p>Divide by 4 (to get 1), then multiply by 6. This gives <m>6/4</m>.</p></li>
                 <li><p>Divide by 2 (to get 2), then multiply by 3 (to get 6). This is the same as (in a single step) <m>3/2</m>.</p></li>
                 <li><p>Look at the tape diagram: the length grows by half, so this is a scaling of <alert>150%</alert>.</p></li>
               </ul>
-            </paragraphs>
+            </p>
           </example>
           
           <paragraphs>

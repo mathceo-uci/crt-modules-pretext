@@ -193,55 +193,39 @@
     </exercise>
 
     <exercise xml:id="ex-cuatroAmigos-puzzle">
-      <statement>
+      <introduction>
         <p>Puzzle time! We are going to use some clues. </p>
-          
-        <ol>
-          <li>
-            <p>Complete these 2 clues with 3 of the kids' names: <alert>You must write each at most once!</alert></p>
+      </introduction>
+
+      <task>
+        <statement>
+          <p>Complete these 2 clues with 3 of the kids' names: <alert>You must write each at most once!</alert>
             <ul>
               <li><p><fillin characters="12"/> and <fillin characters="12"/> both think that dancing is <alert>not</alert> amusing and sports are <alert>not</alert> fun.</p></li>
               <li><p><fillin characters="12"/>'s hobby is either playing video games or playing sports.</p></li>
             </ul>
-          </li>
-          <li>
-            <p>How many possible worlds satisfy both clues? (at the same time!) <fillin characters="8"/></p>
-          </li>
-          <li>
-            <p>Write a <alert>third</alert> clue to help us narrow down to just 1 solution! (You can now repeat a person's name.)</p>
-            <sidebyside widths="30% 68%" margins="0% 0%" valign="middle">
-              <p>Use the table for help!</p>
-              <tabular>
-                <row bottom="medium" header="yes"><cell>Friend</cell><cell>my deductions / possibilities</cell><cell>Hobby is…</cell></row>
-                <row bottom="minor"><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
-                <row bottom="minor"><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
-                <row bottom="minor"><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
-                <row bottom="minor"><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
-              </tabular>
-            </sidebyside>
-            
-           <sidebyside widths="15% 80%" valign="middle">
-              <p>Final clue:</p>
-              <p workspace="2cm"></p>
-            </sidebyside>
-
-          </li>
-        </ol>
-        
-                    
-
-      </statement>
-
-      <solution>
-          <ul>
-            <li><p><alert>Hank</alert> and <alert>Leyla</alert> agree in that they don't enjoy dancing nor playing sports.</p></li>
-            <li><p><alert>Alana</alert>'s hobby is either playing video games or playing sports.</p></li>
-          </ul>
+          </p>
+        </statement>
+        <solution>
+          <p>
+            <ul>
+              <li><p><alert>Hank</alert> and <alert>Leyla</alert> agree in that they don't enjoy dancing nor playing sports.</p></li>
+              <li><p><alert>Alana</alert>'s hobby is either playing video games or playing sports.</p></li>
+            </ul>
+          </p>
           <assemblage component="TODO">
             <title>WARNING puzzle-solution names differ from the activity</title>
             <p>EAJ, 5Aug2026</p>
             <p>The solution (TG p.23) uses the names Alana, Hank, Leyla, and Shawn, but the activity's four friends are Axel, Ben, Cora, and Dana. Reconcile the names — the two solution tables below carry them too.</p>
           </assemblage>
+        </solution>
+      </task>
+
+      <task>
+        <statement>
+          <p>How many possible worlds satisfy both clues? (at the same time!) <fillin characters="8"/></p>
+        </statement>
+        <solution>
           <tabular>
             <row bottom="medium" header="yes">
               <cell>Friend</cell><cell colspan="4">my deductions / possibilities</cell><cell>Hobby is…</cell>
@@ -281,12 +265,37 @@
           </tabular>
 
           <p>Solution: 2 worlds satisfy the clues. They are almost equal, just differing in the choices of Hank and Leyla (between reading and playing video games).</p>
-          <p>A third clue to narrow down to just one world: There are many options, such as:</p>
-          <ul>
-            <li><p>Hank plays video games as his hobby.</p></li>
-            <li><p>One of the girls plays video games as her hobby.</p></li>
-          </ul>
-      </solution>
+        </solution>
+      </task>
+
+      <task>
+        <statement>
+          <p>Write a <alert>third</alert> clue to help us narrow down to just 1 solution! (You can now repeat a person's name.)</p>
+          <sidebyside widths="30% 68%" margins="0% 0%" valign="middle">
+            <p>Use the table for help!</p>
+            <tabular>
+              <row bottom="medium" header="yes"><cell>Friend</cell><cell>my deductions / possibilities</cell><cell>Hobby is…</cell></row>
+              <row bottom="minor"><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+              <row bottom="minor"><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+              <row bottom="minor"><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+              <row bottom="minor"><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+            </tabular>
+          </sidebyside>
+
+          <sidebyside widths="15% 80%" valign="middle">
+            <p>Final clue:</p>
+            <p workspace="2cm"></p>
+          </sidebyside>
+        </statement>
+        <solution>
+          <p>A third clue to narrow down to just one world: There are many options, such as:
+            <ul>
+              <li><p>Hank plays video games as his hobby.</p></li>
+              <li><p>One of the girls plays video games as her hobby.</p></li>
+            </ul>
+          </p>
+        </solution>
+      </task>
     </exercise>
   </page>
 </worksheet>

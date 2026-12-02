@@ -64,7 +64,7 @@ This is a separate remedy from `-g`: `--clean` wipes the target's output directo
 
 ## Asset (re)generation
 
-Asset (re)generation is decided by a cache hash, not by whether the file exists (verified Aug 2026, CLI 2.49.1).
+Asset (re)generation is decided by a cache hash, not by whether the file exists (verified Dec 2026, CLI 2.57.0).
 `pretext build` compares a per-asset-type source hash against `.cache/.<target>_assets.json` (which holds one hash each for `latex-image`, `qrcode`, …); it regenerates only when that hash *changed* or is *absent*.
 So a **fresh clone** (no `.cache/` — it is gitignored) generates everything on a plain build, but if you **delete or hand-edit an asset while the cache is intact**, a plain build (even `--clean`, which only wipes `output/`) considers it up-to-date and **skips** it — leaving the file missing.
 Force it with `pretext build -g <target>`, which regenerates regardless of the cache.

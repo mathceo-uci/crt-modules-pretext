@@ -4,7 +4,7 @@
 
 The PreTeXt conventions for this project. Two ideas run through them: **choose elements by meaning, not by how they look**, and **watch for silent failures** — several of these things build without any error while dropping content or rendering wrong. The [silent-failure quick-index](#silent-failure-quick-index) lists those by symptom.
 
-> **Verified against PreTeXt 2.49.1** (2026-08-28): the version-specific claims here — the closed 22-name `<icon>` list, the per-cell `test="p"` table width, the side-by-side and latex-image `\resizebox` wrappers stock still emits, and the single `string-id='colophon'` behind the shared colophon name — were confirmed against stock core. Re-check after upgrading; see [Version baseline](reference/version-baseline.md).
+> **Verified against PreTeXt 2.57.0** (2026-12-01): the version-specific claims here — the closed 22-name `<icon>` list, the per-cell `test="p"` table width, the side-by-side and latex-image `\resizebox` wrappers stock still emits, and the single `string-id='colophon'` behind the shared colophon name — were confirmed against stock core. Re-check after upgrading; see [Version baseline](reference/version-baseline.md).
 
 **Sections:** [Elements](#elements-and-semantics) · [Images & media](#images-and-media) · [TODOs](#todos-and-assemblages) · [Tables](#tables) · [latex-image & TikZ](#latex-image-and-tikz) · [`<xref>`](#xref-constraints) · [Links & URLs](#links-and-urls) · [Authors & credits](#authors-and-credits) · [Response & workspace](#response-and-workspace)
 
@@ -20,7 +20,17 @@ Source slides bold or color text for many different reasons — never map "looks
 - When unsure, prefer `<term>`/`<em>` over `<alert>`.
 
 ### Don't hard-code numbers or list markers
-`<exercise>`, `<task>`, sections, and figures are **auto-numbered** — never carry the source's `1)`, `Q2`, `3)` into their statement text or `<title>` (it double-numbers). A source's `a) b) c)` or `i) ii)` sub-parts are list *structure*: transcribe them as `<ol>` items (or `<task>`s), **not** as literal `a)`/`i)` text inside a `<p>`. And do **not** add `marker="a)"`/`marker="i)"` just to mirror the source's punctuation — leave `<ol>` unmarked so PreTeXt picks the correct marker for the nesting level. Reserve the `marker` attribute for a deliberate style choice (e.g. `<ol marker="a">` in `palabras-ws-espanglishemos.ptx`). Source prose that *cross-references* a numbered part or question (e.g. <q>In 2)</q>, <q>in part 1</q>, <q>see the next page</q>) is hard-coded the same way — transcribe it verbatim, but add an `<assemblage component="TODO">` above it flagging that the reference should become an `<xref>` (which renders the live number/title and stays in sync). Don't try to resolve every such xref during the first pass; flag them. (See [xref constraints](#xref-constraints) and [TODOs](#todos-and-assemblages).)
+`<exercise>`, `<task>`, sections, and figures are **auto-numbered** — never carry the source's `1)`, `Q2`, `3)` into their statement text or `<title>` (it double-numbers). A source's `a) b) c)` or `i) ii)` sub-parts are list *structure*: transcribe them as `<ol>` items (or `<task>`s), **not** as literal `a)`/`i)` text inside a `<p>`. And do **not** add `marker="a)"`/`marker="i)"` just to mirror the source's punctuation — leave `<ol>` unmarked so PreTeXt picks the correct marker for the nesting level. Reserve the `marker` attribute for a deliberate style choice (e.g. `<ol marker="i.">` in `cuatroAmigos-ws-countingWorldsChallenges.ptx`). For the parts of an exercise, see [Parts of an exercise](#parts-of-an-exercise-tasks-or-bullets). Source prose that *cross-references* a numbered part or question (e.g. <q>In 2)</q>, <q>in part 1</q>, <q>see the next page</q>) is hard-coded the same way — transcribe it verbatim, but add an `<assemblage component="TODO">` above it flagging that the reference should become an `<xref>` (which renders the live number/title and stays in sync). Don't try to resolve every such xref during the first pass; flag them. (See [xref constraints](#xref-constraints) and [TODOs](#todos-and-assemblages).)
+
+### Parts of an exercise: tasks or bullets
+An unmarked `<ol>` inside an exercise prints `1. 2. 3.`, so its items read as more exercises, not as parts of this one. Choose the element by what the items are:
+
+- **Each part has its own answer, its own writing box, or its own solution**: use `<task>` elements. The exercise then holds an `<introduction>` and the tasks, with no `<statement>` of its own. Tasks are lettered `(a) (b) (c)` automatically. A solution goes inside each task, because an exercise with tasks cannot have one of its own. Worked example: `ex-translate-predict` in `palabras-ws-espanglishemos.ptx`.
+- **The items are prompts that share one writing box**: use a `<ul>` and keep `workspace` on the exercise. Worked example: the Discuss exercise in `hawaii-ws-lengths.ptx`.
+
+A list always goes inside a `<p>`, never directly in the `<exercise>` or its `<statement>`. PreTeXt warns about a list placed there.
+
+In an exercise with tasks, `workspace` goes on each task. A task's box has the height you give it, while an exercise's box grows to fill the page, so choose heights that fit the page (see [Response and workspace](#response-and-workspace)).
 
 ### Breakdown lists
 A Breakdown is a **description list** (`<dl>`, wrapped in a `<p>`), one `<li>` per activity. The `<title>` (the term) is the activity's live number — `<xref ref="sec-…" text="type-global"/>`, which renders "Activity N.N". The definition is the section title in its own `<p>` (`<xref ref="sec-…" text="title"/>`), then the summary in one or more further `<p>`s. When the summary is genuinely multi-point, make it a `<ul>` — and keep that `<ul>` inside the *same* `<p>` as the title-xref (a `<ul>` split off as its own paragraph is the silent-drop trap; see [TODOs](#todos-and-assemblages)). Worked example: any chapter `<introduction>` in `diaMuertos-tg.ptx`.
@@ -330,7 +340,7 @@ The editing credit on the copyright page is a `<credit><role/><entity/></credit>
 ## Response and workspace
 
 ### `workspace` is an attribute on `<exercise>`
-Not a child element. Use `<exercise workspace="3cm">` — value in `cm` or `in`.
+Not a child element. Use `<exercise workspace="3cm">` — value in `cm` or `in`. A `<task>` takes the same attribute.
 
 Print rendering: [`customPreambleLate.tex`](../external/latex/customPreambleLate.tex) (`\workspacebox`) and [`xsl/custom-latex.xsl`](../xsl/custom-latex.xsl) (task/inline routing).
 
@@ -349,6 +359,7 @@ These problems build without any error but drop or wrongly render content. They 
 | A `<credit>` renders nowhere | `title`/`author` mixed with `role`/`entity` | [Authors & credits](#authors-and-credits) |
 | An author's institution is missing on the title page | bare `<institution>` not nested in `<affiliation>` | [Authors & credits](#authors-and-credits) |
 | Heading reads literally `[objectives]` | the `Goals` rename was emptied | [Elements](#elements-and-semantics) |
+| Parts of an exercise print `1. 2. 3.` | unmarked `<ol>` inside the exercise | [Elements](#parts-of-an-exercise-tasks-or-bullets) |
 | A TOC setting is ignored | element written as `<toc>` instead of `<tableofcontents>` | [customizations.md](customizations.md#publication-settings-that-differ-from-stock-defaults) |
 | Print fill-in style unchanged despite `textstyle` | preamble override makes `textstyle` HTML-only | [latex-preamble-decisions.md](reference/latex-preamble-decisions.md) |
 | A length comes out wrong with no error | `\dimexpr` written coefficient-first (`2*\sidePadding`) | [latex-preamble-decisions.md](reference/latex-preamble-decisions.md) |

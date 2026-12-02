@@ -196,43 +196,21 @@
 
 <exercise xml:id="ex-translate-predict">
   <!-- <title>Predict</title> -->
-  <statement>
-    <p>Use the previous data and your rules to <alert>predict</alert>:
-      <ol>
-        <li workspace="3.5cm">
-          <p>A list of words in English has <alert>100</alert> letters in total. About how many letters does it have after it is translated to Spanish?</p>
-        </li>
-        <li workspace="3.5cm">
-          <p>A list of words in Spanish has <alert>1,000</alert> letters in total. About how many letters does it have after it is translated to English?</p>
-        </li>
-        <li workspace="3.5cm">
-          <p>What's a representative <term>scaling factor</term> (or <term>multiplier</term>) to convert from # of letters in English to # of letters of a translation to Spanish? (ENG <m>\to</m> SPA)
-            <md>\text{word} \xrightarrow{\;\times\, ?\;} \text{palabra}</md>
-          </p>
-          <!-- <image source="espanglishemos-machineEngToSpa.jpg" width="60%">
-            <shortdescription>A machine that turns an English word into a Spanish word (palabra), scaling its length by an unknown factor.</shortdescription>
-          </image> -->
-        </li>
-        <li workspace="3.5cm">
-          <p>And the other way around? Scaling factor to convert from # of letters in Spanish to # of letters of a translation to English? (ENG <m>\leftarrow</m> SPA)
-            <md>\text{palabra} \xrightarrow{\;\times\, ?\;} \text{word}</md>
-          </p>
-          <!-- <image source="espanglishemos-machineSpaToEng.png" width="60%">
-            <shortdescription>A machine that turns a Spanish word (palabra) into an English word, scaling its length by an unknown factor.</shortdescription>
-          </image> -->
-        </li>
-      </ol>
-    </p>
-  </statement>
-  <solution>
-    <assemblage component="TODO">
-      <title>These solutions are more teacher notes than actual solutions.</title>
-      <p>EAJ, 11Jun2026</p>
-      <p>Should they go somewhere else? The <q>Analyzing the Data</q> subsection (<c>subsec-analyzing-the-data</c>) already has notes about this.</p>
-    </assemblage>
-    <ol marker="a">
-      <li>
-        <p>Anticipate different ideas, and advance their thinking:</p>
+  <introduction>
+    <p>Use the previous data and your rules to <alert>predict</alert>:</p>
+  </introduction>
+
+  <task workspace="3.5cm">
+    <statement>
+      <p>A list of words in English has <alert>100</alert> letters in total. About how many letters does it have after it is translated to Spanish?</p>
+    </statement>
+    <solution>
+      <assemblage component="TODO">
+        <title>These solutions are more teacher notes than actual solutions.</title>
+        <p>EAJ, 11Jun2026</p>
+        <p>Should they go somewhere else? The <q>Analyzing the Data</q> subsection (<c>subsec-analyzing-the-data</c>) already has notes about this.</p>
+      </assemblage>
+      <p>Anticipate different ideas, and advance their thinking:
         <ul>
           <li><p>Students may just say that the answer is a number larger than 100, but say that it's <em>impossible</em> to know!</p></li>
           <li><p>They could just guess using intuition (E.g.: 200, 150, 110).</p></li>
@@ -240,20 +218,48 @@
           <li><p>Or: they can start thinking about an <q>ideal</q> (average, representative) scaling factor using the data collected.</p></li>
           <li><p>They can even generate more data! (New translation samples).</p></li>
         </ul>
-      </li>
-      <li>
-        <p>The answer in this problem should be consistent with the answer in part (a). Start a rich discussion about scaling factors and their inverses (reverse scaling), help solidify the concepts. Introduce the idea of <q>translating back</q> and draw a diagram with 2 arrows.</p>
-      </li>
-      <li>
-        <p>Students must think about modes, averages, or medians of the data. Expect, probably, answers close to 1.25. Ask students to draw a diagram. Students' answer <em>can</em> be a small interval! For example, [1.2, 1.4]. This shows good understanding of thinking with data.</p>
-        <p>Have students test their scaling factor with new translations! They can calibrate and adjust their answer based on new evidence.</p>
-      </li>
-      <li>
-        <p>Again, students need to be consistent. Ex: If the answer in part (c) is <m>6/5</m>, then the answer in part (d) should be <m>5/6</m>.</p>
-        <p>If students don't connect to part (c) and start thinking about this in isolation, ask them, <q>How can we use part (c) to help us?</q></p>
-      </li>
-    </ol>
-  </solution>
+      </p>
+    </solution>
+  </task>
+
+  <task workspace="3.5cm">
+    <statement>
+      <p>A list of words in Spanish has <alert>1,000</alert> letters in total. About how many letters does it have after it is translated to English?</p>
+    </statement>
+    <solution>
+      <p>The answer in this problem should be consistent with the answer in part (a). Start a rich discussion about scaling factors and their inverses (reverse scaling), help solidify the concepts. Introduce the idea of <q>translating back</q> and draw a diagram with 2 arrows.</p>
+    </solution>
+  </task>
+
+  <task workspace="3.5cm">
+    <statement>
+      <p>What's a representative <term>scaling factor</term> (or <term>multiplier</term>) to convert from # of letters in English to # of letters of a translation to Spanish? (ENG <m>\to</m> SPA)
+        <md>\text{word} \xrightarrow{\;\times\, ?\;} \text{palabra}</md>
+      </p>
+      <!-- <image source="espanglishemos-machineEngToSpa.jpg" width="60%">
+        <shortdescription>A machine that turns an English word into a Spanish word (palabra), scaling its length by an unknown factor.</shortdescription>
+      </image> -->
+    </statement>
+    <solution>
+      <p>Students must think about modes, averages, or medians of the data. Expect, probably, answers close to 1.25. Ask students to draw a diagram. Students' answer <em>can</em> be a small interval! For example, [1.2, 1.4]. This shows good understanding of thinking with data.</p>
+      <p>Have students test their scaling factor with new translations! They can calibrate and adjust their answer based on new evidence.</p>
+    </solution>
+  </task>
+
+  <task workspace="3.5cm">
+    <statement>
+      <p>And the other way around? Scaling factor to convert from # of letters in Spanish to # of letters of a translation to English? (ENG <m>\leftarrow</m> SPA)
+        <md>\text{palabra} \xrightarrow{\;\times\, ?\;} \text{word}</md>
+      </p>
+      <!-- <image source="espanglishemos-machineSpaToEng.png" width="60%">
+        <shortdescription>A machine that turns a Spanish word (palabra) into an English word, scaling its length by an unknown factor.</shortdescription>
+      </image> -->
+    </statement>
+    <solution>
+      <p>Again, students need to be consistent. Ex: If the answer in part (c) is <m>6/5</m>, then the answer in part (d) should be <m>5/6</m>.</p>
+      <p>If students don't connect to part (c) and start thinking about this in isolation, ask them, <q>How can we use part (c) to help us?</q></p>
+    </solution>
+  </task>
 </exercise>
 </page>
 

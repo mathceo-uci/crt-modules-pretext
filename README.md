@@ -6,11 +6,11 @@ with accessible HTML (`web`) and PDF (`print`) output.
 
 For the available modules see `project.ptx`. For the full authoring & conventions guide (file structure, ingesting a module, PreTeXt conventions, print internals), see [DOCUMENTATION/](DOCUMENTATION/README.md).
 
-This repo adds its own overrides, styles, and conventions to PreTeXt, targeting **PreTeXt CLI 2.49.1** (see Requirements). For the full list, see [what this repo customizes](DOCUMENTATION/customizations.md).
+This repo adds its own overrides, styles, and conventions to PreTeXt, targeting **PreTeXt CLI 2.57.0** (see Requirements). For the full list, see [what this repo customizes](DOCUMENTATION/customizations.md).
 
 ## Requirements
 
-- **PreTeXt CLI 2.49.1** — the version this project is built and tested against: `pip install pretext==2.49.1`. Newer versions may work, but the repo's customizations target 2.49.1 (see [what this repo customizes](DOCUMENTATION/customizations.md) and the re-check log it links).
+- **PreTeXt CLI 2.57.0** — the version this project is built and tested against: `pip install pretext==2.57.0`. Newer versions may work, but the repo's customizations target 2.57.0 (see [what this repo customizes](DOCUMENTATION/customizations.md) and the re-check log it links).
 - **LaTeX** (TeX Live or MiKTeX, with `pdflatex`): required to generate the
   `<latex-image>` SVGs (used by web) and to create any `print` PDF.
   Packages used: `tikz`, `pgfplots`, `lato`, `sfmath` (MiKTeX auto-installs on first use).
@@ -40,6 +40,7 @@ latexmk -g -pdf -interaction=nonstopmode palabras-sw.tex
 - **Missing images / `Cannot resolve URI …/generated-assets/…`** — assets aren't tracked and are cached by source hash, so a plain build skips deleted or stale ones. Force with `pretext build -g <target>`.
 - **Stale pages after removing a chapter/section** — `pretext build --clean <target>`.
 - **`Node.js is required to build themes other than default-modern`** (a `*-sw-web` build) — install Node.js (see Requirements), then open a new terminal so it is on PATH.
+- **`Unicode strings with encoding declaration are not supported`** (a `*-web` build) — the installed PreTeXt CLI is older than 2.56.2, which cannot read the file it downloads from Runestone. Install the version in Requirements.
 - **`<name>.sty not found` (making a PDF)** — `tlmgr install <name>` on TeX Live; MiKTeX auto-installs.
 
 If a build fails with `Cannot resolve URI …generated-assets/…`, run `pretext build -g <target>`.

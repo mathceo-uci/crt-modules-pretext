@@ -33,14 +33,14 @@
     <p>
       Today, while the muku is not widely used in modern Hawaii, it still holds cultural significance. It serves as a reminder of the rich heritage and traditions of the Hawaiian people. It is also a symbol of the deep connection Hawaiians have with their land, history, and ancestors.
     </p></stack>
-    <p><figure xml:id="fig-taro-patch">
+    <figure xml:id="fig-taro-patch">
       <caption>
         <p><em>Taro patch</em>, a plant whose root when made into poi forms the principal food of the natives of Hawaiian Islands.</p>
       </caption>
-      <image source="taro-patch.jpeg" width="80%">
+      <image source="taro-patch.jpeg">
         <shortdescription>A lush taro patch with large green leaves.</shortdescription>
       </image>
-    </figure></p>
+    </figure>
   </sidebyside>
   <!-- </page> -->
 </worksheet>

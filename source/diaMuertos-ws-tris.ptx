@@ -39,59 +39,58 @@
       <p>You can use the tables to check each aspect!</p>
     </introduction>
 
-    <ol>
-      <li>
-        <title>The Bread Friends</title>
-        <sidebyside widths="62% 33%" margins="0% 0%" valign="middle">
-          <tabular top="minor" left="minor" right="minor" bottom="minor" row-headers="yes">
-            <row header="yes" bottom="medium">
-              <cell></cell><cell>Músico 1</cell><cell>Músico 2</cell><cell>Músico 3</cell><cell>Check</cell>
-            </row>
-            <row>
-              <cell>Face</cell><cell></cell><cell></cell><cell></cell><cell></cell>
-            </row>
-            <row>
-              <cell>Body</cell><cell></cell><cell></cell><cell></cell><cell></cell>
-            </row>
-            <row>
-              <cell>Gift</cell><cell></cell><cell></cell><cell></cell><cell></cell>
-            </row>
-            <row>
-              <cell>Jarana</cell><cell></cell><cell></cell><cell></cell><cell></cell>
-            </row>
-          </tabular>
-          <image source="diaMuertos-breadFriends.png" width="60%">
-            <shortdescription>Three músicos titled "Bread Friends", each with a calavera cat face and each holding a loaf of bread as their gift. Left to right — Músico 1: charro suit, holding two jaranas; Músico 2: skeleton body, holding one jarana; Músico 3: black dress with a red bow, holding no jarana.</shortdescription>
-          </image>
-        </sidebyside>
-      </li>
-      <li>
-        <title>The Choco-Dos</title>
-        <sidebyside widths="62% 33%" margins="0% 0%" valign="middle">
-          <tabular top="minor" left="minor" right="minor" bottom="minor">
-            <row header="yes" bottom="medium">
-              <cell></cell><cell>Músico 1</cell><cell>Músico 2</cell><cell>Músico 3</cell><cell>Check</cell>
-            </row>
-            <row>
-              <cell>Face</cell><cell></cell><cell></cell><cell></cell><cell></cell>
-            </row>
-            <row>
-              <cell>Body</cell><cell></cell><cell></cell><cell></cell><cell></cell>
-            </row>
-            <row>
-              <cell>Gift</cell><cell></cell><cell></cell><cell></cell><cell></cell>
-            </row>
-            <row>
-              <cell>Jarana</cell><cell></cell><cell></cell><cell></cell><cell></cell>
-            </row>
-          </tabular>
-          <image source="diaMuertos-chocoDos.png" width="60%">
-            <shortdescription>Three músicos titled "The Choco-Dos". Left to right — Músico 1: white skull face, skeleton body, brings chocolate, holding one jarana; Músico 2: orange fox face with a colorful headdress, charro suit, brings bread (no chocolate), holding no jarana; Músico 3: red calavera cat face, dress, brings chocolate, holding one jarana.</shortdescription>
-          </image>
-        </sidebyside>
-      </li>
+    <task>
+      <title>The Bread Friends</title>
+      <sidebyside widths="62% 33%" margins="0% 0%" valign="middle">
+        <tabular top="minor" left="minor" right="minor" bottom="minor" row-headers="yes">
+          <row header="yes" bottom="medium">
+            <cell></cell><cell>Músico 1</cell><cell>Músico 2</cell><cell>Músico 3</cell><cell>Check</cell>
+          </row>
+          <row>
+            <cell>Face</cell><cell></cell><cell></cell><cell></cell><cell></cell>
+          </row>
+          <row>
+            <cell>Body</cell><cell></cell><cell></cell><cell></cell><cell></cell>
+          </row>
+          <row>
+            <cell>Gift</cell><cell></cell><cell></cell><cell></cell><cell></cell>
+          </row>
+          <row>
+            <cell>Jarana</cell><cell></cell><cell></cell><cell></cell><cell></cell>
+          </row>
+        </tabular>
+        <image source="diaMuertos-breadFriends.png" width="60%">
+          <shortdescription>Three músicos titled "Bread Friends", each with a calavera cat face and each holding a loaf of bread as their gift. Left to right — Músico 1: charro suit, holding two jaranas; Músico 2: skeleton body, holding one jarana; Músico 3: black dress with a red bow, holding no jarana.</shortdescription>
+        </image>
+      </sidebyside>
+    </task>
 
-    </ol>
+    <task>
+      <title>The Choco-Dos</title>
+      <sidebyside widths="62% 33%" margins="0% 0%" valign="middle">
+        <tabular top="minor" left="minor" right="minor" bottom="minor">
+          <row header="yes" bottom="medium">
+            <cell></cell><cell>Músico 1</cell><cell>Músico 2</cell><cell>Músico 3</cell><cell>Check</cell>
+          </row>
+          <row>
+            <cell>Face</cell><cell></cell><cell></cell><cell></cell><cell></cell>
+          </row>
+          <row>
+            <cell>Body</cell><cell></cell><cell></cell><cell></cell><cell></cell>
+          </row>
+          <row>
+            <cell>Gift</cell><cell></cell><cell></cell><cell></cell><cell></cell>
+          </row>
+          <row>
+            <cell>Jarana</cell><cell></cell><cell></cell><cell></cell><cell></cell>
+          </row>
+        </tabular>
+        <image source="diaMuertos-chocoDos.png" width="60%">
+          <shortdescription>Three músicos titled "The Choco-Dos". Left to right — Músico 1: white skull face, skeleton body, brings chocolate, holding one jarana; Músico 2: orange fox face with a colorful headdress, charro suit, brings bread (no chocolate), holding no jarana; Músico 3: red calavera cat face, dress, brings chocolate, holding one jarana.</shortdescription>
+        </image>
+      </sidebyside>
+    </task>
+
   </exercise>
 
   <exercise xml:id="ex-tris-challenge">

@@ -40,13 +40,11 @@
           </statement>
         </exercise>
       </sidebyside>
-      <sidebyside>  
-        <exercise workspace="4cm">
-          <statement>
-            <p><m>3.\overline{3}</m> iwilei</p>
-          </statement>
-        </exercise>
-      </sidebyside>
     </sbsgroup>
+    <exercise workspace="4cm">
+      <statement>
+        <p><m>3.\overline{3}</m> iwilei</p>
+      </statement>
+    </exercise>
   </page>
 </worksheet>

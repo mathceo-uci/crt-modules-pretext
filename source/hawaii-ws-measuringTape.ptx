@@ -13,30 +13,34 @@
     </sidebyside>
 
     <exercise xml:id="ex-read-the-tape">
-      <statement>
+      <introduction>
         <p>Use the tape with marks for <alert>in</alert> and <alert>cm</alert> to answer the questions.</p>
         <image source="hawaii-rulerinchcm.png" width="85%">
           <shortdescription>A ruler showing both inches (top, with fraction markings) and centimeters (bottom), used as a reference for reading a dual-scale measuring tape.</shortdescription>
         </image>
-        <p>
-        <ol>
-          <li>If an object is <m>4.5</m> in long, how many cm is that? <fillin characters="10"/></li>
-          <li><m>6.35</m> cm is how many inches? <fillin characters="10"/></li>
-        </ol>
-        </p>
-      </statement>
-      
-      <solution>
-        <p>Sample responses (looking at the ruler):</p>
-        <ul>
-          <li> <m>11.43</m> cm (or some close value)</li>
-          <li> <m>2.5</m> inches </li>
-        </ul>
-      </solution>
-      
+      </introduction>
+
+      <task>
+        <statement>
+          <p>If an object is <m>4.5</m> in long, how many cm is that? <fillin characters="10"/></p>
+        </statement>
+        <solution>
+          <p>Sample response (looking at the ruler): <m>11.43</m> cm (or some close value)</p>
+        </solution>
+      </task>
+
+      <task>
+        <statement>
+          <p><m>6.35</m> cm is how many inches? <fillin characters="10"/></p>
+        </statement>
+        <solution>
+          <p>Sample response (looking at the ruler): <m>2.5</m> inches</p>
+        </solution>
+      </task>
+
     </exercise>
     <exercise xml:id="ex-build-measuring-tape">
-      <statement>
+      <introduction>
         <p>Now build a single measuring tape for <alert>kīko'o</alert> and <alert>poho</alert>.</p>
 
                     <p>Key principles for building a measuring tape:
@@ -62,11 +66,15 @@
 
         </sidebyside>
         <p>Answer the following questions:</p>
-        <ol>
-          <li>If an object is 4.5 kīko'o long, how many poho is that? <fillin characters="10"/></li>
-          <li>5 poho is equal to how many kīko'o? <fillin characters="10"/></li>
-        </ol>
-      </statement>
+      </introduction>
+
+      <task>
+        <p>If an object is 4.5 kīko'o long, how many poho is that? <fillin characters="10"/></p>
+      </task>
+
+      <task>
+        <p>5 poho is equal to how many kīko'o? <fillin characters="10"/></p>
+      </task>
     </exercise>
     
   </page>

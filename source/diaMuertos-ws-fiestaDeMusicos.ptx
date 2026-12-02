@@ -64,25 +64,26 @@
     
     <exercise xml:id="ex-challengeEachOther">
       <title>Let's now challenge each other!</title>
-      <statement>
+      <introduction>
         <p></p>
         <image source="diaMuertos-musicos-examples.png" width="65%" decorative="yes">
         </image>
-        <ol>
-          <li xml:id="ex-challengeEachOther-hide-one"><title>Hide one</title>
-            <p><alert>One volunteer:</alert> Build a músico. Hide <alert>one</alert> aspect. <em>Example: hide the face.</em></p>
-            <p>Have others guess! <em>In the worst case scenario, what is the maximum number of guesses it would take to find out the hidden aspects?</em></p>
-          </li>
-          <li xml:id="ex-challengeEachOther-hide-two"><title>Hide two</title>
-            <p><alert>Another volunteer:</alert> Build your músico. Hide <alert>two</alert> aspects.</p>
-            <p>Have others guess! <em>What is the maximum number of guesses it would take us to find out the hidden 2 aspects? Explain why!</em></p>
-          </li>
-          <li xml:id="ex-challengeEachOther-hide-three"><title>Hide three</title>
-            <p><alert>And another volunteer:</alert> Build your músico. Hide <alert>three</alert> aspects.</p>
-            <p><em>What is the maximum number of guesses it would take us to guess your músico?</em></p>
-          </li>
-        </ol>
-      </statement>
+      </introduction>
+
+      <task xml:id="ex-challengeEachOther-hide-one"><title>Hide one</title>
+        <p><alert>One volunteer:</alert> Build a músico. Hide <alert>one</alert> aspect. <em>Example: hide the face.</em></p>
+        <p>Have others guess! <em>In the worst case scenario, what is the maximum number of guesses it would take to find out the hidden aspects?</em></p>
+      </task>
+
+      <task xml:id="ex-challengeEachOther-hide-two"><title>Hide two</title>
+        <p><alert>Another volunteer:</alert> Build your músico. Hide <alert>two</alert> aspects.</p>
+        <p>Have others guess! <em>What is the maximum number of guesses it would take us to find out the hidden 2 aspects? Explain why!</em></p>
+      </task>
+
+      <task xml:id="ex-challengeEachOther-hide-three"><title>Hide three</title>
+        <p><alert>And another volunteer:</alert> Build your músico. Hide <alert>three</alert> aspects.</p>
+        <p><em>What is the maximum number of guesses it would take us to guess your músico?</em></p>
+      </task>
     </exercise>
   
   </page>

@@ -8,31 +8,32 @@ This file records the baseline the claims were verified against, and gives a scr
 
 ## Baseline
 
-- **PreTeXt CLI:** 2.49.1
-- **Stock core:** commit `5836dfcbdc342841acdbe266871a204c8a9dc8cc` (bundled in the CLI as `resources/core.zip`)
-- **Verified:** 2026-08-28
+- **PreTeXt CLI:** 2.57.0
+- **Stock core:** commit `34afc8027a3bc3f5efd64dba86ac1265556dc4d0` (bundled in the CLI as `resources/core.zip`)
+- **Verified:** 2026-12-01
 - **Result:** every override/workaround below was **confirmed still required** at this version, and every "closed list / stock behavior" claim was **confirmed still accurate**.
 
-So each such statement in the docs should be read as *"…as of PreTeXt 2.49.1."*
+So each such statement in the docs should be read as *"…as of PreTeXt 2.57.0."*
 When you upgrade the CLI, re-run the script below; anything that changes from `STILL-PRESENT` to `GONE` is a fix that can now be dropped from `xsl/custom-latex.xsl` or `external/latex/customPreambleLate.tex`.
 
 ## Verified claims
 
-Line numbers are for core `5836dfc` and will change over time; the re-check script searches by pattern, not by line number, so it keeps working when they move.
+Line numbers are for core `34afc80` and will change over time; the re-check script searches by pattern, not by line number, so it keeps working when they move.
 
-| Claim in the docs | Where in our docs | Stock anchor (core `5836dfc`) | Status @ 2.49.1 |
+| Claim in the docs | Where in our docs | Stock anchor (core `34afc80`) | Status @ 2.57.0 |
 |---|---|---|---|
-| Stock wraps every latex-image in `\resizebox{\linewidth}{!}` (our XSL drops it → native-size print) | [custom-latex.xsl](../../xsl/custom-latex.xsl), [latex-images](../conventions.md#latex-image-and-tikz) | `pretext-latex-common.xsl:7521` | STILL-PRESENT → override still required |
-| Stock wraps `tabular[ancestor::sidebyside]` in `\noindent\resizebox` (our XSL drops it) | [custom-latex.xsl](../../xsl/custom-latex.xsl), [tables](../conventions.md#tables) | `pretext-latex-common.xsl` template `match="tabular[ancestor::sidebyside]"` (~`:7619`) | STILL-PRESENT → override still required |
-| Stock `mode="workspace"` emits invisible `\rule{\ptxworkspacestrutwidth}{h}` (our XSL emits `\workspacebox`) | [custom-latex.xsl](../../xsl/custom-latex.xsl) | `pretext-latex-common.xsl:2226` | STILL-PRESENT → override still required |
-| Print `\workspacebox` draws with `workspaceboxstyle` (from `tikzPreamble.tex` via docinfo's `<latex-image-preamble>`); stock emits that preamble whenever it is non-empty, **not** only when the document uses `<latex-image>` | [customPreambleLate.tex](../../external/latex/customPreambleLate.tex), [tikzPreamble.tex](../../source/tikz/tikzPreamble.tex) | `pretext-latex-common.xsl:2034` (`latex-image-support`, gated on `$latex-image-preamble`) | SAFE → coupling holds while `docinfo.ptx` keeps a non-empty `<latex-image-preamble>` |
-| Stock hardcodes the fill-in rule at `0.3pt` and builds `\ptxfillintext` from `textstyle` (preamble restates it for `\ptxfillinrule`) | [latex-preamble decisions](latex-preamble-decisions.md) | `pretext-latex-common.xsl:2207` (def), `:2213`/`:2216` (`0.3pt`) | STILL-PRESENT → override still required |
-| Stock `backcolophonstyle` uses `left/right skip=0.15\textwidth` (preamble widens to `0.08`) | [customPreambleLate.tex](../../external/latex/customPreambleLate.tex) | `pretext-latex-common.xsl:3043` | STILL-PRESENT → override still required |
-| Print tabular width is decided per **cell** (`test="p"` → `m{…\linewidth}`), not per column | [tables](../conventions.md#tables) | `pretext-latex-common.xsl:8088`, `:8393` | STILL-PRESENT → claim accurate |
+| Stock wraps every latex-image in `\resizebox{\linewidth}{!}` (our XSL drops it → native-size print) | [custom-latex.xsl](../../xsl/custom-latex.xsl), [latex-images](../conventions.md#latex-image-and-tikz) | `pretext-latex-common.xsl:7562` | STILL-PRESENT → override still required |
+| Stock wraps `tabular[ancestor::sidebyside]` in `\noindent\resizebox`, with a `\par` before and after it (our XSL emits the table alone) | [custom-latex.xsl](../../xsl/custom-latex.xsl), [tables](../conventions.md#tables) | `pretext-latex-common.xsl` template `match="tabular[ancestor::sidebyside]"` (`:7660`) | STILL-PRESENT → override still required |
+| Stock `mode="workspace"` emits invisible `\rule{\ptxworkspacestrutwidth}{h}` (our XSL emits `\workspacebox`) | [custom-latex.xsl](../../xsl/custom-latex.xsl) | `pretext-latex-common.xsl:2229` | STILL-PRESENT → override still required |
+| Print `\workspacebox` draws with `workspaceboxstyle` (from `tikzPreamble.tex` via docinfo's `<latex-image-preamble>`); stock emits that preamble whenever it is non-empty, **not** only when the document uses `<latex-image>` | [customPreambleLate.tex](../../external/latex/customPreambleLate.tex), [tikzPreamble.tex](../../source/tikz/tikzPreamble.tex) | `pretext-latex-common.xsl:2030` (`latex-image-support`, gated on `$latex-image-preamble`) | SAFE → coupling holds while `docinfo.ptx` keeps a non-empty `<latex-image-preamble>` |
+| Stock hardcodes the fill-in rule at `0.3pt` and builds `\ptxfillintext` from `textstyle` (preamble restates it for `\ptxfillinrule`) | [latex-preamble decisions](latex-preamble-decisions.md) | `pretext-latex-common.xsl:2202` (def), `:2211`/`:2214` (`0.3pt`) | STILL-PRESENT → override still required |
+| Stock `backcolophonstyle` uses `left/right skip=0.15\textwidth` (preamble widens to `0.08`) | [customPreambleLate.tex](../../external/latex/customPreambleLate.tex) | `pretext-latex-common.xsl:3058` | STILL-PRESENT → override still required |
+| Print tabular width is decided per **cell** (`test="p"` → `m{…\linewidth}`), not per column | [tables](../conventions.md#tables) | `pretext-latex-common.xsl:8129`, `:8434` | STILL-PRESENT → claim accurate |
 | `<icon>` has a closed list of **exactly 22** names; `youtube` is not one | [images-media](../conventions.md#images-and-media) | `pretext-common.xsl` `<iconinfo name="…">` (22 unique) | STILL 22 → claim accurate |
-| Two colophons share the name because core defines a single `string-id='colophon'` | [authors-credits](../conventions.md#authors-and-credits) | `xsl/localizations/en-US.xml:267` | STILL single → claim accurate |
-| Stock HTML sets `b-division-companion-chunks` to `true()`, so a chapter introduction gets its own page (our SW HTML sets it back to `false()` and overrides `mode="intermediate"` to show the introduction on the chapter page) | [customizations.md](../customizations.md#chapter-introduction-on-the-chapter-page-xslcustom-html-swxsl), [custom-html-sw.xsl](../../xsl/custom-html-sw.xsl) | `pretext-html.xsl` (`b-division-companion-chunks` set `true()`; `mode="intermediate"` template) | STILL-PRESENT → override still required (also checked on `master`, 2026-09-18: identical) |
-| Stock loads the monospace font only when `b-needs-mono-font` is true, which `<c>`, `<pre>`, `<program>` and similar set but `<url>` does not (our print XSL sets the variable to `true()` for every book). If the variable is renamed, the override silently stops working | [customizations.md](../customizations.md#print--latex-emitted-latex-overrides-xslcustom-latexxsl), [custom-latex.xsl](../../xsl/custom-latex.xsl) | `pretext-latex-common.xsl:91` (`b-needs-mono-font`) | STILL-PRESENT → override still required (checked 2026-09-23) |
+| Two colophons share the name because core defines a single `string-id='colophon'` | [authors-credits](../conventions.md#authors-and-credits) | `xsl/localizations/en-US.xml:270` | STILL single → claim accurate |
+| Stock HTML sets `b-division-companion-chunks` to `true()`, so a chapter introduction gets its own page (our SW HTML sets it back to `false()` and overrides `mode="intermediate"` to show the introduction on the chapter page) | [customizations.md](../customizations.md#chapter-introduction-on-the-chapter-page-xslcustom-html-swxsl), [custom-html-sw.xsl](../../xsl/custom-html-sw.xsl) | `pretext-html.xsl` (`b-division-companion-chunks` set `true()`; `mode="intermediate"` template) | STILL-PRESENT → override still required |
+| Stock loads the monospace font only when `b-needs-mono-font` is true, which `<c>`, `<pre>`, `<program>` and similar set but `<url>` does not (our print XSL sets the variable to `true()` for every book). If the variable is renamed, the override silently stops working | [customizations.md](../customizations.md#print--latex-emitted-latex-overrides-xslcustom-latexxsl), [custom-latex.xsl](../../xsl/custom-latex.xsl) | `pretext-latex-common.xsl:91` (`b-needs-mono-font`) | STILL-PRESENT → override still required |
+| Stock HTML lays a side-by-side out as a grid with two rows and sets a figure or table panel to `display: contents`, so its caption goes in the second row; beside a text panel the caption lands below all the text (our CSS sets such a panel back to `display: block` in a row that has a text panel). If the classes `sbsrow`, `sbspanel`, `figure-like` or `table-like` are renamed, the rule silently stops working | [customizations.md](../customizations.md#html--css-externalcsscustom-commontgswcss), [custom-common.css](../../external/css/custom-common.css) | `css/components/chunks/_sidebyside.scss` (`.sbspanel:has(.figure-like, .table-like)`) | STILL-PRESENT → override still required |
 
 ### Not verified against core (version-stamped, but a different kind of claim)
 
@@ -67,4 +68,5 @@ echo -n "icon names (expect 22): "; rg -o '<iconinfo name="[^"]+"' "$X/pretext-c
 chk "$LOC/en-US.xml"              "string-id='colophon'"                                  "single colophon localization"
 chk "$X/pretext-html.xsl"         'name="b-division-companion-chunks" select="true'       "chapter-intro-as-own-page opt-in (custom-html-sw.xsl override)"
 chk "$X/pretext-latex-common.xsl" 'name="b-needs-mono-font"'                              "monospace font variable (custom-latex.xsl override)"
+chk "$X/../css/components/chunks/_sidebyside.scss" 'sbspanel:has\(\.figure-like, \.table-like\)' "side-by-side caption row (custom-common.css override)"
 ```

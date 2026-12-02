@@ -142,7 +142,7 @@
         exercise-inline="no"
         exercise-divisional="no"
         exercise-worksheet="no"
-        exercise-readingquestion="no"
+        exercise-reading="no"
       />
 
     <!-- Specify the theme for the html by giving names to     -->
