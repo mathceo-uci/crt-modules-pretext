@@ -4,7 +4,7 @@
   <page>
   <sidebyside widths="45% 50%" margins="0% 5%" valign="middle">
     <image source="hawaiian-spinner.png" width="50%">
-      <shortdescription>A circular spinner divided into four quadrants, each showing a Hawaiian body measurement illustration: poho (palm), iwilei (shoulder to fingertip), ha'ilima (raised arm), and kīko'o (spread hand).</shortdescription>
+      <shortdescription>A circular spinner divided into four quadrants, each showing a Hawaiian body measurement illustration: poho (palm), iwilei (middle of the body to the fingertips), ha'ilima (raised arm), and kīko'o (spread hand).</shortdescription>
     </image>
     <ul>
       <li>Spin the spinner twice to get two units (unit#1, unit#2).</li>
