@@ -1,0 +1,7 @@
+% Tape diagram: 3/5 of 27.2 million.
+\begin{tikzpicture}
+  \fill[magenta!30] (0,0) rectangle (3, 0.6);
+  \draw[thick] (0,0) grid[ystep=0.6] (5, 0.6);
+  \draw[decorate, decoration={brace, amplitude=6pt}] (0, 0.75) -- (5, 0.75)
+    node[midway, above=7pt, font=\small] {27.2 million};
+\end{tikzpicture}

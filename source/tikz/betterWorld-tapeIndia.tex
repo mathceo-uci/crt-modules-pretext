@@ -1,0 +1,7 @@
+% Tape diagram: 1/4 of 1.4 billion.
+\begin{tikzpicture}
+  \fill[green!30] (0,0) rectangle (1, 0.6);
+  \draw[thick] (0,0) grid[ystep=0.6] (4, 0.6);
+  \draw[decorate, decoration={brace, amplitude=6pt}] (0, 0.75) -- (4, 0.75)
+    node[midway, above=7pt, font=\small] {1.4 billion};
+\end{tikzpicture}

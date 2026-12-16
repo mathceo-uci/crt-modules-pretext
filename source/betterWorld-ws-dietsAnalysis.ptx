@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="betterWorld-ws-dietsAnalysis" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Healthy Diets: Analysis</title>
+  <introduction>
+    <p>Share of population that <em>cannot</em> afford a healthy diet, 2021</p>
+    <image width="95%">
+      <latex-image>
+        <xi:include parse="text" href="tikz/betterWorld-dietsBarsValues.tex"/>
+      </latex-image>
+      <shortdescription>Bar chart: India 74.1%, Cameroon 60.5%, World 42.2%, Nicaragua 34.2%, Mexico 20.2%, Bolivia 15.1%, South Korea 1.5%, United States 1.2%, United Kingdom 0.4%.</shortdescription>
+    </image>
+  </introduction>
+
+  <sidebyside widths="86% 9%" margins="0% 0%" valign="top">
+    <exercise xml:id="ex-diets-cameroon" workspace="1.8cm">
+      <statement>
+        <p><em>Cameroon</em> had a population of about 27.2 million in 2021. How many people in Cameroon <em>could not</em> afford a healthy diet then?</p>
+      </statement>
+      <solution>
+        <p>We want 60.5% of 27.2. Approximating (use 60% or 3/5), 3/5 of 27.2 is about <m>(60+21+0.6)/5 = 12+4+(1.6/5) = 16+0.32 = 16.32</m>. So the answer is about 16.4. (If we want to be exact: 0.5% of 27.2 is half of 0.272, or 0.136. So the answer is <m>16.32 + 0.136 = 16.456</m> million.)</p>
+        <p>Note: it is acceptable to round 60.5 to 60. But have students say that the answer is (slightly larger than 16.32)</p>
+        <p>Note: ask students to draw a tape diagram or similar visual to show their answer.</p>
+        <image width="35%">
+          <latex-image>
+            <xi:include parse="text" href="tikz/betterWorld-tapeCameroon.tex"/>
+          </latex-image>
+          <shortdescription>Tape diagram labeled 27.2 million, split into 5 equal parts with 3 of them shaded.</shortdescription>
+        </image>
+      </solution>
+    </exercise>
+    <image source="betterWorld-flagCameroon.png" decorative="yes"/>
+  </sidebyside>
+
+  <sidebyside widths="86% 9%" margins="0% 0%" valign="top">
+    <exercise xml:id="ex-diets-india" workspace="1.8cm">
+      <statement>
+        <p><em>India</em> had a population of about 1,407,500,000 (~1.4 billion) in 2021. How many people in India <em>could afford</em> a healthy diet then?</p>
+      </statement>
+      <solution>
+        <p>Since the question is about people that could afford, we work with <m>100 - 74.1 = 25.9</m>% (close to 1/4). So the answer is close to <m>(1/4)(1.4)</m>, which is 0.35 billion. For a better approximation, 0.9% is close to 1%, and 1% of 1,400,000,000 is 14,000,000, so the answer is close to 350,000,000 + 14,000,000 = 364,000,000.</p>
+        <image width="30%">
+          <latex-image>
+            <xi:include parse="text" href="tikz/betterWorld-tapeIndia.tex"/>
+          </latex-image>
+          <shortdescription>Tape diagram labeled 1.4 billion, split into 4 equal parts with 1 of them shaded.</shortdescription>
+        </image>
+      </solution>
+    </exercise>
+    <image source="betterWorld-flagIndia.png" decorative="yes"/>
+  </sidebyside>
+
+  <exercise xml:id="ex-diets-explain" workspace="1.5cm">
+    <statement>
+      <p>How can we explain the results of this chart? Are they surprising to you?</p>
+    </statement>
+    <solution>
+      <p>Answers vary, but make sure that a wide range of answers are heard, and that they touch upon contrasts between countries.</p>
+    </solution>
+  </exercise>
+
+  <exercise xml:id="ex-diets-inequities" workspace="1.5cm">
+    <statement>
+      <p>Which <em>inequities</em> do you see reflected in the chart?</p>
+    </statement>
+    <solution>
+      <p>Answers vary. Make sure that they notice the large gap between India and the U.K., and that countries such as South Korea, U.S., and U.K. are not at all representative of the world.</p>
+    </solution>
+  </exercise>
+
+  <exercise xml:id="ex-diets-other-data" workspace="1.5cm">
+    <statement>
+      <p>Which <em>other data</em> would you like to know to understand all this better?</p>
+    </statement>
+    <solution>
+      <p>Answers vary. For example: I would like to see this by country. I would like to see a sample of many Latin American countries.</p>
+    </solution>
+  </exercise>
+</worksheet>

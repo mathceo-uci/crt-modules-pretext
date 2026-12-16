@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="betterWorld-ws-extremePoverty" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Has Extreme Poverty Gone Up? Down? A Mix?</title>
+  <page>
+    <definition xml:id="def-extreme-poverty">
+      <title>Extreme Poverty</title>
+      <statement>
+        <p>The United Nations defines it as surviving on less than $2.15 per person per day at a <q><em>2017 international dollar</em></q>.</p>
+        <sidebyside widths="66% 28%" margins="0% 0%" valign="middle">
+          <p>Extreme poverty can manifest as:
+            <ul>
+              <li><p>Hunger and malnutrition</p></li>
+              <li><p>Limited access to education and other basic services</p></li>
+              <li><p>Social discrimination and exclusion</p></li>
+              <li><p>Lack of participation in decision-making</p></li>
+            </ul>
+          </p>
+          <image source="betterWorld-dollarBill.jpg">
+            <shortdescription>Front of a US one dollar bill.</shortdescription>
+          </image>
+        </sidebyside>
+      </statement>
+    </definition>
+
+    <exercise xml:id="ex-guess-the-trend">
+      <statement>
+        <sidebyside widths="60% 36%" margins="0% 0%" valign="middle">
+          <stack>
+            <p>The percents to the right give the % of the world that lived in extreme poverty in a given year. You will need to guess those years.</p>
+            <p><em>Guess the trend! Match each year to the percentage value</em> (that you think is the % of the world population that lived in extreme poverty that year). Also, predict the value for 2045. Finally, plot your data below.</p>
+          </stack>
+          <image>
+            <latex-image>
+              <xi:include parse="text" href="tikz/betterWorld-matchYears.tex"/>
+            </latex-image>
+            <shortdescription>Matching diagram. Years on the left: 1990, 2000, 2010, 2019. Percentages on the right, in a different order: 9.1%, 38.0%, 16.3%, 29.3%. Below them, 2045 is already joined to a blank percentage.</shortdescription>
+          </image>
+        </sidebyside>
+        <image width="95%">
+          <latex-image>
+            <xi:include parse="text" href="tikz/betterWorld-povertyAxes.tex"/>
+          </latex-image>
+          <shortdescription>Blank graph. The horizontal axis is the year, from 1990 to 2050. The vertical axis is the percentage of people living in extreme poverty, from 0% to 60%.</shortdescription>
+        </image>
+      </statement>
+      <solution>
+        <p>Answer key: Share of population living in extreme poverty</p>
+        <tabular halign="center" top="medium" left="minor" right="minor">
+          <row header="yes" bottom="medium"><cell>Year</cell><cell>Percentage</cell></row>
+          <row bottom="minor"><cell>1990</cell><cell>38.0%</cell></row>
+          <row bottom="minor"><cell>2000</cell><cell>29.3%</cell></row>
+          <row bottom="minor"><cell>2010</cell><cell>16.3%</cell></row>
+          <row bottom="medium"><cell>2019</cell><cell>9.1%</cell></row>
+        </tabular>
+        <figure xml:id="fig-chart-poverty">
+          <caption>Image from <url href="https://ourworldindata.org/poverty" visual="ourworldindata.org/poverty">Our World in Data</url>.</caption>
+          <image source="betterWorld-chart-poverty.png" width="90%">
+            <shortdescription>Line chart of the share of the world population living in extreme poverty, falling from 38% in 1990 to about 9% in 2019.</shortdescription>
+          </image>
+        </figure>
+        <assemblage component="TODO">
+          <title>PENDING: replace this screenshot</title>
+          <p>Replace the screenshot with a cleaner image of the chart. Our World in Data (<url href="https://ourworldindata.org/poverty" visual="ourworldindata.org">poverty</url>) probably offers it as a PNG or SVG download. Their data may have been updated, so check that the new chart still matches the answer key and the text.</p>
+        </assemblage>
+        <p>The trend is decreasing. Almost every year it decreases, except for a few cases. The type of decrease is approximately linear, or, one could say, piecewise linear.</p>
+        <p>Questions that students can ask:
+          <ul>
+            <li><p>What about data before 1990?</p></li>
+            <li><p>Is it going to be 0% ever?</p></li>
+            <li><p>This is the world, but I wonder if the percentage is decreasing in some countries, but increasing/staying equal in other countries, or if it's decreasing in all/almost all countries.</p></li>
+          </ul>
+        </p>
+      </solution>
+    </exercise>
+  </page>
+</worksheet>

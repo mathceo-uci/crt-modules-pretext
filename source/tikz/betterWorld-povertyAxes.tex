@@ -1,0 +1,36 @@
+% Blank axes for plotting the share of people living in extreme poverty.
+\begin{tikzpicture}
+  % ---------- Settings ----------
+  \def\plotwidth{11cm}%   length of the Year axis
+  \def\plotheight{7.5cm}% length of the percentage axis
+
+  % ---------- Drawing ----------
+  \begin{axis}[
+    % size, without counting the labels
+    scale only axis, width=\plotwidth, height=\plotheight,
+    % range shown: a little more than the numbers, to leave room for the arrows
+    xmin=1980, xmax=2055,
+    ymin=0, ymax=64,
+    % numbers on the axes
+    xtick={1990,2000,...,2050},
+    ytick={0,10,...,60},
+    x tick label style={/pgf/number format/1000 sep=},% 1990, not 1,990
+    yticklabel={\pgfmathprintnumber{\tick}\%},
+    % dashed lines every 5%
+    minor y tick num=1,
+    ymajorgrids, yminorgrids,
+    grid style={gray!60, dashed},
+    % labels at the ends of the axes
+    xlabel={Year},
+    every axis x label/.style={at={(rel axis cs:1,0)}, anchor=west},
+    ylabel={\% of people living in extreme poverty},
+    every axis y label/.style={at={(rel axis cs:0,1)}, anchor=south west},
+    % look
+    axis lines=left,
+    axis line style={thick, -{Latex}},
+    tick align=center,
+    tick style={black},
+    % font=\small,
+  ]
+  \end{axis}
+\end{tikzpicture}

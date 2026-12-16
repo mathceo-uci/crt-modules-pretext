@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preface xml:id="preface-intro-instructor" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Module introduction</title>
+
+  <image source="betterWorld-landscape.jpg" width="100%">
+    <shortdescription>Watercolor of a green valley with a small school, houses, and trees. Two people read on a bench, and a child and a dog stand near a woman at a market stall.</shortdescription>
+  </image>
+
+  <p>In this module, students will learn about some of the world's largest issues, and how we have actually made progress as a whole, even though the problems still exist. They will learn that even though news and media tend to tell us or imply that things get worse, this is not true in many cases. They will reflect about this, and think about how awareness of progress can help.</p>
+
+  <p>Mathematically, students will work with data about trends (in the world, and regions/countries), learn how to convert between data in tables and plots, describe growth behavior (at a general level), and make predictions of data values in the future or in the past, based on partial information.</p>
+
+  <paragraphs>
+    <title>Overview</title>
+    <ol>
+      <li>
+        <title><xref ref="chap-explore-the-world" text="title"/></title>
+        <p>We will learn about affordability to food, extreme poverty, and literacy, analyze the data, make predictions, and reflect about how each issue has evolved through time.</p>
+      </li>
+      <li>
+        <title><xref ref="chap-what-did-we-learn" text="title"/></title>
+        <p>Classroom leaders will lead a closure in which they will show more cases of global problems, and how they have evolved. They will close with some of the main ideas of the meeting, involving students.</p>
+      </li>
+    </ol>
+  </paragraphs>
+
+  <note>
+    <title>Time management tips</title>
+    <ul>
+      <li><p>In <xref ref="chap-explore-the-world" text="type-global"/>: If you don't have much time left, you can show the Literacy graph and have the students analyze it.</p></li>
+      <li><p>Be aware of <q>downtime</q> moments where nothing happens, and react fast to move on.</p></li>
+    </ul>
+  </note>
+
+  <objectives>
+    <title>Math</title>
+    <ul>
+      <li>
+        <p>Describe Trends in data</p>
+        <ul>
+          <li><p>Given a graph with tendencies, we will calculate/estimate absolute and relative change between 2 given moments (and specify if the change is positive, negative, or 0)</p></li>
+          <li><p>Given a list/table of data, we will generate a statistical graph that represents the same information.</p></li>
+          <li><p>Given a graph with tendencies, describe the type of growth (linear, no change, <q>steeper than linear</q>, etc)</p></li>
+        </ul>
+      </li>
+      <li>
+        <p>Analyze and predict trends</p>
+        <ul>
+          <li><p>Given a graph with tendencies, we will describe and summarize it, and explain/speculate the trend that we see, and ask interesting questions about it.</p></li>
+          <li><p>Given a statistical graph with trends, we will predict reasonable new values in the future/past, and justify why we chose that value, and which assumptions we are making.</p></li>
+        </ul>
+      </li>
+    </ul>
+  </objectives>
+
+  <objectives>
+    <title>Enrichment</title>
+    <dl>
+      <li>
+        <title>Appreciate</title>
+        <p>We will appreciate the life stories of students and mentors, and respect our differences.</p>
+      </li>
+      <li>
+        <title>Empower</title>
+        <p>We will empower mentors and students to ask lots of questions and participate, all in a positive environment.</p>
+      </li>
+      <li>
+        <title>Frame</title>
+        <p>We will frame the principles upon which we will be having our session, and discuss why this is important.</p>
+      </li>
+      <li>
+        <title>Encourage</title>
+        <p>We will encourage everyone to follow our agreements with kindness, but with persistence.</p>
+      </li>
+    </dl>
+  </objectives>
+</preface>

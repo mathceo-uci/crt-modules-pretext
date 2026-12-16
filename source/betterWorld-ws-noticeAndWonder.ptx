@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="betterWorld-ws-noticeAndWonder" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Healthy Diets: Notice &amp; Wonder</title>
+  <page>
+    <sidebyside widths="80% 15%" margins="0% 0%" valign="middle">
+      <stack>
+        <p>Share of population that <em>cannot</em> afford a healthy diet (2021)</p>
+        <p>A diet is deemed unaffordable if it costs more than 52% of a household's income. The cost of a healthy diet is the lowest-cost set of foods available that satisfies dietary guidelines from governments and public health organizations. <url href="https://ourworldindata.org/explorers/food-prices" visual="ourworldindata.org">Our World in Data</url></p>
+      </stack>
+      <image source="betterWorld-thinkingBoy.png" decorative="yes"/>
+    </sidebyside>
+
+    <image width="95%">
+      <latex-image>
+        <xi:include parse="text" href="tikz/betterWorld-dietsBars.tex"/>
+      </latex-image>
+      <shortdescription>Bar chart without percentages. From longest bar to shortest: India, Cameroon, World, Nicaragua, Mexico, Bolivia, South Korea, United States, United Kingdom. The last three bars are tiny.</shortdescription>
+    </image>
+
+    <exercise xml:id="ex-notice" workspace="3cm">
+      <statement>
+        <p>What do you notice?</p>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-wonder" workspace="3cm">
+      <statement>
+        <p>What do you wonder?</p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

@@ -50,6 +50,17 @@
     <target name="cuatroAmigos-sw-print" format="latex" source="cuatroAmigos-sw.ptx" publication="publication-sw.ptx" xsl="custom-latex.xsl">
       <stringparams latex.preamble.late="\input{external/latex/customPreambleLate.tex}"/>
     </target>
+
+    <!-- betterWorld -->
+    <target name="betterWorld-tg-web" format="html" source="betterWorld-tg.ptx" publication="publication-tg.ptx">
+      <stringparams html.css.extra="external/css/custom-tg.css" author.tools="yes"/>
+    </target>
+    <target name="betterWorld-sw-web" format="html" source="betterWorld-sw.ptx" publication="publication-sw.ptx" xsl="custom-html-sw.xsl">
+      <stringparams html.css.extra="external/css/custom-sw.css" author.tools="yes"/>
+    </target>
+    <target name="betterWorld-sw-print" format="latex" source="betterWorld-sw.ptx" publication="publication-sw.ptx" xsl="custom-latex.xsl">
+      <stringparams latex.preamble.late="\input{external/latex/customPreambleLate.tex}"/>
+    </target>
     
   </targets>
 </project>

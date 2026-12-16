@@ -6,7 +6,7 @@
 - [ ] (Low priority, maybe later) **Add Math CEO branding to the HTML page footer** (idea, not started yet). Every HTML page ends with a footer (`<div id="ptx-page-footer">`) that currently shows the feedback button and the PreTeXt, Runestone, and MathJax logos. We'd like to add our own Math CEO logo and a short credit line there, and maybe remove the Runestone and MathJax logos. Notes for whoever picks this up:
   - There is no publication-file setting for the footer. PreTeXt builds its contents into the page and gives us no option to change them, so we have to override part of PreTeXt's HTML conversion.
   - The logo itself is easy: both publication files already declare `<brandlogo source="logo-mathceo_smallest.png" url="https://sites.ps.uci.edu/mathceo/"/>` for the top banner, and PreTeXt makes that image and link available to reuse.
-  - There is a custom HTML stylesheet for the Student Workbook, `xsl/custom-html-sw.xsl`, wired into the `*-sw-web` targets. The footer would follow the same pattern: put the footer block in a stylesheet and point each of the eight `*-web` targets at it (the Teaching Guide targets have none yet, so they would need one too). The styling (and hiding the two logos, if we decide to) would go in `custom-common.css`.
+  - There is a custom HTML stylesheet for the Student Workbook, `xsl/custom-html-sw.xsl`, wired into the `*-sw-web` targets. The footer would follow the same pattern: put the footer block in a stylesheet and point each `*-web` target at it (the Teaching Guide targets have none yet, so they would need one too). The styling (and hiding the two logos, if we decide to) would go in `custom-common.css`.
   - When writing the footer block, build the logo markup ourselves rather than calling PreTeXt's `brand-logo`: that one is written for the top banner and would repeat an HTML `id` that is already on the page.
   - Two things to decide first: what the credit line should say, and whether to keep or remove the PreTeXt, Runestone, and MathJax logos.
 
@@ -37,3 +37,11 @@ First-pass ingestion complete (both chapters + all four worksheets; `cuatroAmigo
 - [ ] Decide whether to fold in the Presentation-slide extension Q&A (pp. 45–46, with worked answers) into `chap-challenges` (flagged as TODO there).
 - [ ] Decide representation for the hobby icons (dancing/sports/reading/video games) in `ws-cuatroAmigos`. Emoji are ruled out project-wide (no print/Windows support), so they are kept as words; the open choice is whether to add them as images instead.
 - [ ] Review the `[[[ … ]]]` non-verbatim insertion (`grep -rn '\[\[\[' source/cuatroAmigos-*.ptx` — currently just the blank-tree-scaffold note) and confirm or replace with source wording.
+
+## A Better World?
+The first draft has both books and all seven worksheets. Most open questions are TODO notes in the Teaching Guide. The other tasks are:
+- [ ] Review the draft against the source PDF, chapter by chapter.
+- [ ] Decide whether the Money & Satisfaction worksheet needs blank axes. The source asks students to plot, but has no graph.
+- [ ] Add a cover, `external/betterWorld-cover.pdf`. Until it exists, `publish.py` publishes the Student Workbook PDF without one. Credit it in the SW image attributions (see [Image attributions](conventions.md#image-attributions-appendix-image-attributions)).
+- [ ] Fix the Our World in Data logo on page 2 of `external/betterWorld-blm-solutionsLarge.pdf`. It is cut off in the Google Slides file too.
+- [ ] Write the More Insights activity (`sec-more-insights`). The source has one sentence for it.

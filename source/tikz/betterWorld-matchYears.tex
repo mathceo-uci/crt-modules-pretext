@@ -1,0 +1,15 @@
+% Years on the left, percentages on the right. Students join each year to a
+% percentage. The last pair is already joined: students fill in the value.
+\begin{tikzpicture}
+  \foreach \year/\percent [count=\i] in {1990/9.1\%, 2000/38.0\%, 2010/16.3\%, 2019/29.3\%} {
+    \node[left] at (0, -0.75*\i) {\year};
+    \draw (0.2, -0.75*\i) circle (0.1);
+    \draw (2.2, -0.75*\i) circle (0.1);
+    \node[right] at (2.4, -0.75*\i) {\percent};
+  }
+  \node[left] at (0, -3.75) {2045};
+  \draw[treeblue, thick] (0.2, -3.75) -- (2.2, -3.75);
+  \fill[treeblue] (0.2, -3.75) circle (0.1) (2.2, -3.75) circle (0.1);
+  \draw (2.5, -3.9) -- (3.6, -3.9);
+  \node[right] at (3.55, -3.75) {\%};
+\end{tikzpicture}

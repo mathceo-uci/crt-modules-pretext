@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="betterWorld-ws-foodCards">
+  <title>Healthy Diets</title>
+  <page>
+    <image source="betterWorld-healthyFood.jpg" width="75%">
+      <shortdescription>Fresh vegetables, nuts, and spices on a dark table: a carrot, garlic, red and yellow bell peppers, tomatoes, and an avocado cut in half.</shortdescription>
+    </image>
+
+    <p>Let's use cards to build a healthy diet!
+      <ul>
+        <li><p>Start with 6 random food cards.</p></li>
+        <li>
+          <p>Now, all, at the same time:
+            <ul>
+              <li><p>Pick 1 (put face down in front of you), and pass the 5 remaining to your right.</p></li>
+              <li><p>Pick 1 (put face down in front of you), and pass the 4 remaining to your right.</p></li>
+              <li><p>Keep doing this until everyone has 6 cards face down.</p></li>
+            </ul>
+          </p>
+        </li>
+      </ul>
+    </p>
+
+    <exercise xml:id="ex-share-menu" workspace="3cm">
+      <statement>
+        <p>Share your 6-card menu. Is this a healthy diet? Would you eat this often? Why?</p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

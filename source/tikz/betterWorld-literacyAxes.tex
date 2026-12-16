@@ -1,0 +1,38 @@
+% Axes for the literacy trendline, with the two known points and a solid line
+% at 100%.
+\begin{tikzpicture}
+  % ---------- Settings ----------
+  \def\plotwidth{11cm}% length of the Year axis
+  \def\plotheight{8cm}% length of the percentage axis
+
+  % ---------- Drawing ----------
+  \begin{axis}[
+    % size, without counting the labels
+    scale only axis, width=\plotwidth, height=\plotheight,
+    % range shown: a little more than the numbers, to leave room for the arrows
+    xmin=1680, xmax=2065,
+    ymin=0, ymax=104,
+    % numbers on the axes
+    xtick={1700,1750,...,2050},
+    ytick={0,10,...,100},
+    x tick label style={/pgf/number format/1000 sep=},% 1900, not 1,900
+    yticklabel={\pgfmathprintnumber{\tick}\%},
+    % dashed lines every 5%
+    minor y tick num=1,
+    ymajorgrids, yminorgrids,
+    grid style={gray!60, dashed},
+    % label at the end of the axis
+    xlabel={Year},
+    every axis x label/.style={at={(rel axis cs:1,0)}, anchor=west},
+    % look
+    axis lines=left,
+    axis line style={thick, -{Latex}},
+    tick align=center,
+    tick style={black},
+  ]
+    % the most that literacy can reach
+    \addplot[thick] coordinates {(1680,100) (2065,100)};
+    % known points: 12.05% in 1820 and 21.40% in 1900
+    \addplot[only marks, mark=*, mark size=2.3pt] coordinates {(1820,12.05) (1900,21.40)};
+  \end{axis}
+\end{tikzpicture}

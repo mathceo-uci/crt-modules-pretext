@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <xi:include href="./docinfo.ptx"/>
+  <book xml:id="betterWorld-tg">
+    <title>A Better World?</title>
+    <subtitle>Teaching Guide</subtitle>
+
+    <frontmatter xml:id="frontmatter">
+      <xi:include href="./betterWorld-bibinfo.ptx"/>
+      <titlepage>
+        <titlepage-items/>
+      </titlepage>
+      <colophon>
+        <colophon-items/>
+      </colophon>
+      <xi:include href="./betterWorld-tg-intro.ptx"/>
+      <xi:include href="./aboutMathCEO.ptx"/>
+      <!-- <xi:include href="./mentoringTips.ptx"/> -->
+    </frontmatter>
+
+    <chapter xml:id="chap-explore-the-world">
+      <title>Explore the World (45 min)</title>
+      <introduction>
+        <sidebyside widths="70% 22%" margins="0% 5%" valign="middle">
+          <p>Students will learn about data regarding three world issues:
+            <ul>
+              <li><p>affordability to healthy food</p></li>
+              <li><p>extreme poverty and how it has changed</p></li>
+              <li><p>literacy and how it has changed</p></li>
+            </ul>
+          </p>
+          <image source="betterWorld-globe.png" decorative="yes"/>
+        </sidebyside>
+
+        <p>Students will explore the data and make calculations to analyze it. They will learn about line graphs to visually make sense of trends. They will also make predictions as they try to extend data in time in a way that is reasonable.</p>
+
+        <p>The main focus in this part is to realize that the world has big problems, and there is inequity, but that we have made remarkable progress in many of them.</p>
+
+        <paragraphs>
+          <title>Breakdown</title>
+          <p>
+          <dl>
+            <li>
+              <title><xref ref="sec-introduction" text="type-global"/></title>
+              <p><xref ref="sec-introduction" text="title"/></p>
+              <p>Discuss general questions about how the world has changed.</p>
+            </li>
+            <li>
+              <title><xref ref="sec-healthy-diets" text="type-global"/></title>
+              <p><xref ref="sec-healthy-diets" text="title"/></p>
+              <p>
+                <ul>
+                  <li><p>Card game</p></li>
+                  <li><p>Explore data about food affordability in different countries</p></li>
+                </ul>
+              </p>
+            </li>
+            <li>
+              <title><xref ref="sec-extreme-poverty" text="type-global"/></title>
+              <p><xref ref="sec-extreme-poverty" text="title"/></p>
+              <p>Explore data about extreme poverty in the world &amp; trend</p>
+            </li>
+            <li>
+              <title><xref ref="sec-literacy" text="type-global"/></title>
+              <p><xref ref="sec-literacy" text="title"/></p>
+              <p>Explore data about literacy in the world &amp; trend</p>
+            </li>
+          </dl>
+          </p>
+        </paragraphs>
+
+        <objectives>
+          <ul>
+            <li><p>Given a graph with tendencies, find absolute and relative change between 2 moments</p></li>
+            <li><p>Create data graphs from a table or a list</p></li>
+            <li><p>Given a graph with tendencies, describe the type of growth, and explain/speculate the trend</p></li>
+            <li><p>Ask interesting questions about data.</p></li>
+            <li><p>Given a graph with trends, predict reasonable new values, and justify.</p></li>
+          </ul>
+        </objectives>
+
+        <paragraphs>
+          <title>Materials</title>
+          <ul>
+            <li><p>Student Workbook (<url href="https://mathceo-uci.github.io/betterWorld-sw.pdf">pdf</url> / <url href="https://mathceo-uci.github.io/betterWorld-workbook">web</url>)</p></li>
+            <li><p>Whiteboards &amp; Markers</p></li>
+            <li><p>60 Food cards for the game (<url href="external/betterWorld-blm-foodCards.pdf">pdf</url>). Each set has 30 cards (1 of each food). Each table needs 2 sets.</p></li>
+            <li><p>Food Ratings (<url href="external/betterWorld-blm-foodRatings.pdf">pdf</url>)</p></li>
+            <li><p>Solutions (large, 11x17 in) (<url href="external/betterWorld-blm-solutionsLarge.pdf">pdf</url>)</p></li>
+          </ul>
+        </paragraphs>
+      </introduction>
+
+      <section xml:id="sec-introduction">
+        <title>Introduction (5 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Ask: is the world a better place than before?</p></li>
+              <li><p>Push for evidence and a long time scale.</p></li>
+            </ul>
+          </paragraphs>
+
+          <p>Start with the main question: <q><em>Is the world a better place than before?</em></q>. Poll your students (with a thumbs up/down). Then, listen to explanations. Don't take any stance yet. This is a very general question, and at first, you could hear many different types of answers. Some tips:
+            <ul>
+              <li><p>Make sure that students think globally: not just if I am better, or my state/country, but the world as a whole.</p></li>
+              <li><p>Make an effort to connect students' answers to the topic of media (TV, social media, comments from parents, etc.). It should surface that, right or wrong, the media <q>thinks</q> that things are getting worse.</p></li>
+              <li><p>Students could talk about the 2020 Pandemic. You can complement this, reminding students of other massive world events such as the Spanish Flu, the <url href="https://en.wikipedia.org/wiki/Black_Death" visual="en.wikipedia.org">Black Death</url> (1346 to 1353), etc.</p></li>
+              <li><p>Make sure that students think about a large scale of time: not just years, but decades, and even centuries.</p></li>
+              <li><p>Follow up with a question about <q>evidence</q>: which evidence do we have? How could we gather evidence? (Connect with Mathematics and Statistics, in which we work with data, which we need to analyze.)</p></li>
+            </ul>
+          </p>
+
+          <p>Follow up with the rest of the questions, which are more personal, but also hint at connecting with the initial question in subtle and direct ways.</p>
+        </introduction>
+
+        <xi:include href="./betterWorld-ws-isTheWorldBetter.ptx"/>
+      </section>
+
+      <section xml:id="sec-healthy-diets">
+        <title>Healthy Diets (15 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Play a drafting game to build a 6-card diet.</p></li>
+              <li><p>Analyze the diets using the plate guide.</p></li>
+            </ul>
+          </paragraphs>
+          <assemblage component="TODO">
+            <title>PENDING: plate guide</title>
+            <p>The checklist mentions a plate guide, but the source PDF does not include one. Add it, or change this line.</p>
+          </assemblage>
+
+          <p>Students first play a simple drafting game (cards being passed each round) to build a diet, which they will determine how healthy it is. The idea of this game is to make the situation that follows (about food affordability) more concrete, and with an idea about what a healthy diet is, and which obstacles (economic and of other type) are towards getting a healthy diet.</p>
+        </introduction>
+
+        <subsection xml:id="subsec-rules-of-the-game">
+          <title>Rules of the Game</title>
+          <introduction>
+            <p>Shuffle the 60 cards. Give each student 6 food cards. Set aside any undealt cards.</p>
+            <p>Now, each student, at the same time:
+              <ul>
+                <li><p>Saves 1 card (puts it face down in front of them), and passes the 5 remaining cards to the right.</p></li>
+              </ul>
+            </p>
+            <p>Again, each student, at the same time:
+              <ul>
+                <li><p>Saves 1 card and passes the 4 remaining cards to the right.</p></li>
+              </ul>
+            </p>
+            <p>Again, each student, at the same time:
+              <ul>
+                <li><p>Saves 1 card, and passes the 3 remaining cards to the right.</p></li>
+              </ul>
+            </p>
+            <p>Continue until everyone has 6 cards face down. That's their diet (for example, their lunch, or the food during one day). Passing cards must be synchronized to avoid confusions. For example, when students first pass 5 cards to the right, they do it at the exact same time.</p>
+            <p>Then, students share the 6-card menu. Ask, <q><em>Is this a healthy diet? Would you eat this many days? Why?</em></q> Make sure that this discussion is evidence based on National Guidelines about healthy diets. You can use the next page as a guideline</p>
+            <assemblage component="TODO">
+              <title>PENDING: which page is the guideline?</title>
+              <p>The text says <q>the next page</q>. In the source, the next pages are the worksheet and the food ratings. It may mean the missing plate guide. Turn this into an xref.</p>
+            </assemblage>
+            <paragraphs>
+              <title>Scoring (optional)</title>
+              <p>Just for fun, reveal the ratings (<url href="external/betterWorld-blm-foodRatings.pdf">pdf</url>) (from -1 to 5) for each food (these are game ratings and may differ a bit from reality, so they are idealized), and have them add the values on their cards. The players with the highest sum win the game!</p>
+            </paragraphs>
+          </introduction>
+
+          <xi:include href="./betterWorld-ws-foodCards.ptx"/>
+        </subsection>
+
+        <subsection xml:id="subsec-notice-and-wonder">
+          <title>Notice &amp; Wonder</title>
+          <introduction>
+            <p>Show the bar graph, and ask students to think about what they notice, and what they wonder. Give them 1 minute of quiet thinking time. If many students are confused, you can explain just a bit, but otherwise, try to keep explanations at minimum, so that students are the ones taking ownership of the knowledge.</p>
+            <assemblage component="TODO">
+              <title>Page reference</title>
+              <p>Change <q>the next page</q> below to an xref to the Healthy Diets: Analysis worksheet.</p>
+            </assemblage>
+            <p>Note that the percentage values are not displayed (they are displayed in the next page). This is so that students focus on the visual part (the lengths of the bar), and wonder if the values are absolute (number of people) or relative (percentage).</p>
+            <p>Go in order: first have students share what they notice, and then what they wonder.</p>
+          </introduction>
+
+          <xi:include href="./betterWorld-ws-noticeAndWonder.ptx"/>
+        </subsection>
+
+        <subsection xml:id="subsec-analyzing-the-bar-graph">
+          <title>Analyzing the Bar Graph</title>
+          <introduction>
+            <p>Move to the Student Workbook page for <xref ref="betterWorld-ws-dietsAnalysis" text="type-global-title"/>, which has more specific questions that include calculations, as well as important reflection questions about the context.</p>
+            <p>Question <xref ref="ex-diets-cameroon" text="local"/> is about going from percentages to absolute numbers, and get a sense of how big is that value and what it represents. Students have at least 2 ways to approximate the answer, and both are acceptable.</p>
+            <p>Question <xref ref="ex-diets-india" text="local"/> is similar to <xref ref="ex-diets-cameroon" text="local"/>, but students need to work with the complement of the percentage, <q>100% minus X%</q>. Again, there are at least 2 ways to approximate. Make sure to contrast both ways.</p>
+            <p>Questions <xref ref="ex-diets-explain" text="local"/> and <xref ref="ex-diets-inequities" text="local"/> are about discussing social justice together by being aware of inequity in the values. Students may need extra guidance, and follow up questions, to hint at the inequities that are revealed by the chart.</p>
+            <p>Question <xref ref="ex-diets-other-data" text="local"/> is about going beyond what we see, activating curiosity, and asking about what else we would like to see in the data. It's important that you help students phrase their questions well (it may take a few attempts), so that what they mean is well formulated and precise. Be ready to help students brainstorm.</p>
+
+            <paragraphs>
+              <title>Geography connection</title>
+              <p>Use the Student Workbook page for <xref ref="betterWorld-ws-isTheWorldBetter" text="type-global-title"/> to help students locate some of these countries, and reminding some of their neighbors, to get some extra context about the situation.</p>
+            </paragraphs>
+
+            <paragraphs>
+              <title>Optional tasks</title>
+              <p>(if you have time, and you feel that this may benefit students): ask questions similar to <xref ref="ex-diets-cameroon" text="local"/> and <xref ref="ex-diets-india" text="local"/>, applied to some of the other countries. You can easily look up populations of these countries in a recent year, and give those values to students.</p>
+            </paragraphs>
+
+            <paragraphs>
+              <title>Quick tips</title>
+              <p>Approximating is good! (and sometimes there are 2+ ways)
+                <ul>
+                  <li><p>10%: easy to find (move one decimal point)</p></li>
+                  <li><p>5%: easy (half of 10%)</p></li>
+                  <li><p>25% is 1/4</p></li>
+                  <li><p>60% is 3/5</p></li>
+                  <li><p>0.9% ~ 1% (move 2 decimal points)</p></li>
+                </ul>
+              </p>
+            </paragraphs>
+          </introduction>
+
+          <xi:include href="./betterWorld-ws-dietsAnalysis.ptx"/>
+        </subsection>
+      </section>
+
+      <section xml:id="sec-extreme-poverty">
+        <title>Extreme Poverty (15 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Model money vs. satisfaction with your own graph</p></li>
+              <li><p>Discover how much extreme poverty has dropped worldwide</p></li>
+            </ul>
+          </paragraphs>
+
+          <p>The goal of this activity is for students to learn about extreme poverty, and to discover how much the world has gotten better in terms of <q>people living in extreme poverty</q>.</p>
+        </introduction>
+
+        <subsection xml:id="subsec-graph-that-tells-a-story">
+          <title>Graph That Tells a Story</title>
+          <introduction>
+            <p>Before jumping directly to the data, students will each create a graph in which they relate money and happiness. This should be a quick activity, followed by a social discussion about how students and mentors perceive money. This is an opportunity to discuss about capitalism and inequities in wealth distribution, noting the fact that for humans to be satisfied, they don't really need that much wealth. See, for example:
+              <ul>
+                <li><p><url href="https://www.mcgill.ca/newsroom/channels/news/surprising-new-evidence-happiness-and-wealth-355286" visual="www.mcgill.ca">McGill University: surprising new evidence on happiness and wealth</url></p></li>
+                <li><p><url href="https://penntoday.upenn.edu/news/does-more-money-correlate-greater-happiness-Penn-Princeton-research" visual="penntoday.upenn.edu">Penn Today: does more money correlate with greater happiness?</url></p></li>
+              </ul>
+            </p>
+            <p>Ask students to summarize their graphs with a <q>story</q>. Look for a description that is general and qualitative and does not mention values. For example: <q><em>I was very unsatisfied. As my salary grew, I became more and more satisfied. But then something strange happened: my salary grew more, but I became less and less satisfied.</em></q></p>
+
+            <paragraphs>
+              <title>Helping students model with math</title>
+              <p>Students may not be used to modelling with math, but are rather asked to analyze or describe a given model. This is a good opportunity for them to explore and develop mathematical modelling.</p>
+              <p>Have students compare and contrast their models, make any revisions, and come up with new models. Also, students should see the limitations/flaws of the model they made, but still appreciate it for its simplicity.</p>
+            </paragraphs>
+
+            <paragraphs>
+              <title>Anticipating students graphs and reasoning</title>
+              <p>
+                <dl>
+                  <li>
+                    <title>Students are Stuck</title>
+                    <p>Some students may not understand what they have to do. It's important to help them by telling a concrete story and guide them to plotting an individual point (such as ($200, <m>y</m>), where they would tell you about <m>y</m>).</p>
+                  </li>
+                  <li>
+                    <title>Not a clear pattern</title>
+                    <p>Some students may plot a graph that goes up, then down, then up again. Or, a graph that only decreases. While this is possible, it's very strange. Ask them about that trend, and see if they want to revise their graph. Connect to students' views of the world.</p>
+                  </li>
+                  <li>
+                    <title>Just grows</title>
+                    <p>Some students may end up with a strictly increasing graph with no bounds. Ask them if they think that it should reach a maximum, and for which value. Also, have them reflect if maybe getting more money than a certain value would induce dissatisfaction (<q>wanting more</q>, <q>fear of losing it</q>, <q>more responsibilities</q>, etc.)</p>
+                  </li>
+                  <li>
+                    <title>Only plotting a few points</title>
+                    <p>Some students may only plot, say, 2 or 3 points, leaving a lot to be guessed. Ask them to plot at least 2 more points, and to connect these by a curve. You should discuss if connecting in a smooth way is more convenient than using sharp turns.</p>
+                  </li>
+                </dl>
+              </p>
+            </paragraphs>
+          </introduction>
+
+          <xi:include href="./betterWorld-ws-moneySatisfaction.ptx"/>
+        </subsection>
+
+        <subsection xml:id="subsec-guess-the-trend">
+          <title>Guess the Trend</title>
+          <introduction>
+            <p>Point students to the Student Workbook page for <xref ref="betterWorld-ws-extremePoverty" text="type-global-title"/> Make sure that everyone understands the concept of extreme poverty (whose definition is in <xref ref="betterWorld-ws-extremePoverty" text="type-global"/>). Discuss any questions that students may have, such as what about countries that have currencies that are not the U.S. dollar. Allow for discussions that allow students to understand ideas about global economy.</p>
+            <assemblage component="TODO">
+              <title>Simplify the wording?</title>
+              <p>Consider changing <q>(whose definition is in <xref ref="betterWorld-ws-extremePoverty" text="type-global"/>)</q> to <q>defined in the worksheet</q>.</p>
+            </assemblage>
+            <p>Students are given five years, and five percentages. They need to match each year to a percentage. They also need to guess the percentage corresponding to the year 2045 in the future.</p>
+            <assemblage component="TODO">
+              <title>Four percentages, not five?</title>
+              <p>The worksheet gives five years but only four percentages. Students fill in the fifth one, for 2045.</p>
+            </assemblage>
+            <p>Students should not just randomly guess. Rather students make an educated guess of the trend in a way that seems reasonable to them.</p>
+
+            <paragraphs>
+              <title>Video: Why is it so hard to escape poverty? (Ann-Helén Bay) (~5 min)</title>
+              <p><video youtube="D9N7QaIOkG8" width="80%"/></p>
+            </paragraphs>
+            <assemblage component="TODO">
+              <title>When should this video be shown?</title>
+              <p>The source does not say when to use this video, or whether it is for students. On the slides it comes after the worksheet and its solutions (TG p. 25). Ask the authors, then add a line that tells teachers when to show it.</p>
+            </assemblage>
+          </introduction>
+
+          <xi:include href="./betterWorld-ws-extremePoverty.ptx"/>
+        </subsection>
+      </section>
+
+      <section xml:id="sec-literacy">
+        <title>Literacy (10 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Predict literacy rates from just 2 data points.</p></li>
+              <li><p>Compare growth shapes and see why an S-shape fits best.</p></li>
+            </ul>
+          </paragraphs>
+
+          <p>Students discuss about literacy and what it means. They will learn how much the world has made progress in general.</p>
+
+          <p>Students need to predict data from a small data set of just 2 points (for the years 1820 and 1900). They see that the percentage is growing, but the question is how. Here are 4 main options that students may consider (there are more!):
+            <ul>
+              <li>
+                <title>Linear growth (constant rate of change)</title>
+                <sidebyside widths="76% 18%" margins="0% 0%" valign="middle">
+                  <p>this is the simplest type of growth, but students should realize that this is unreasonable, because the graph cannot go beyond 100% in the vertical axis.</p>
+                  <image>
+                    <latex-image>
+                      <xi:include parse="text" href="tikz/betterWorld-growthLinear.tex"/>
+                    </latex-image>
+                    <shortdescription>A straight line going up.</shortdescription>
+                  </image>
+                </sidebyside>
+              </li>
+              <li>
+                <title>Growth, but each time less (each time slower)</title>
+                <sidebyside widths="76% 18%" margins="0% 0%" valign="middle">
+                  <p>this does not seem to be plausible, for the same reason as before: if students try to draw such a curve, it would <q>hit</q> 0% in some year before 1820.</p>
+                  <image>
+                    <latex-image>
+                      <xi:include parse="text" href="tikz/betterWorld-growthSlower.tex"/>
+                    </latex-image>
+                    <shortdescription>A curve that rises quickly and then flattens out.</shortdescription>
+                  </image>
+                </sidebyside>
+              </li>
+              <li>
+                <title>Growth, and each time more (each time faster)</title>
+                <sidebyside widths="76% 18%" margins="0% 0%" valign="middle">
+                  <p>this looks reasonable, and students may guess that this is the case, as the need for literate people grew more and more, as well as access to education. However, this is impossible, as the graph would surpass 100%.</p>
+                  <image>
+                    <latex-image>
+                      <xi:include parse="text" href="tikz/betterWorld-growthFaster.tex"/>
+                    </latex-image>
+                    <shortdescription>A curve that rises slowly and then gets steeper.</shortdescription>
+                  </image>
+                </sidebyside>
+              </li>
+              <li>
+                <title><q>S-shape</q>: Grows faster and faster, and at some point keeps growing but at a slower pace</title>
+                <sidebyside widths="76% 18%" margins="0% 0%" valign="middle">
+                  <p>this also looks mathematically reasonable, and it will be the case, because the curve cannot go beyond 100%, so it needs to slow down at some point.</p>
+                  <image>
+                    <latex-image>
+                      <xi:include parse="text" href="tikz/betterWorld-growthSshape.tex"/>
+                    </latex-image>
+                    <shortdescription>An S-shaped curve: it starts flat, gets steep, and flattens out again.</shortdescription>
+                  </image>
+                </sidebyside>
+              </li>
+            </ul>
+          </p>
+          <assemblage component="TODO">
+            <title><q>For the same reason as before</q>?</title>
+            <p>In the second option, the reason given (the curve hits 0% before 1820) is not the same as the reason before it (the graph goes beyond 100%). Check the wording.</p>
+          </assemblage>
+        </introduction>
+
+        <xi:include href="./betterWorld-ws-literacy.ptx"/>
+
+        <conclusion>
+          <paragraphs>
+            <title>Video: Worldwide literacy statistics (~2 min)</title>
+            <p><video youtube="WMmAWvFxp90" width="80%"/></p>
+          </paragraphs>
+        </conclusion>
+      </section>
+    </chapter>
+
+    <chapter xml:id="chap-what-did-we-learn">
+      <title>What Did We Learn? (15 min)</title>
+      <introduction>
+        <p>First, students will be sharing what they learned during <xref ref="chap-explore-the-world" text="type-global"/>, including new mathematical ideas, economical and social concepts, and things about the world.</p>
+        <p>Then, you can share some more data to close this part, regarding how the world has gotten better in many aspects. To decide the topic, you may use your students' backgrounds and interests. You could poll them before the session to determine a good topic, from a given list of options.</p>
+
+        <paragraphs>
+          <title>Breakdown</title>
+          <p>
+          <dl>
+            <li>
+              <title><xref ref="sec-sharing" text="type-global"/></title>
+              <p><xref ref="sec-sharing" text="title"/></p>
+              <p>Students share things that they learned during <xref ref="chap-explore-the-world" text="type-global"/>.</p>
+            </li>
+            <li>
+              <title><xref ref="sec-more-insights" text="type-global"/></title>
+              <p><xref ref="sec-more-insights" text="title"/></p>
+              <p>Share more data to students, and analyze it together.</p>
+            </li>
+          </dl>
+          </p>
+        </paragraphs>
+
+        <objectives>
+          <ul>
+            <li><p>Summarize different patterns using mathematics</p></li>
+            <li><p>Reflect about global trends</p></li>
+          </ul>
+        </objectives>
+
+        <paragraphs>
+          <title>Materials</title>
+          <ul>
+            <li><p>Student Workbook (<url href="https://mathceo-uci.github.io/betterWorld-sw.pdf">pdf</url> / <url href="https://mathceo-uci.github.io/betterWorld-workbook">web</url>)</p></li>
+          </ul>
+        </paragraphs>
+      </introduction>
+
+      <section xml:id="sec-sharing">
+        <title>Sharing What We Learned (5 min)</title>
+        <p>Students share things that they learned during <xref ref="chap-explore-the-world" text="type-global"/>.</p>
+      </section>
+
+      <section xml:id="sec-more-insights">
+        <title>More Insights (10 min)</title>
+        <p>Share more data to students, and analyze it together.</p>
+        <assemblage component="TODO">
+          <title>PENDING: data and topics to share</title>
+          <p>The source has only this one sentence. The <q>given list of options</q> mentioned in the introduction is not in the PDF. The image map lists a chart that was in the deleted Presentation Slides and could go here: The long-run history of child mortality, by Our World in Data (<url href="https://ourworldindata.org/child-mortality-in-the-past" visual="ourworldindata.org">child mortality</url>), CC BY 4.0.</p>
+        </assemblage>
+      </section>
+    </chapter>
+
+    <chapter xml:id="chap-resources">
+      <title>More Resources</title>
+      <p>Here are further valuable resources connected to the topic:
+        <ul>
+          <li><p><url href="https://ourworldindata.org" visual="ourworldindata.org">Our World In Data</url></p></li>
+          <li><p><url href="https://www.youtube.com/watch?v=WMmAWvFxp90" visual="www.youtube.com">Worldwide literacy statistics</url></p></li>
+        </ul>
+      </p>
+    </chapter>
+
+    <backmatter xml:id="backmatter">
+      <title>Backmatter</title>
+
+      <appendix xml:id="appendix-image-attributions">
+        <title>Image Attributions</title>
+
+        <p>The images listed below originate from an external source or an AI tool. All other images in this module were created by UCI MATH CEO and are released under the same license as the book, except the logos, which belong to their respective owners and are not covered by this license.</p>
+
+        <!-- Entry format, ordering, and xref anchoring: see -->
+        <!-- DOCUMENTATION/conventions.md, "Image attributions". -->
+        <ul>
+          <li><p><xref ref="preface-intro-instructor" text="custom">Landscape with a school and a market</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="chap-explore-the-world" text="custom">Globe</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="betterWorld-ws-isTheWorldBetter" text="custom">World map</xref>: made by UCI MATH CEO with <url href="https://www.naturalearthdata.com/" visual="naturalearthdata.com">Natural Earth</url> data. Public domain.</p></li>
+          <li><p><xref ref="betterWorld-ws-foodCards" text="custom">Healthy food</xref>: <url href="https://commons.wikimedia.org/wiki/File:Healthy_Food_-_Colourful_Fruit_and_Veg_-_50191699151.jpg" visual="commons.wikimedia.org">Healthy Food - Colourful Fruit and Veg</url> by formulatehealth, <url href="https://creativecommons.org/licenses/by/2.0/" visual="creativecommons.org">CC BY 2.0</url>.</p></li>
+          <li><p><xref ref="betterWorld-ws-noticeAndWonder" text="custom">Thinking boy</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="betterWorld-ws-noticeAndWonder" text="custom">Healthy diet bar charts</xref>: redrawn from <url href="https://ourworldindata.org/explorers/food-prices" visual="ourworldindata.org">Share of population that cannot afford a healthy diet, 2021</url> by Our World in Data, with data from FAO and World Bank, <url href="https://creativecommons.org/licenses/by/4.0/" visual="creativecommons.org">CC BY 4.0</url>.</p></li>
+          <li><p><xref ref="ex-diets-cameroon" text="custom">Flag of Cameroon</xref>: <url href="https://commons.wikimedia.org/wiki/File:Flag_of_Cameroon.svg" visual="commons.wikimedia.org">Flag of Cameroon</url>. Public domain.</p></li>
+          <li><p><xref ref="ex-diets-india" text="custom">Flag of India</xref>: <url href="https://commons.wikimedia.org/wiki/File:Flag_of_India.svg" visual="commons.wikimedia.org">Flag of India</url>. Public domain.</p></li>
+          <li><p><xref ref="betterWorld-ws-extremePoverty" text="custom">One dollar bill</xref>: <url href="https://commons.wikimedia.org/wiki/File:US_one_dollar_bill,_obverse,_series_2009.jpg" visual="commons.wikimedia.org">US one dollar bill, obverse, series 2009</url>. Public domain.</p></li>
+          <li><p><xref ref="ex-guess-the-trend" text="custom">Extreme poverty chart</xref>: <url href="https://ourworldindata.org/poverty" visual="ourworldindata.org">Share of population living in extreme poverty, 1990 to 2019</url> by Our World in Data, <url href="https://creativecommons.org/licenses/by/4.0/" visual="creativecommons.org">CC BY 4.0</url> (cropped).</p></li>
+          <li><p><xref ref="ex-literacy-describe" text="custom">Literacy chart</xref>: <url href="https://ourworldindata.org/literacy" visual="ourworldindata.org">Literacy rate, 1820 to 2022</url> by Our World in Data, <url href="https://creativecommons.org/licenses/by/4.0/" visual="creativecommons.org">CC BY 4.0</url> (cropped).</p></li>
+        </ul>
+      </appendix>
+
+      <xi:include href="./colophon.ptx"/>
+
+    </backmatter>
+  </book>
+</pretext>

@@ -1,0 +1,38 @@
+% Share of population that cannot afford a healthy diet, 2021,
+% with the percentage next to each bar.
+% Data: Our World in Data. betterWorld-dietsBars.tex and
+% betterWorld-dietsBarsValues.tex draw the same chart, without and with the
+% percentages. Make any change in both files.
+\begin{tikzpicture}
+  % ---------- Settings ----------
+  \def\longestbar{11.1cm}% length of the longest bar (India): sets the chart width
+  \def\barheight{0.44cm}%  thickness of each bar
+  \def\rowheight{0.6cm}%   distance from one bar to the next
+  \definecolor{countrybar}{RGB}{111,134,178}
+  \definecolor{worldbar}{RGB}{106,168,79}
+
+  % ---------- Data: name/percentage/color ----------
+  \def\chartdata{%
+    India/74.1/countrybar,
+    Cameroon/60.5/countrybar,
+    World/42.2/worldbar,
+    Nicaragua/34.2/countrybar,
+    Mexico/20.2/countrybar,
+    Bolivia/15.1/countrybar,
+    South Korea/1.5/countrybar,
+    United States/1.2/countrybar,
+    United Kingdom/0.4/countrybar%
+  }
+
+  % ---------- Drawing ----------
+  % x is a percentage. y is a row number, counted from the top.
+  \tikzset{x=\longestbar/74.1, y=-\rowheight}
+  \foreach \x in {10,20,...,70}
+    \draw[gray!40] (\x, 0.4) -- (\x, 9.6);
+  \foreach \name/\value/\barcolor [count=\row] in \chartdata {
+    \draw[\barcolor, line width=\barheight] (0, \row) -- (\value, \row);
+    \node[left] at (0, \row) {\name};
+    \node[right] at (\value, \row) {\value\%};
+  }
+  \draw[gray] (0, 0.4) -- (0, 9.6);
+\end{tikzpicture}

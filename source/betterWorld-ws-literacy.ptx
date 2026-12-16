@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="betterWorld-ws-literacy" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Literacy</title>
+  <page>
+    <p>
+      <ul>
+        <li><p>In 1820, only 12.05% of adults (aged 15+) in the world were literate (could both read and write).</p></li>
+        <li><p>In 1900, this almost doubled! 21.40% were literate.</p></li>
+      </ul>
+    </p>
+
+    <exercise xml:id="ex-literacy-trendline">
+      <statement>
+        <p>Complete the trendline with your predictions for the following 3 years. Plot them in the graph. You can plot more points if you want.
+          <ul>
+            <li><p>Year 1700: <fillin characters="6"/> %</p></li>
+            <li><p>Year 2020: <fillin characters="6"/> %</p></li>
+            <li><p>Year 2050: <fillin characters="6"/> %</p></li>
+          </ul>
+        </p>
+        <image width="95%">
+          <latex-image>
+            <xi:include parse="text" href="tikz/betterWorld-literacyAxes.tex"/>
+          </latex-image>
+          <shortdescription>Graph with two points plotted: about 12% in 1820 and about 21% in 1900. The horizontal axis is the year, from 1700 to 2050. The vertical axis goes from 0% to 100%.</shortdescription>
+        </image>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-literacy-describe" workspace="2cm">
+      <statement>
+        <p>You will then get data for 1950 and more. Use this to adjust your predictions. How could you describe this type of change? Try!</p>
+      </statement>
+      <solution>
+        <p>Answer key: Percentage of Literate population in the world</p>
+        <tabular halign="center" top="medium" left="minor" right="minor">
+          <row header="yes" bottom="medium"><cell>Year</cell><cell>Percentage</cell></row>
+          <row bottom="minor"><cell>1820</cell><cell>12.05%</cell></row>
+          <row bottom="minor"><cell>1870</cell><cell>19%</cell></row>
+          <row bottom="minor"><cell>1900</cell><cell>21%</cell></row>
+          <row bottom="minor"><cell>1950</cell><cell>36%</cell></row>
+          <row bottom="minor"><cell>2000</cell><cell>80.87%</cell></row>
+          <row bottom="medium"><cell>2020</cell><cell>86.71%</cell></row>
+        </tabular>
+        <figure xml:id="fig-chart-literacy">
+          <caption>Image from <url href="https://ourworldindata.org/literacy" visual="ourworldindata.org/literacy">Our World in Data</url>.</caption>
+          <image source="betterWorld-chart-literacy.png" width="100%">
+            <shortdescription>Line chart of the share of adults in the world who can read and write, rising from about 12% in 1820 to about 87% in 2022, with a small peak around 1940.</shortdescription>
+          </image>
+        </figure>
+        <assemblage component="TODO">
+          <title>PENDING: replace this screenshot</title>
+          <p>Replace the screenshot with a cleaner image of the chart. Our World in Data (<url href="https://ourworldindata.org/literacy" visual="ourworldindata.org">literacy</url>) probably offers it as a PNG or SVG download. Their data may have been updated, so check that the new chart still matches the answer key and the text.</p>
+        </assemblage>
+        <p>The trend is increasing. From 1970 or so until 2022, it has grown, but decelerating (grows slower each time).</p>
+        <p>The type of increase is almost linear at first, then it is piecewise linear, and then it grows slower each time. This makes sense, as we are getting closer to the 100% goal, so each time there is less amount possible for growth.</p>
+        <p>Questions that students can ask:
+          <ul>
+            <li><p>What about data before 1820?</p></li>
+            <li>
+              <p>What happened in 1900 that made this sharp peak in the graph?</p>
+              <assemblage component="TODO">
+                <title>Should this say 1940?</title>
+                <p>The source says 1900 (TG p. 28), but the sharp peak in the chart is around 1940.</p>
+              </assemblage>
+            </li>
+            <li><p>Will we ever reach 100% literacy, or close to that? (Say, 98%)</p></li>
+            <li>
+              <p>This is the world, but I wonder if the percentage is decreasing in some countries, but increasing/staying equal in other countries, or if it's decreasing in all/almost all countries.</p>
+              <assemblage component="TODO">
+                <title>Should this say increasing?</title>
+                <p>This sentence is the same as the one for extreme poverty. Literacy is going up, so the source may have meant <q>increasing in all/almost all countries</q>.</p>
+              </assemblage>
+            </li>
+          </ul>
+        </p>
+      </solution>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise xml:id="ex-literacy-same-everywhere" workspace="2cm">
+      <statement>
+        <p>Do you think that literacy rates are the same or close to the same in every country?</p>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-literacy-access" workspace="2cm">
+      <statement>
+        <p>Can you name a few reasons why people may not have access to education and literacy?</p>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-literacy-important" workspace="2cm">
+      <statement>
+        <p>Do you think that being able to read and write is important in today's world?</p>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-literacy-right" workspace="2cm">
+      <statement>
+        <p>Do you think that everyone has the right to education and literacy?</p>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-literacy-other-types" workspace="2cm">
+      <statement>
+        <p>Besides <q>read+write</q> literacy, what other types of <q>literacies</q> (skills) do you think exist in the world?</p>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-literacy-careers" workspace="2cm">
+      <statement>
+        <p>Which careers or professions can help increase literacy in the world?</p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

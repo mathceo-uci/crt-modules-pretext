@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="betterWorld-ws-isTheWorldBetter">
+  <title>A Better World?</title>
+  <page>
+    <image source="betterWorld-map-eightCountries.png" width="85%">
+      <shortdescription>World map with eight countries highlighted and labeled: United States, Mexico, Nicaragua, Bolivia, United Kingdom, Cameroon, India, and South Korea.</shortdescription>
+    </image>
+
+    <exercise xml:id="ex-better-than-before" workspace="2cm">
+      <statement>
+        <p><em>Is the world a better place than before?</em> Worse? Equal? How is it better? How is it worse?</p>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-evidence" workspace="2cm">
+      <statement>
+        <p>What evidence/reasons did you use to answer the previous questions?</p>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-year-born" workspace="1.5cm">
+      <statement>
+        <p>In what year (past or future) would you choose to be born? Why?</p>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-country-live" workspace="1.5cm">
+      <statement>
+        <p>In which country would you like to live? Why?</p>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-commit" workspace="1.5cm">
+      <statement>
+        <p>What do you plan to do in your future to make the world a better place to live? Commit to one thing!</p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

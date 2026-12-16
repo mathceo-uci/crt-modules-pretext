@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <xi:include href="./docinfo.ptx"/>
+  <book xml:id="betterWorld-sw">
+    <title>A Better World?</title>
+    <subtitle>Student Workbook</subtitle>
+
+    <frontmatter xml:id="frontmatter">
+      <xi:include href="./betterWorld-bibinfo.ptx"/>
+      <titlepage>
+        <titlepage-items/>
+      </titlepage>
+      <colophon>
+        <colophon-items/>
+      </colophon>
+      <xi:include href="./aboutMathCEO.ptx"/>
+      <xi:include href="./betterWorld-sw-intro.ptx"/>
+    </frontmatter>
+
+    <chapter xml:id="chap-explore-the-world">
+      <title>Explore the World (45 min)</title>
+      <introduction>
+        <image source="betterWorld-landscape.jpg" width="100%">
+          <shortdescription>Watercolor of a green valley with a small school, houses, and trees. Two people read on a bench, and a child and a dog stand near a woman at a market stall.</shortdescription>
+        </image>
+      </introduction>
+      <xi:include href="./betterWorld-ws-isTheWorldBetter.ptx"/>
+      <xi:include href="./betterWorld-ws-foodCards.ptx"/>
+      <xi:include href="./betterWorld-ws-noticeAndWonder.ptx"/>
+      <xi:include href="./betterWorld-ws-dietsAnalysis.ptx"/>
+      <xi:include href="./betterWorld-ws-moneySatisfaction.ptx"/>
+      <xi:include href="./betterWorld-ws-extremePoverty.ptx"/>
+      <xi:include href="./betterWorld-ws-literacy.ptx"/>
+    </chapter>
+
+    <backmatter xml:id="backmatter">
+      <title>Backmatter</title>
+
+      <appendix xml:id="appendix-image-attributions">
+        <title>Image Attributions</title>
+
+        <p>The images listed below originate from an external source or an AI tool. All other images in this module were created by UCI MATH CEO and are released under the same license as the book, except the logos, which belong to their respective owners and are not covered by this license.</p>
+
+        <!-- Entry format, ordering, and xref anchoring: see -->
+        <!-- DOCUMENTATION/conventions.md, "Image attributions". -->
+        <ul>
+          <li><p><xref ref="preface-introduction-student" text="custom">Globe</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="chap-explore-the-world" text="custom">Landscape with a school and a market</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="betterWorld-ws-isTheWorldBetter" text="custom">World map</xref>: made by UCI MATH CEO with <url href="https://www.naturalearthdata.com/" visual="naturalearthdata.com">Natural Earth</url> data. Public domain.</p></li>
+          <li><p><xref ref="betterWorld-ws-foodCards" text="custom">Healthy food</xref>: <url href="https://commons.wikimedia.org/wiki/File:Healthy_Food_-_Colourful_Fruit_and_Veg_-_50191699151.jpg" visual="commons.wikimedia.org">Healthy Food - Colourful Fruit and Veg</url> by formulatehealth, <url href="https://creativecommons.org/licenses/by/2.0/" visual="creativecommons.org">CC BY 2.0</url>.</p></li>
+          <li><p><xref ref="betterWorld-ws-noticeAndWonder" text="custom">Thinking boy</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="betterWorld-ws-noticeAndWonder" text="custom">Healthy diet bar charts</xref>: redrawn from <url href="https://ourworldindata.org/explorers/food-prices" visual="ourworldindata.org">Share of population that cannot afford a healthy diet, 2021</url> by Our World in Data, with data from FAO and World Bank, <url href="https://creativecommons.org/licenses/by/4.0/" visual="creativecommons.org">CC BY 4.0</url>.</p></li>
+          <li><p><xref ref="ex-diets-cameroon" text="custom">Flag of Cameroon</xref>: <url href="https://commons.wikimedia.org/wiki/File:Flag_of_Cameroon.svg" visual="commons.wikimedia.org">Flag of Cameroon</url>. Public domain.</p></li>
+          <li><p><xref ref="ex-diets-india" text="custom">Flag of India</xref>: <url href="https://commons.wikimedia.org/wiki/File:Flag_of_India.svg" visual="commons.wikimedia.org">Flag of India</url>. Public domain.</p></li>
+          <li><p><xref ref="betterWorld-ws-extremePoverty" text="custom">One dollar bill</xref>: <url href="https://commons.wikimedia.org/wiki/File:US_one_dollar_bill,_obverse,_series_2009.jpg" visual="commons.wikimedia.org">US one dollar bill, obverse, series 2009</url>. Public domain.</p></li>
+        </ul>
+      </appendix>
+
+      <xi:include href="./colophon.ptx"/>
+
+    </backmatter>
+  </book>
+</pretext>
