@@ -297,19 +297,6 @@
 
         <p>Then, students consider a situation where there are 10 friends and various possibilities for the number of hobbies, conceptualizing how this has an effect in the number of worlds.</p>
 
-        <objectives>
-          <ul>
-            <li><p>Use tree diagrams to count worlds.</p></li>
-          </ul>
-        </objectives>
-
-        <paragraphs>
-          <title>Materials</title>
-          <ul>
-            <li><p>Student Workbook (<url href="https://mathceo-uci.github.io/cuatroAmigos-sw.pdf">pdf</url> / <url href="https://mathceo-uci.github.io/cuatroAmigos-workbook">web</url>)</p></li>
-          </ul>
-        </paragraphs>
-
         <paragraphs>
           <title>Breakdown</title>
           <p>
@@ -324,6 +311,19 @@
             </li>
           </dl>
           </p>
+        </paragraphs>
+
+        <objectives>
+          <ul>
+            <li><p>Use tree diagrams to count worlds.</p></li>
+          </ul>
+        </objectives>
+
+        <paragraphs>
+          <title>Materials</title>
+          <ul>
+            <li><p>Student Workbook (<url href="https://mathceo-uci.github.io/cuatroAmigos-sw.pdf">pdf</url> / <url href="https://mathceo-uci.github.io/cuatroAmigos-workbook">web</url>)</p></li>
+          </ul>
         </paragraphs>
 
         <assemblage component="TODO">
