@@ -60,7 +60,7 @@
         </figure>
         <assemblage component="TODO">
           <title>PENDING: replace this screenshot</title>
-          <p>Replace the screenshot with a cleaner image of the chart. Our World in Data (<url href="https://ourworldindata.org/poverty" visual="ourworldindata.org">poverty</url>) probably offers it as a PNG or SVG download. Their data may have been updated, so check that the new chart still matches the answer key and the text.</p>
+          <p>Replace the screenshot with a cleaner image of the chart. Our World in Data (<url href="https://ourworldindata.org/poverty" visual="ourworldindata.org">poverty</url>) probably offers it as a PNG or SVG download (we need both, one for the web, and the other for the print pdf). Their data may have been updated, so check that the new chart still matches the answer key and the text.</p>
         </assemblage>
         <p>The trend is decreasing. Almost every year it decreases, except for a few cases. The type of decrease is approximately linear, or, one could say, piecewise linear.</p>
         <p>Questions that students can ask:

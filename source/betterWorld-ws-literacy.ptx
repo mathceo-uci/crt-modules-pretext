@@ -50,7 +50,7 @@
         </figure>
         <assemblage component="TODO">
           <title>PENDING: replace this screenshot</title>
-          <p>Replace the screenshot with a cleaner image of the chart. Our World in Data (<url href="https://ourworldindata.org/literacy" visual="ourworldindata.org">literacy</url>) probably offers it as a PNG or SVG download. Their data may have been updated, so check that the new chart still matches the answer key and the text.</p>
+          <p>Replace the screenshot with a cleaner image of the chart. Our World in Data (<url href="https://ourworldindata.org/literacy" visual="ourworldindata.org">literacy</url>) probably offers it as a PNG or SVG download (we need both, one for the web, and the other for the print pdf). Their data may have been updated, so check that the new chart still matches the answer key and the text.</p>
         </assemblage>
         <p>The trend is increasing. From 1970 or so until 2022, it has grown, but decelerating (grows slower each time).</p>
         <p>The type of increase is almost linear at first, then it is piecewise linear, and then it grows slower each time. This makes sense, as we are getting closer to the 100% goal, so each time there is less amount possible for growth.</p>

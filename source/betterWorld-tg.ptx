@@ -379,16 +379,18 @@
             <title><q>For the same reason as before</q>?</title>
             <p>In the second option, the reason given (the curve hits 0% before 1820) is not the same as the reason before it (the graph goes beyond 100%). Check the wording.</p>
           </assemblage>
-        </introduction>
 
-        <xi:include href="./betterWorld-ws-literacy.ptx"/>
-
-        <conclusion>
           <paragraphs>
             <title>Video: Worldwide literacy statistics (~2 min)</title>
             <p><video youtube="WMmAWvFxp90" width="80%"/></p>
           </paragraphs>
-        </conclusion>
+          <assemblage component="TODO">
+            <title>When should this video be shown?</title>
+            <p>The source does not say when to use this video, or whether it is for students. On the slides it comes after the worksheet and its solutions (TG p. 30). Ask the authors, then add a line that tells teachers when to show it.</p>
+          </assemblage>
+        </introduction>
+
+        <xi:include href="./betterWorld-ws-literacy.ptx"/>
       </section>
     </chapter>
 
