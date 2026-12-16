@@ -37,7 +37,7 @@ Line numbers are for core `34afc80` and will change over time; the re-check scri
 
 ### Not verified against core (version-stamped, but a different kind of claim)
 
-- **Measured settings (not stock behavior)**: the hyphenation-off decision, "micro-typography packages changed nothing", the wide-margin choice, and the 1.5em last-resort stretch were *measured on our own SW content under PreTeXt 2.49.1*, not read from stock core.
+- **Measured settings (not stock behavior)**: the decision to leave hyphenation on, "micro-typography packages changed nothing", the wide-margin choice, and the 1.5em last-resort stretch were *measured on our own SW content under PreTeXt 2.49.1*, not read from stock core.
   Re-measure these if the content or fonts change, not just when the CLI is upgraded.
 - **External bugs**: the Safari worksheet print-preview blank pages (a WebKit bug) are outside PreTeXt core; a CLI upgrade will not fix them.
 - **Inherent design**: "`*-print` targets emit `.tex` only" follows from `format="latex"` and is not a bug that will change.

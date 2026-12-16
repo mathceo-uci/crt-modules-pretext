@@ -60,7 +60,7 @@ Shared, module-agnostic infrastructure (copyright, website, colophon, aboutMathC
   - `css/` — HTML CSS (loaded via `html.css.extra`; the `@import` between these is relative to this folder, so they move together)
     + `custom-common.css` — shared HTML CSS; `@import`'d by `custom-tg.css` / `custom-sw.css`
     + `custom-tg.css` — TG-only HTML CSS (imports common); has the worksheet page-card
-    + `custom-sw.css` — SW-only HTML CSS (imports common); placeholder for now (each book type's file is injected via `project.ptx` stringparams)
+    + `custom-sw.css` — SW-only HTML CSS (imports common); puts the exercise number on the same line as its text (each book type's file is injected via `project.ptx` stringparams)
   - `latex/` — print/PDF only
     + `customPreambleLate.tex` — late LaTeX preamble; `\input` by each `*-print` target (design notes: [LaTeX preamble decisions](reference/latex-preamble-decisions.md))
 
