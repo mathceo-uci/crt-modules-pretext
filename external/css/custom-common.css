@@ -91,3 +91,38 @@ span[style*="margin-right:-25em"] {
 .sbsrow:has(> .sbspanel > .para) > .sbspanel > :is(.figure-like, .table-like) {
   display: block;
 }
+
+/* In a description list, such as a Breakdown, each term sits beside its
+   definition. When a definition ends in a bulleted or numbered list, the space
+   below that list pushes the next term down, but not the next definition, so
+   the two no longer line up. Removing that space lines them up again. The gap
+   between entries stays, because it comes from the next entry. */
+dl.description-list > dd :is(ul, ol) {
+  margin-bottom: 0;
+}
+
+/* ─── DEFINITIONS AS BOXES ───────────────────────────────────────────────────
+   The themes draw a <definition> without a box, under a heading such as
+   "Definition 1.6.1 Extreme Poverty". Here it is a full box, and its heading
+   shows only the title. A definition with no title keeps its name and number,
+   so its heading is never empty. Print does the same in
+   external/latex/customPreambleLate.tex.
+   The colors are theme variables, so the box follows light and dark mode. */
+.definition.definition-like:not(.knowl__content, .born-hidden-knowl) {
+  background-color: var(--knowl-background);
+  border: 2px solid var(--knowl-border-color);
+  border-radius: 4px;
+  padding: 0.8em 1em;
+}
+/* Remove the corner the Teaching Guide theme draws at the bottom left. */
+.definition.definition-like:not(.knowl__content, .born-hidden-knowl)::after {
+  display: none;
+}
+.definition.definition-like > .heading:first-child {
+  display: block;
+  margin-top: 0;
+  margin-bottom: 0.5em;
+}
+.definition.definition-like > .heading:has(.title) > :is(.type, .codenumber, .space) {
+  display: none;
+}

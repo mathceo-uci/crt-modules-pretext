@@ -19,6 +19,7 @@ Print/PDF only. PreTeXt exports the LaTeX for the modules with its own preamble,
 - **Green write-in `workspace` boxes** with a `grow` functionality.
 - **Fill-in rule thickness**: `\ptxfillinrule` (`1pt`), restating stock's hardcoded `0.3pt`.
 - **Back-colophon box**: widens the box (narrows stock's `0.15\textwidth` side insets to `0.08`) and turns off hyphenation, which the wider measure no longer needs.
+- **Definitions as boxes**: a `<definition>` prints as a light blue box whose heading shows only its title. → [definitions](conventions.md#definitions)
 - **Assemblages hidden in print**: `\RenewEnviron{assemblage}[3]{}` drops all TODOs (and any assemblage) from the PDF.
 - **Non-indented, space-separated paragraphs** (`parskip`); tighter chapter/preface/exercise/image spacing.
 - **Web addresses wrap instead of overflowing**: a line that ends in a link's address can run into the right margin. LaTeX is allowed to stretch the spaces a little more in such a line, so the address moves to the next line instead. → [why](reference/latex-preamble-decisions.md#a-little-last-resort-stretch-is-on)
@@ -55,9 +56,12 @@ Custom CSS overrides using built-in functionality that PreTeXt provides to add n
 
 See the files for details. Some notable rules:
 - **Worksheet floating page style** Worksheets get a border and shadow to separate them from the main content. This is a TG-only override.
+- **Notes as boxes** (TG only): a `<note>` is a full box whose heading shows only its title, without "Note" and a number. → [teacher tips](conventions.md#teacher-tips)
 - **`<tabular>` 100% width rule**: allows tables to have a full `width="100%"` instead of shrinking to their content. → [how to use it](conventions.md#tables)
 - **Exercise number runs in** (SW only, `tacoma` override): re-inlines an exercise's number with its first line, which the `tacoma` theme otherwise breaks onto a line of its own.
 - **Front-colophon menu ordering**: CSS reorders the Credits and License page last in the HTML Front Matter menu. → [authors & credits](conventions.md#authors-and-credits)
+- **Definitions as boxes**: the same box on the web, in both books. → [definitions](conventions.md#definitions)
+- **Terms line up in description lists**: in a Breakdown, an entry that ends in a list pushed the next term below its definition. The CSS removes the space under that list.
 - **Caption stays under a figure beside text**: stock PreTeXt puts the caption of a figure or table in a second row of the side-by-side, so beside a tall text panel the caption lands below all the text, far from its image. In a side-by-side that has a text panel, the CSS lays the figure or table panel out as one block, so the caption follows its image. → [version baseline](reference/version-baseline.md)
 
 ## Chapter introduction on the chapter page (`xsl/custom-html-sw.xsl`)

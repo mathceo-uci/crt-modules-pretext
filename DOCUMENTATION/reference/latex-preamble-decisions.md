@@ -54,7 +54,7 @@ That is expected, because LaTeX uses this extra stretch only for a paragraph it 
 The *style* is `<fillin textstyle="underline" mathstyle="shade"/>` in the publication file; the *thickness* is `\ptxfillinrule` (`1pt`) in the preamble, which restates PreTeXt's hardcoded 0.3pt rule (stock exposes no length to adjust).
 **The two must change together.**
 PreTeXt builds `\ptxfillintext` from `textstyle` and the preamble replaces it, so `textstyle` now drives **HTML only** — set it to `box` and print would still draw an underline, with no warning.
-The redefinition is `\ifdefined`-guarded, since PreTeXt emits that macro only for books whose source uses `<fillin>` and this preamble is shared by all four SW books.
+The redefinition is `\ifdefined`-guarded, since PreTeXt emits that macro only for books whose source uses `<fillin>` and this preamble is shared by every SW book.
 (`mathstyle` is unaffected — it defines a separate macro, `\fillinmath`, shared by LaTeX and MathJax.)
 
 ## Editing rules

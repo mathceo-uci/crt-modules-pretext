@@ -15,6 +15,7 @@ Source slides bold or color text for many different reasons — never map "looks
 
 - `<term>` — a word/phrase *being defined or introduced* (e.g. SET, FAVORITE MUSIC as a named aspect). It is not a bold switch — never wrap a step/exercise number (like `1)`) or a bolded option/label in it.
 - `<em>` — inline emphasis. (PreTeXt has no `<strong>`; `<em>` is the only emphasis element.)
+- Words in another language — use `<em>` too, not `<foreign>`: with Spanish text, `<foreign>` makes pdflatex stop with an error.
 - `<alert>` — **only** genuine inline alerting (a key warning/equation). Never for headings or labels.
 - Headings and labels are structure, not emphasis — use a `<title>`. This covers prompt labels ("Key principles:", "Example:", "Discuss:") via `<paragraphs><title>...</title>`, and a list item's lead-in label (e.g. the `sec-introduction` discussion aspects "Longest word", "Where is Spanish spoken?") via `<li><title>...</title><p>...</p></li>` — never `<li><p><term>...:</term> ...</p></li>`.
 - When unsure, prefer `<term>`/`<em>` over `<alert>`.
@@ -38,7 +39,7 @@ A Breakdown is a **description list** (`<dl>`, wrapped in a `<p>`), one `<li>` p
 Do **not** use `<ol marker="i">`: paired with a `type-global-title` xref it double-numbers (roman i, ii *and* "Activity N.N" — see [Don't hard-code numbers](#dont-hard-code-numbers-or-list-markers)). Splitting the number (term) from the title and summary (definition) also keeps all three live via `<xref>`. Two edge cases: for a breakdown item with no backing section, use a literal `<title>` (cuatroAmigos ch. 2's "5 Friends"); for a section not yet created, keep a `<xref provisional="…"/>` in the title.
 
 ### Chapter `<introduction>` order
-Initial text first, then goals, materials, and the breakdown `<paragraphs>` — in that sequence, before any other content (e.g. "On Cultural Appropriation").
+Initial text first, then the breakdown `<paragraphs>`, goals, and materials — in that sequence, before any other content (e.g. "On Cultural Appropriation").
 
 ### Checklist items
 Go inside `<paragraphs><title>Checklist</title>` within `<introduction>`.
@@ -51,6 +52,12 @@ Go inside `<paragraphs><title>Checklist</title>` within `<introduction>`.
 
 ### Teaching Guide intro
 A Teaching Guide intro in a subsubsection uses `<introduction>` (no title) — not `<paragraphs><title>Teaching Guide</title>`.
+
+### Definitions
+Put a definition that students need in a `<definition>` with a `<title>` and a `<statement>`. It shows as a box with the title at the top, on the web and in print. Worked example: `def-extreme-poverty` in `betterWorld-ws-extremePoverty.ptx`. A definition cannot be a panel of a `<sidebyside>`, so a picture that goes with it belongs inside the `<statement>`.
+
+### Teacher tips
+In a Teaching Guide, put a tip that should stand out in a `<note>` with a `<title>`. It shows as a box with the title at the top. Worked example: "Time management tips" in `betterWorld-tg-intro.ptx`. Do not use `<assemblage>`, which is only for [TODOs](#todos-and-assemblages).
 
 ### `<backmatter>` requires `<appendix>` wrappers
 `<p>`, `<image>`, `<paragraphs>` cannot go directly inside `<backmatter>` — block content needs a wrapper. Always wrap in `<appendix xml:id="..."><title>...</title>...</appendix>`.
@@ -248,6 +255,9 @@ Each TG Materials list opens with the module's Student Workbook, both formats, o
 
 Web folder is the `{module}-workbook` that `publish.py` writes; PDF is `{module}-sw.pdf` at the site root.
 
+### Pointing teachers to a worksheet
+In Teaching Guide text, write "the Student Workbook page for" and then a link to the worksheet, never a page number: `Point students to the Student Workbook page for <xref ref="hawaii-ws-lengths" text="type-global-title"/>`.
+
 ### Material / BLM links
 Use `(<url href="external/{module}-blm-{name}.pdf">pdf</url>)` in the Materials list (diaMuertos style; `external/` is the folder itself), and repeat the link at the manipulative's point of use in the activity body when it has one.
 
@@ -311,7 +321,7 @@ The **byline and credit** live in `{module}-bibinfo.ptx`, shared by that module'
 
 - **`<credit>` is two different elements, told apart by their children.** `{title, author+}` renders on the **title page**; `{role, entity}` renders on the **copyright page** (print) and the Credits and License page (HTML), as `**role**: entity`. The stylesheets select with predicates — `credit[title]` vs `credit[role]` — so mixing the children gives an element that matches neither and renders **nowhere**, with no error.
 - **Inside a `<credit>`, an author's institution must be nested in `<affiliation>`.** The title-page template prints `affiliation/institution` only; a bare `<institution>` is silently dropped there — the name renders and the institution just never appears. The main `<author>` byline is the asymmetric case: it does honour a bare `<institution>`.
-- **The title-page credits are the per-module part of `bibinfo`.** Both `<credit>` groups (Authors, and Editor and PreTeXt Production) are written out in each `{module}-bibinfo.ptx`; the editor group is identical in all four, so change it in all four. The copyright-page editing credit, copyright, licence and website are shared, so `{module}-bibinfo.ptx` `xi:include`s `editorCredit.ptx`, `copyright.ptx` and `website.ptx` rather than restating them. Do not copy those into a module's bibinfo.
+- **The title-page credits are the per-module part of `bibinfo`.** Both `<credit>` groups (Authors, and Editor and PreTeXt Production) are written out in each `{module}-bibinfo.ptx`; the editor group is identical in every module, so change it in all of them. The copyright-page editing credit, copyright, licence and website are shared, so `{module}-bibinfo.ptx` `xi:include`s `editorCredit.ptx`, `copyright.ptx` and `website.ptx` rather than restating them. Do not copy those into a module's bibinfo.
 - **`<author>` must come first**: the schema is `(Author+, Editor*)?` followed by an interleaved group holding `credit`, `date`, `website`, `copyright`. Order within that group is free; authors are not.
 - **`<contributors>` inside a `<preface>`** is the third option, giving a dedicated Contributors page with department/institution/email per person. Unused here; worth it only for a long list.
 

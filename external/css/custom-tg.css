@@ -40,3 +40,28 @@ body:not(.letter):not(.a4) section.worksheet {
 body:not(.letter):not(.a4) section.worksheet > .heading {
   margin-top: 0;
 }
+
+/* ─── NOTES AS BOXES (teacher tips) ──────────────────────────────────────────
+   The theme draws a <note> with a line down its left side and a heading such
+   as "Note 0.0.1 Time management tips". Here a note is a full box, and its
+   heading shows only the title. A note with no title keeps "Note" and its
+   number, so its heading is never empty.
+   The colors are theme variables, so the box follows light and dark mode. */
+.note.remark-like:not(.knowl__content, .born-hidden-knowl) {
+  background-color: var(--knowl-background);
+  border: 2px solid var(--knowl-border-color);
+  border-radius: 4px;
+  padding: 0.8em 1em;
+}
+/* Remove the corner the theme draws at the bottom of the left line. */
+.note.remark-like:not(.knowl__content, .born-hidden-knowl)::after {
+  display: none;
+}
+.note.remark-like > .heading:first-child {
+  display: block;
+  margin-top: 0;
+  margin-bottom: 0.5em;
+}
+.note.remark-like > .heading:has(.title) > :is(.type, .codenumber, .space) {
+  display: none;
+}

@@ -2,7 +2,7 @@
 
 # Building
 
-Building a module, where `{module}` is the module's code (e.g. `hawaii`, `diaMuertos`, `palabras`, `cuatroAmigos`):
+Building a module, where `{module}` is the module's code (e.g. `hawaii`, `diaMuertos`, `palabras`, `cuatroAmigos`, `betterWorld`):
 ```bash
 pretext build {module}-tg-web       # Teaching Guide (tg) HTML build
 pretext build {module}-sw-web       # Student Workbook (sw) HTML build
@@ -74,7 +74,7 @@ So: plain build for normal work; `-g` whenever an asset is stale, was deleted, o
 
 We publish web output and the Student Workbook PDFs by copying them into a **separate site repository**, `mathceo-uci.github.io`, with `scripts/publish.py`, **not** `pretext deploy`. Stock deploy stages whatever is currently built and pushes it all at once (stale targets, full `external/` folders), and has no per-target option.
 
-Every HTML build copies the *whole* shared `external/` folder — all four modules' images — into one target, though the target uses only its own. That folder is ~85 MB and any single target needs ~20 MB of it; the waste grows as modules are added. **Stripping** deletes the media a build never references, cutting it to the ~20 MB it actually uses (`output/` only, never source). It also deletes the JS/CSS source maps (`*.map`, `*.map.gz`, ~23 MB) that PreTeXt bundles into `_static`: the deployed site never loads them — they exist only to debug PreTeXt's minified code in a browser's DevTools. The strip step always runs, so these unused files can't reach the site.
+Every HTML build copies the *whole* shared `external/` folder — every module's images — into one target, though the target uses only its own. Most of that copy is wasted, and the waste grows as modules are added. **Stripping** deletes the media a build never references (`output/` only, never source). It also deletes the JS/CSS source maps (`*.map`, `*.map.gz`) that PreTeXt bundles into `_static`: the deployed site never loads them — they exist only to debug PreTeXt's minified code in a browser's DevTools. The strip step always runs, so these unused files can't reach the site.
 
 `publish.py` publishes **one target at a time** and does **no git** — it builds, strips, and writes into a local site folder (a checkout of the site repository); you commit and push that folder yourself.
 It refuses to publish a target whose source still has a `\restrictedimage` placeholder (see [Restricted images](conventions.md#restricted-images-restrictedimage-placeholders)). It checks every target before building anything, and lists the files that still have one.
@@ -109,7 +109,7 @@ Why a separate repo and no git here:
 ### `scripts/strip_external.py` (standalone inspector)
 
 `publish.py` imports its strip step from here, but you can also run it directly to see what would be removed.
-Every HTML build copies the *whole* shared `external/` tree into `output/<target>/external/`, so each target carries all modules' images even though it uses only its own (Hawaii's TG build is ~79 MB of external, ~17 MB of it actually referenced).
+Every HTML build copies the *whole* shared `external/` tree into `output/<target>/external/`, so each target carries all modules' images even though it uses only its own.
 It deletes the media files (images, PDFs) the build's HTML/JS/CSS never reference, and leaves every non-media file (CSS, etc.) alone so an indirect `@import` can't break.
 Dry-run by default; `--apply` deletes.
 

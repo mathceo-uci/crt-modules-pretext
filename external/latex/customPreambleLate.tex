@@ -19,6 +19,7 @@
 %    Assemblages . suppressed (they hold author TODOs, not student text).
 %    Fill-ins .... simpler, better-looking blank than the default.
 %    Exercises ... workspace drawn as a green box (see \workspacestyle).
+%    Definitions . light blue box, with only the title as its heading.
 %    Chapters .... centred opener — a coloured "Part N" badge + enlarged title.
 %    Blue accent . exblue on exercise titles/numbers, enumerate labels, \ptxlititle.
 %    Worksheets .. custom page layout — title centred in a running header,
@@ -740,6 +741,24 @@
     \null\thispagestyle{empty}\clearpage
   \fi
 }%
+% ---- Definitions as boxes -------------------------------------------
+% PreTeXt prints a <definition> without a box, under a heading such as
+% "Definition 1.6.1 Extreme Poverty", with a small diamond at the end.
+% Here it is a light blue box whose heading shows only the title. A
+% definition with no title keeps its name and number.
+% The arguments are PreTeXt's: #1 name, #2 title, #3 creator, #4 label.
+% PreTeXt defines this box only in books that use <definition>, so the
+% test leaves the other books alone.
+\ifdefined\definition
+  \tcbset{ definitionstyle/.style={size=normal, boxrule=0.6pt, arc=2pt,
+    colback=exblue!6!white, colframe=exblue!50!white,% ADJUST: box colours
+    coltitle=black, fonttitle=\blocktitlefont\bfseries, blockspacingstyle,
+    % Set the title inside the box, so no line separates it from the text.
+    detach title, before upper={\ptxsetparstyle\tcbtitle\par}} }%
+  \renewtcolorbox[use counter from=block]{definition}[4]{%
+    title={\notblank{#2}{#2\notblank{#3}{\space(#3)}{}}{#1~\thetcbcounter}},
+    phantomlabel={#4}, breakable, definitionstyle}%
+\fi
 % ---- Back colophon --------------------------------------------------
 % PreTeXt centres the colophon in a box inset 0.15\textwidth on each
 % side. That leaves a short measure, and LaTeX hyphenates to fill it,
