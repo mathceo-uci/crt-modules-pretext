@@ -40,8 +40,6 @@ First-pass ingestion complete (both chapters + all four worksheets; `cuatroAmigo
 
 ## A Better World?
 The first draft has both books and all seven worksheets. Most open questions are TODO notes in the Teaching Guide. The other tasks are:
-- [ ] Review the draft against the source PDF, chapter by chapter.
-- [ ] Decide whether the Money & Satisfaction worksheet needs blank axes. The source asks students to plot, but has no graph.
 - [ ] Add a cover, `external/betterWorld-cover.pdf`. Until it exists, `publish.py` publishes the Student Workbook PDF without one. Credit it in the SW image attributions (see [Image attributions](conventions.md#image-attributions-appendix-image-attributions)).
 - [ ] Fix the Our World in Data logo on page 2 of `external/betterWorld-blm-solutionsLarge.pdf`. It is cut off in the Google Slides file too.
 - [ ] Write the More Insights activity (`sec-more-insights`). The source has one sentence for it.
