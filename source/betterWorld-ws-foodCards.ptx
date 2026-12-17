@@ -20,10 +20,18 @@
         </li>
       </ul>
     </p>
+  </page>
+
+  <page>
+    <p>Nutrition experts suggest filling half of each meal with fruits and vegetables, about a quarter with grains, and a quarter with protein, and drinking water.</p>
+
+    <image source="betterWorld-healthyPlate.jpg" width="90%">
+      <shortdescription>Watercolor of a healthy plate: a plate split into fruits, vegetables, grains and protein, with fruits and vegetables filling half the plate, and a glass of water beside it. Labels in English and Spanish.</shortdescription>
+    </image>
 
     <exercise xml:id="ex-share-menu" workspace="3cm">
       <statement>
-        <p>Share your 6-card menu. Is this a healthy diet? Would you eat this often? Why?</p>
+        <p>Share your 6-card menu. Compare your 6 cards with the healthy plate. Which parts of the plate do you have? Which part is missing? Which cards don't fit any part? Is this a healthy diet? Would you eat this often? Why?</p>
       </statement>
     </exercise>
   </page>

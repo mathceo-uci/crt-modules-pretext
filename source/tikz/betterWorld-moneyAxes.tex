@@ -1,0 +1,35 @@
+% Blank axes for plotting weekly salary against level of satisfaction.
+% The 9 salaries from the table are evenly spaced on the page, not by value.
+\begin{tikzpicture}
+  % ---------- Settings ----------
+  \def\plotwidth{10cm}%  length of the salary axis
+  \def\plotheight{5.5cm}% length of the satisfaction axis
+
+  % ---------- Drawing ----------
+  \begin{axis}[
+    % size, without counting the labels
+    scale only axis, width=\plotwidth, height=\plotheight,
+    % range shown: a little more than the numbers, to leave room for the arrows
+    xmin=0, xmax=10,
+    ymin=0, ymax=11,
+    % numbers on the axes: the table's salaries, one per position
+    xtick={1,...,9},
+    xticklabels={\$10, \$100, \$150, \$200, \$300, {\$1,000}, {\$10,000}, {\$100,000}, {\$1,000,000}},
+    x tick label style={rotate=45, anchor=north east, font=\small},
+    ytick={0,1,...,10},
+    % light grid to help place the points
+    xmajorgrids, ymajorgrids,
+    grid style={gray!50, dashed},
+    % labels at the ends of the axes
+    xlabel={Weekly salary (USD)},
+    every axis x label/.style={at={(rel axis cs:0.5,0)}, anchor=north, yshift=-1.7cm},
+    ylabel={Level of satisfaction},
+    every axis y label/.style={at={(rel axis cs:0,1)}, anchor=south west},
+    % look
+    axis lines=left,
+    axis line style={thick, -{Latex}},
+    tick align=center,
+    tick style={black},
+  ]
+  \end{axis}
+\end{tikzpicture}

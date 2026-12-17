@@ -125,15 +125,11 @@
             <title>Checklist</title>
             <ul>
               <li><p>Play a drafting game to build a 6-card diet.</p></li>
-              <li><p>Analyze the diets using the plate guide.</p></li>
+              <li><p>Analyze the diets using the <xref ref="betterWorld-ws-foodCards" text="custom">plate guide</xref>.</p></li>
             </ul>
           </paragraphs>
-          <assemblage component="TODO">
-            <title>PENDING: plate guide</title>
-            <p>The checklist mentions a plate guide, but the source PDF does not include one. Add it, or change this line.</p>
-          </assemblage>
 
-          <p>Students first play a simple drafting game (cards being passed each round) to build a diet, which they will determine how healthy it is. The idea of this game is to make the situation that follows (about food affordability) more concrete, and with an idea about what a healthy diet is, and which obstacles (economic and of other type) are towards getting a healthy diet.</p>
+          <p>Students play a drafting game, passing cards each round, to build a 6-card diet. Then they use the <xref ref="betterWorld-ws-foodCards" text="custom">plate guide</xref> to decide how healthy their diet is. The game makes the next part, about food affordability, more concrete. It also gives students a shared idea of what a healthy diet looks like and what gets in the way of eating one, money and other obstacles.</p>
         </introduction>
 
         <subsection xml:id="subsec-rules-of-the-game">
@@ -156,11 +152,7 @@
               </ul>
             </p>
             <p>Continue until everyone has 6 cards face down. That's their diet (for example, their lunch, or the food during one day). Passing cards must be synchronized to avoid confusions. For example, when students first pass 5 cards to the right, they do it at the exact same time.</p>
-            <p>Then, students share the 6-card menu. Ask, <q><em>Is this a healthy diet? Would you eat this many days? Why?</em></q> Make sure that this discussion is evidence based on National Guidelines about healthy diets. You can use the next page as a guideline</p>
-            <assemblage component="TODO">
-              <title>PENDING: which page is the guideline?</title>
-              <p>The text says <q>the next page</q>. In the source, the next pages are the worksheet and the food ratings. It may mean the missing plate guide. Turn this into an xref.</p>
-            </assemblage>
+            <p>Then, students share the 6-card menu. Ask, <q><em>Is this a healthy diet? Would you eat this many days? Why?</em></q> Make sure that this discussion is evidence based on National Guidelines about healthy diets. You can use the <xref ref="betterWorld-ws-foodCards" text="custom">plate guide</xref> as a guideline.</p>
             <paragraphs>
               <title>Scoring (optional)</title>
               <p>Just for fun, reveal the ratings (<url href="external/betterWorld-blm-foodRatings.pdf">pdf</url>) (from -1 to 5) for each food (these are game ratings and may differ a bit from reality, so they are idealized), and have them add the values on their cards. The players with the highest sum win the game!</p>
@@ -174,11 +166,7 @@
           <title>Notice &amp; Wonder</title>
           <introduction>
             <p>Show the bar graph, and ask students to think about what they notice, and what they wonder. Give them 1 minute of quiet thinking time. If many students are confused, you can explain just a bit, but otherwise, try to keep explanations at minimum, so that students are the ones taking ownership of the knowledge.</p>
-            <assemblage component="TODO">
-              <title>Page reference</title>
-              <p>Change <q>the next page</q> below to an xref to the Healthy Diets: Analysis worksheet.</p>
-            </assemblage>
-            <p>Note that the percentage values are not displayed (they are displayed in the next page). This is so that students focus on the visual part (the lengths of the bar), and wonder if the values are absolute (number of people) or relative (percentage).</p>
+            <p>Note that the percentage values are not displayed (they are displayed on the Student Workbook page for <xref ref="betterWorld-ws-dietsAnalysis" text="type-global-title"/>). This is so that students focus on the visual part (the lengths of the bar), and wonder if the values are absolute (number of people) or relative (percentage).</p>
             <p>Go in order: first have students share what they notice, and then what they wonder.</p>
           </introduction>
 
@@ -275,6 +263,11 @@
                   </li>
                 </dl>
               </p>
+            </paragraphs>
+
+            <paragraphs>
+              <title>The salary axis</title>
+              <p>The salaries on the graph are evenly spaced on the page, but not in value: the jump from $10 to $100 takes the same space as the jump from $100,000 to $1,000,000. Ask students what they notice about this. It previews why real income data is often shown on a logarithmic scale.</p>
             </paragraphs>
           </introduction>
 
@@ -473,6 +466,7 @@
           <li><p><xref ref="chap-explore-the-world" text="custom">Globe</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
           <li><p><xref ref="betterWorld-ws-isTheWorldBetter" text="custom">World map</xref>: made by UCI MATH CEO with <url href="https://www.naturalearthdata.com/" visual="naturalearthdata.com">Natural Earth</url> data. Public domain.</p></li>
           <li><p><xref ref="betterWorld-ws-foodCards" text="custom">Healthy food</xref>: <url href="https://commons.wikimedia.org/wiki/File:Healthy_Food_-_Colourful_Fruit_and_Veg_-_50191699151.jpg" visual="commons.wikimedia.org">Healthy Food - Colourful Fruit and Veg</url> by formulatehealth, <url href="https://creativecommons.org/licenses/by/2.0/" visual="creativecommons.org">CC BY 2.0</url>.</p></li>
+          <li><p><xref ref="betterWorld-ws-foodCards" text="custom">Healthy plate</xref>: Image generated with Claude (Anthropic), 2026, based on <url href="https://www.myplate.gov/" visual="myplate.gov">MyPlate</url> by the USDA (public domain). Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
           <li><p><xref ref="betterWorld-ws-noticeAndWonder" text="custom">Thinking boy</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
           <li><p><xref ref="betterWorld-ws-noticeAndWonder" text="custom">Healthy diet bar charts</xref>: redrawn from <url href="https://ourworldindata.org/explorers/food-prices" visual="ourworldindata.org">Share of population that cannot afford a healthy diet, 2021</url> by Our World in Data, with data from FAO and World Bank, <url href="https://creativecommons.org/licenses/by/4.0/" visual="creativecommons.org">CC BY 4.0</url>.</p></li>
           <li><p><xref ref="ex-diets-cameroon" text="custom">Flag of Cameroon</xref>: <url href="https://commons.wikimedia.org/wiki/File:Flag_of_Cameroon.svg" visual="commons.wikimedia.org">Flag of Cameroon</url>. Public domain.</p></li>

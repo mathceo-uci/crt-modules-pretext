@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<worksheet xml:id="betterWorld-ws-moneySatisfaction">
+<worksheet xml:id="betterWorld-ws-moneySatisfaction" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Money &amp; Satisfaction</title>
   <page>
     <p>Many studies have concluded that money helps towards satisfaction, or happiness, but sometimes it actually backfires. (Too much of a thing is bad!)</p>
     <p>Assume that <term>satisfaction</term> is a variable between 0 and 10.</p>
 
-    <exercise xml:id="ex-money-plot" workspace="6cm">
+    <exercise xml:id="ex-money-plot">
       <statement>
         <p>Plot a possible relation between Money (weekly salary) and satisfaction. Complete the table as well.</p>
         <tabular halign="center" top="medium" left="minor" right="minor" rowstretch="1.4">
           <col halign="left"/>
           <col/>
           <row header="yes" bottom="medium">
-            <cell>Money (weekly salary in USD)</cell><cell>Level of Satisfaction</cell>
+            <cell>Money (weekly salary in USD)</cell><cell>Level of Satisfaction (0 to 10)</cell>
           </row>
           <row bottom="minor"><cell>$10</cell><cell><nbsp/></cell></row>
           <row bottom="minor"><cell>$100</cell><cell><nbsp/></cell></row>
@@ -22,16 +22,17 @@
           <row bottom="minor"><cell>$1,000</cell><cell><nbsp/></cell></row>
           <row bottom="minor"><cell>$10,000</cell><cell><nbsp/></cell></row>
           <row bottom="minor"><cell>$100,000</cell><cell><nbsp/></cell></row>
-          <row bottom="minor"><cell>$1,000,000</cell><cell><nbsp/></cell></row>
-          <row bottom="medium"><cell><nbsp/></cell><cell><nbsp/></cell></row>
+          <row bottom="medium"><cell>$1,000,000</cell><cell><nbsp/></cell></row>
         </tabular>
+        <image width="85%">
+          <latex-image>
+            <xi:include parse="text" href="tikz/betterWorld-moneyAxes.tex"/>
+          </latex-image>
+          <shortdescription>Blank graph. The horizontal axis is the weekly salary in US dollars, with the 9 salaries from the table evenly spaced: $10, $100, $150, $200, $300, $1,000, $10,000, $100,000 and $1,000,000. The vertical axis is the level of satisfaction, from 0 to 10.</shortdescription>
+        </image>
       </statement>
     </exercise>
 
-    <assemblage component="TODO">
-      <title>Add blank axes for this graph?</title>
-      <p>The source slide (Student Workbook p. 5) asks students to plot, and has the label <q>Level of Satisfaction</q>, but it has no axes. Maybe a blank graph needs to be added here. The salaries in the table go from $10 to $1,000,000, so an evenly spaced money axis would not work.</p>
-    </assemblage>
   </page>
 
   <page>
