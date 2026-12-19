@@ -215,6 +215,9 @@ The including file's root must declare `xmlns:xi="http://www.w3.org/2001/XInclud
 
 Run `pretext generate latex-image` (or `-g`) before building if SVGs are missing. 
 
+### Charts and graphs
+Draw a graph with numbered axes with pgfplots, which the shared preamble loads. Put the settings someone may want to change, such as `\plotwidth` and `\plotheight`, in a "Settings" block at the top of the file, before the drawing. Worked examples: `betterWorld-povertyAxes.tex` and `betterWorld-literacyAxes.tex`. A simple picture without numbered axes, such as the bar charts in `betterWorld-dietsBars.tex`, can be drawn with plain TikZ, with its settings on top the same way.
+
 ### Comments inside LaTeX code use `%`
 The contents of `<latex-image>`, `<latex-image-preamble>`, and the LaTeX macro blocks in `docinfo.ptx` are LaTeX code. Write comments there as LaTeX comments, with `%` at the start of each line. Use `<!-- … -->` only between XML elements.
 
