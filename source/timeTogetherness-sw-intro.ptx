@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preface xml:id="preface-introduction-student" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Introduction</title>
+
+  <p><em>Let's discover how people spend their time through life!</em></p>
+
+  <sidebyside widths="55% 40%" margins="0% 0%" valign="middle">
+    <stack>
+      <p>How do people's time with others change through the years? Let's look at the trends, analyze graphs, and reflect together!</p>
+      <p><xref ref="chap-time-spent-with-others" text="title"/></p>
+      <p><xref ref="chap-exploring-loneliness" text="title"/></p>
+    </stack>
+    <image source="timeTogetherness-nightSky.jpg">
+      <shortdescription>A person with a bright flashlight stands alone on top of a rocky hill under a starry night sky.</shortdescription>
+    </image>
+  </sidebyside>
+
+  <assemblage component="TODO">
+    <title>Structure: topics split in two</title>
+    <p>The cover slide (TG p. 2) has one list of topics, split here in two. Check the split.</p>
+  </assemblage>
+
+  <paragraphs>
+    <title>Math Topics</title>
+    <ul>
+      <li><p>making sense of data</p></li>
+      <li><p>situations and 2D graphs</p></li>
+      <li><p>growth trends</p></li>
+      <li><p>projections</p></li>
+      <li><p>real world data</p></li>
+    </ul>
+  </paragraphs>
+
+  <objectives>
+    <title>Enrichment</title>
+    <ul>
+      <li><p>loneliness in the U.S.</p></li>
+      <li><p>cultural exchanges</p></li>
+      <li><p>giving voice to students</p></li>
+    </ul>
+  </objectives>
+</preface>

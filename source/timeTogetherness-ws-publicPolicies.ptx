@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="timeTogetherness-ws-publicPolicies">
+  <title>Public policies to help decrease the time being alone for seniors</title>
+  <shorttitle>Public Policies</shorttitle>
+  <page>
+    <assemblage component="TODO">
+      <title>Structure: title and icons of the policies page</title>
+      <p>The slide's title (TG p. 25) is too long for the printed header, which shows the short title, the activity's name. So in print the full title does not appear. The icons are left out.</p>
+    </assemblage>
+    <p>
+      <ul>
+        <li><p><alert>Your mentor will read the policy cards, 1 by 1.</alert> First team to raise hands picks that card!</p></li>
+        <li><p>You can <alert>change</alert> policies, exchanging your card.</p></li>
+        <li><p><alert>You will have 3 minutes</alert> to prepare what you will say about the policy. You can add or modify information.</p></li>
+        <li><p><alert>Teams present:</alert> You will be asked about:
+          <ul>
+            <li><p>1 PRO of the policy</p></li>
+            <li><p>1 CON of the policy</p></li>
+          </ul>
+        </p></li>
+        <li><p><alert>Voting:</alert> individual voting for the 2 best public policies. (Each student votes for 2!)</p></li>
+      </ul>
+    </p>
+
+    <definition xml:id="def-public-policies">
+      <title>What are Public Policies?</title>
+      <statement>
+        <p>rules, laws, or programs that the government makes to help solve problems and make life better for people.</p>
+        <p>Example: If a city decides to build more parks so people can exercise and have fun, that's a public policy!</p>
+      </statement>
+    </definition>
+  </page>
+</worksheet>

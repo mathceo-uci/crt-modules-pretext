@@ -19,7 +19,7 @@ See `project.ptx` and [File structure & naming](file-structure.md).
 - **[Building](building.md)**:  build command for different export formats, common build errors and how to deal with them.
 - **[PreTeXt customization for the modules](customizations.md)**: everything this repo adds or changes on top of stock PreTeXt (overrides, custom LaTeX preamble, styles, renames, custom TODOs, growing response boxes in print), built against PreTeXt 2.57.0, each linked to its detail. Start here if you know PreTeXt and want the non-standard parts.
 - **[PreTeXt authoring conventions](conventions.md)**: pick tags by meaning, and avoid the mistakes that build without error but silently drop or mangle content — includes a [silent-failure quick-index](conventions.md#silent-failure-quick-index). Covers elements, images & media, TODOs, tables, latex-image/TikZ, `<xref>`, links, authors & credits, and response/workspace.
-- **[Ingesting a new module](ingesting-a-module.md)**: the 8-step workflow, the PyMuPDF image extractor, and the faithful-ingestion `[[[ … ]]]` marker.
+- **[Ingesting a new module](ingesting-a-module.md)**: the 9-step workflow, the PyMuPDF image extractor, the faithful-ingestion `[[[ … ]]]` marker, and when a structural change needs a TODO.
 - **[Pending tasks](pending-tasks.md)**: the open task list per module.
 - **[Contributing](contributing.md)**: how we use git, how to write docs and comments, and where each kind of information goes.
 

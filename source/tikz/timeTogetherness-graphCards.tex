@@ -1,0 +1,42 @@
+% The six graph cards, without labels, in two columns: alone, family /
+% friends, partner / children, coworkers. Students match each card to a
+% group of people. Needs the table \timedata from timeTogetherness-data.tex.
+% timeTogetherness-graphCardsLabeled.tex is the same grid with the labels.
+\begin{tikzpicture}
+  % ---------- Settings ----------
+  \def\cardwidth{6cm}% width of one card's axes
+  \def\cardheight{3cm}% height of one card's axes
+  \def\colgap{7.6cm}% distance between the left edges of the two columns
+  \def\rowgap{4.3cm}% distance between the bottoms of two rows
+
+  % ---------- Drawing ----------
+  \pgfplotsset{timecard/.style={
+    scale only axis, width=\cardwidth, height=\cardheight,
+    xmin=0, xmax=80, ymin=0, ymax=8,
+    xtick={0,10,...,80}, ytick={0,1,...,8},
+    ticklabel style={font=\scriptsize},
+    ylabel={hours}, ylabel style={font=\small},
+    grid=major, grid style={gray!30},
+    axis line style={gray},
+    tick style={gray},
+    every axis plot/.append style={thick, blue!70!cyan, no marks},
+  }}
+  \begin{axis}[timecard, at={(0,2*\rowgap)}]
+    \addplot table[x=age, y=alone] {\timedata};
+  \end{axis}
+  \begin{axis}[timecard, at={(\colgap,2*\rowgap)}]
+    \addplot table[x=age, y=family] {\timedata};
+  \end{axis}
+  \begin{axis}[timecard, at={(0,\rowgap)}]
+    \addplot table[x=age, y=friends] {\timedata};
+  \end{axis}
+  \begin{axis}[timecard, at={(\colgap,\rowgap)}]
+    \addplot table[x=age, y=partner] {\timedata};
+  \end{axis}
+  \begin{axis}[timecard, at={(0,0)}]
+    \addplot table[x=age, y=children] {\timedata};
+  \end{axis}
+  \begin{axis}[timecard, at={(\colgap,0)}]
+    \addplot table[x=age, y=coworkers] {\timedata};
+  \end{axis}
+\end{tikzpicture}

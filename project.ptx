@@ -61,6 +61,17 @@
     <target name="betterWorld-sw-print" format="latex" source="betterWorld-sw.ptx" publication="publication-sw.ptx" xsl="custom-latex.xsl">
       <stringparams latex.preamble.late="\input{external/latex/customPreambleLate.tex}"/>
     </target>
+
+    <!-- timeTogetherness -->
+    <target name="timeTogetherness-tg-web" format="html" source="timeTogetherness-tg.ptx" publication="publication-tg.ptx">
+      <stringparams html.css.extra="external/css/custom-tg.css" author.tools="yes"/>
+    </target>
+    <target name="timeTogetherness-sw-web" format="html" source="timeTogetherness-sw.ptx" publication="publication-sw.ptx" xsl="custom-html-sw.xsl">
+      <stringparams html.css.extra="external/css/custom-sw.css" author.tools="yes"/>
+    </target>
+    <target name="timeTogetherness-sw-print" format="latex" source="timeTogetherness-sw.ptx" publication="publication-sw.ptx" xsl="custom-latex.xsl">
+      <stringparams latex.preamble.late="\input{external/latex/customPreambleLate.tex}"/>
+    </target>
     
   </targets>
 </project>

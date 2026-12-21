@@ -1,0 +1,57 @@
+% The six graphs of hours per day by age, on one chart, each marked with a
+% letter A to F. There is no legend: students match the letters to the
+% groups of people. Needs the table \timedata from timeTogetherness-data.tex.
+\begin{tikzpicture}
+  % ---------- Settings ----------
+  \def\plotwidth{13.5cm}% length of the Age axis
+  \def\plotheight{8.5cm}% length of the hours axis
+  \definecolor{lineA}{HTML}{6D3E91}% A: purple
+  \definecolor{lineB}{HTML}{18866E}% B: green
+  \definecolor{lineC}{HTML}{B13507}% C: orange-red
+  \definecolor{lineD}{HTML}{4C6A9C}% D: blue
+  \definecolor{lineE}{HTML}{9A7240}% E: brown
+  \definecolor{lineF}{HTML}{883039}% F: dark red
+
+  % ---------- Drawing ----------
+  \begin{axis}[
+    % size, without counting the labels
+    scale only axis, width=\plotwidth, height=\plotheight,
+    % range shown
+    xmin=10, xmax=82,
+    ymin=0, ymax=8.4,
+    % numbers on the axes
+    xtick={10,15,20,30,...,80},
+    ytick={0,1,...,8},
+    yticklabel={\pgfmathprintnumber{\tick}\,h},
+    % dashed lines at each hour
+    ymajorgrids,
+    grid style={gray!50, dashed},
+    title={Who Americans spend their time with, by age},
+    title style={font=\large\bfseries},
+    xlabel={Age},
+    ylabel={hours per day (averages)},
+    % look
+    axis lines=left,
+    axis line style={thick},
+    tick align=outside,
+    tick style={black},
+    every axis plot/.append style={thick, mark=*, mark size=1pt},
+  ]
+    \addplot[lineA] table[x=age, y=partner] {\timedata};
+    \addplot[lineB] table[x=age, y=family] {\timedata};
+    \addplot[lineC] table[x=age, y=friends] {\timedata};
+    \addplot[lineD] table[x=age, y=alone] {\timedata};
+    \addplot[lineE] table[x=age, y=children] {\timedata};
+    \addplot[lineF] table[x=age, y=coworkers] {\timedata};
+
+    % letters, each next to its graph
+    \tikzset{letter/.style={circle, draw=white, thick, text=white,
+      font=\bfseries, inner sep=1.5pt, minimum size=1.5em}}
+    \node[letter, fill=lineA] at (axis cs:63,4.0) {A};
+    \node[letter, fill=lineB] at (axis cs:44,1.25) {B};
+    \node[letter, fill=lineC] at (axis cs:28,0.55) {C};
+    \node[letter, fill=lineD] at (axis cs:56,7.2) {D};
+    \node[letter, fill=lineE] at (axis cs:41.5,4.4) {E};
+    \node[letter, fill=lineF] at (axis cs:63,2.3) {F};
+  \end{axis}
+\end{tikzpicture}

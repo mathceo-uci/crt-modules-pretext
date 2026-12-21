@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <xi:include href="./docinfo.ptx"/>
+  <book xml:id="timeTogetherness-sw">
+    <title>Time and Togetherness</title>
+    <subtitle>Student Workbook</subtitle>
+
+    <frontmatter xml:id="frontmatter">
+      <xi:include href="./timeTogetherness-bibinfo.ptx"/>
+      <titlepage>
+        <titlepage-items/>
+      </titlepage>
+      <colophon>
+        <colophon-items/>
+      </colophon>
+      <xi:include href="./aboutMathCEO.ptx"/>
+      <xi:include href="./timeTogetherness-sw-intro.ptx"/>
+    </frontmatter>
+
+    <chapter xml:id="chap-time-spent-with-others">
+      <title>Time Spent with Others (35 min)</title>
+      <xi:include href="./timeTogetherness-ws-howDoYouSpendYourTime.ptx"/>
+      <xi:include href="./timeTogetherness-ws-howAmericansSpendTime.ptx"/>
+    </chapter>
+
+    <chapter xml:id="chap-exploring-loneliness">
+      <title>Exploring Loneliness (25 min)</title>
+      <xi:include href="./timeTogetherness-ws-publicPolicies.ptx"/>
+    </chapter>
+
+    <chapter xml:id="chap-challenges">
+      <title>Challenges</title>
+      <xi:include href="./timeTogetherness-ws-challenges.ptx"/>
+    </chapter>
+
+    <backmatter xml:id="backmatter">
+      <title>Backmatter</title>
+
+      <appendix xml:id="appendix-image-attributions">
+        <title>Image Attributions</title>
+
+        <p>The images listed below originate from an external source or an AI tool. All other images in this module were created by UCI MATH CEO and are released under the same license as the book, except the logos, which belong to their respective owners and are not covered by this license.</p>
+
+        <!-- Entry format, ordering, and xref anchoring: see -->
+        <!-- DOCUMENTATION/conventions.md, "Image attributions". -->
+        <ul>
+          <li><p><xref ref="preface-introduction-student" text="custom">Person under a night sky</xref>: <url href="https://commons.wikimedia.org/wiki/File:Stars_Flashlight_Cajon_Pass_(Unsplash).jpg" visual="commons.wikimedia.org">Stars Flashlight Cajon Pass</url> by Jeremy Bishop. Public domain (CC0 1.0).</p></li>
+          <li><p><xref ref="timeTogetherness-ws-howDoYouSpendYourTime" text="custom">Portrait</xref>: <url href="https://www.flickr.com/photos/47850033@N08/36119610724" visual="flickr.com">Asian grandfather</url> by Nithi clicks, <url href="https://creativecommons.org/licenses/by/2.0/" visual="creativecommons.org">CC BY 2.0</url>.</p></li>
+          <li><p><xref ref="timeTogetherness-ws-howDoYouSpendYourTime" text="custom">Family of three generations</xref>: <url href="https://www.flickr.com/photos/67835627@N05/7301112084" visual="flickr.com">10070029</url> by moodboardphotography, <url href="https://creativecommons.org/licenses/by/2.0/" visual="creativecommons.org">CC BY 2.0</url>.</p></li>
+          <li><p><xref ref="timeTogetherness-ws-howDoYouSpendYourTime" text="custom">Person under a night sky</xref>: <url href="https://commons.wikimedia.org/wiki/File:Stars_Flashlight_Cajon_Pass_(Unsplash).jpg" visual="commons.wikimedia.org">Stars Flashlight Cajon Pass</url> by Jeremy Bishop. Public domain (CC0 1.0).</p></li>
+          <li><p><xref ref="timeTogetherness-ws-howDoYouSpendYourTime" text="custom">Two people</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="timeTogetherness-ws-howAmericansSpendTime" text="custom">Graph cards and chart of who Americans spend their time with</xref>: redrawn from <url href="https://ourworldindata.org/grapher/time-spent-with-relationships-by-age-us" visual="ourworldindata.org">Who Americans spend their time with, by age</url> by Our World in Data, with data from the U.S. Bureau of Labor Statistics, <url href="https://creativecommons.org/licenses/by/4.0/" visual="creativecommons.org">CC BY 4.0</url>.</p></li>
+          <li><p><xref ref="ex-ten-year-old" text="custom">Smiling girl</xref>: <url href="https://www.flickr.com/photos/96267708@N00/27120827" visual="flickr.com">Smile</url> by Manish Bansal, <url href="https://creativecommons.org/licenses/by/2.0/" visual="creativecommons.org">CC BY 2.0</url>.</p></li>
+          <li><p><xref ref="ex-you-at-35" text="custom">Birthday cake</xref>: <url href="https://www.flickr.com/photos/87933807@N00/4939561910" visual="flickr.com">Birthday Cake Candles, Harvey Family Summer Birthday Celebration 2010</url> by Ryan Harvey, <url href="https://creativecommons.org/licenses/by-sa/2.0/" visual="creativecommons.org">CC BY-SA 2.0</url>.</p></li>
+          <li><p><xref ref="ex-dream-alone" text="custom">Person under a night sky</xref>: <url href="https://commons.wikimedia.org/wiki/File:Stars_Flashlight_Cajon_Pass_(Unsplash).jpg" visual="commons.wikimedia.org">Stars Flashlight Cajon Pass</url> by Jeremy Bishop. Public domain (CC0 1.0).</p></li>
+        </ul>
+      </appendix>
+
+      <xi:include href="./colophon.ptx"/>
+
+    </backmatter>
+  </book>
+</pretext>

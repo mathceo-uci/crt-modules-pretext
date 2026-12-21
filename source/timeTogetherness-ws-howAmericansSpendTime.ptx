@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="timeTogetherness-ws-howAmericansSpendTime" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>How Americans Spend their Time</title>
+
+  <page>
+    <assemblage component="TODO">
+      <title>Structure: one worksheet for tasks a to e</title>
+      <p>The six Student Workbook pages (TG pp. 14–17, 19–20) are one worksheet, so tasks a to e are exercises 1 to 5.</p>
+    </assemblage>
+    <figure xml:id="fig-graph-cards">
+      <caption>Graphs drawn from data in: <url href="https://ourworldindata.org/grapher/time-spent-with-relationships-by-age-us" visual="ourworldindata.org">Who Americans spend their time with, by age</url>, by Our World in Data. <url href="https://creativecommons.org/licenses/by/4.0/" visual="creativecommons.org">CC BY 4.0</url>.</caption>
+      <image>
+        <latex-image>
+          <xi:include parse="text" href="tikz/timeTogetherness-data.tex"/>
+          <xi:include parse="text" href="tikz/timeTogetherness-graphCards.tex"/>
+        </latex-image>
+        <shortdescription>Six small line graphs without labels, in two columns. Each one shows hours per day, from 0 to 8, against age, from 0 to 80.</shortdescription>
+        <description>
+          <p>Six small line graphs without labels, in two columns. The horizontal axis of each is the age, from 0 to 80, and the vertical axis is hours per day, from 0 to 8. Each line starts at age 15.
+          <ul>
+            <li><p>First row, left: starts near 4, rises to about 5 by age 20, stays near 5 until about 40, then rises to about 8 at age 80.</p></li>
+            <li><p>First row, right: starts above 4, drops quickly to about 1 by age 30, then stays near 1.</p></li>
+            <li><p>Second row, left: starts near 1.5, rises a little to 2 around age 18, then falls slowly to about 0.5 and stays there.</p></li>
+            <li><p>Second row, right: starts at 0, rises to about 3.3 by age 30, stays near 3 until about 60, then rises to about 4.5.</p></li>
+            <li><p>Third row, left: starts near 0.3, rises to a peak of about 4.3 near age 40, then falls to below 1.</p></li>
+            <li><p>Third row, right: starts near 0, rises to about 3 by age 25, stays near 3 until about 60, then falls to almost 0.</p></li>
+          </ul>
+          </p>
+        </description>
+      </image>
+    </figure>
+  </page>
+
+  <page>
+    <assemblage component="TODO">
+      <title>Structure: redrawn chart</title>
+      <p>Redrawn with pgfplots from Our World in Data's table (downloaded 2026-12-19), with new colors and letter positions and no logo. Check against the slides (TG pp. 14, 15).</p>
+    </assemblage>
+    <figure xml:id="fig-time-chart">
+      <caption>Graphs drawn from data in: <url href="https://ourworldindata.org/grapher/time-spent-with-relationships-by-age-us" visual="ourworldindata.org">Who Americans spend their time with, by age</url>, by Our World in Data. <url href="https://creativecommons.org/licenses/by/4.0/" visual="creativecommons.org">CC BY 4.0</url>.</caption>
+      <image>
+        <latex-image>
+          <xi:include parse="text" href="tikz/timeTogetherness-data.tex"/>
+          <xi:include parse="text" href="tikz/timeTogetherness-chart.tex"/>
+        </latex-image>
+        <shortdescription>Six line graphs on one chart, labeled A to F, showing hours per day (averages) against age, from 15 to 80.</shortdescription>
+        <description>
+          <p>Six line graphs on one chart. The horizontal axis is the age, from 15 to 80. The vertical axis is hours per day (averages), from 0 h to 8 h.
+          <ul>
+            <li><p>D: starts near 3.7 h at age 15, rises to about 5 h by age 20, stays near 5 h until about 40, then rises to about 8 h at age 80. From about age 17 it is the highest graph.</p></li>
+            <li><p>A: starts at 0 h, rises to about 3.3 h by age 30, stays near 3 h until about 60, then rises to about 4.5 h.</p></li>
+            <li><p>E: starts near 0.3 h, rises to a peak of about 4.3 h near age 40, then falls to below 1 h.</p></li>
+            <li><p>F: starts near 0 h, rises to about 3 h by age 25, stays near 3 h until about 60, then falls to almost 0 h.</p></li>
+            <li><p>B: starts above 4 h, drops quickly to about 1 h by age 30, then stays near 1 h.</p></li>
+            <li><p>C: starts near 1.5 h, rises a little to 2 h around age 18, then falls slowly to about 0.5 h and stays there.</p></li>
+          </ul>
+          </p>
+        </description>
+      </image>
+    </figure>
+    
+
+    <p>
+      <ul cols="2">
+        <li><p>with family <fillin characters="4"/></p></li>
+        <li><p>with friends <fillin characters="4"/></p></li>
+        <li><p>with children <fillin characters="4"/></p></li>
+        <li><p>with partner <fillin characters="4"/></p></li>
+        <li><p>with coworkers <fillin characters="4"/></p></li>
+        <li><p>alone <fillin characters="4"/></p></li>
+      </ul>
+    </p>
+
+    <p>About this data:
+      <ul>
+        <li><p>Measured in hours per day. Based on averages.</p></li>
+        <li><p>Data source: U.S. Bureau of Labor Statistics (2023)</p></li>
+        <li><p>Activities like sleeping, grooming, and personal care are not included.</p></li>
+        <li><p>Time spent with multiple people counts toward all (e.g., attending a party with friends and family counts toward both <q>friends</q> and <q>family</q>).</p></li>
+      </ul>
+    </p>
+
+  </page>
+
+  <page>
+    <assemblage component="TODO">
+      <title>Structure: layout of the matching page</title>
+      <p>On the slide (TG p. 16), the fill-in list and the data notes are a side column with a small chart. Here the list is in the exercise, the notes are on the chart page, and the small chart is left out.</p>
+    </assemblage>
+    <p>Your team will receive 12 cards: 6 of them contain a graph and 6 mentions different groups of people. Your team will also receive a large graphic showing the 6 graphs at once.</p>
+
+    <exercise xml:id="ex-match-graphs">
+      <title>Match graphs <m>\longleftrightarrow</m> groups of people!</title>
+      <statement>
+        <p>Match each graph with one of the 6 groups of people, using the cards. Then write your answer in the large graphic.</p>
+        <p>NO random guesses!</p>
+        <p>
+          <ul cols="2">
+            <li><p>family <fillin characters="4"/></p></li>
+            <li><p>friends <fillin characters="4"/></p></li>
+            <li><p>children <fillin characters="4"/></p></li>
+            <li><p>partner <fillin characters="4"/></p></li>
+            <li><p>coworkers <fillin characters="4"/></p></li>
+            <li><p>alone <fillin characters="4"/></p></li>
+          </ul>
+        </p>
+        <p>How did you do?</p>
+        <p>Do you see any interesting trends?</p>
+      </statement>
+      <solution>
+        <paragraphs>
+          <title>Answers</title>
+          <ul>
+            <li><p>A) with partner</p></li>
+            <li><p>B) with family</p></li>
+            <li><p>C) with friends</p></li>
+            <li><p>D) alone</p></li>
+            <li><p>E) with children</p></li>
+            <li><p>F) with coworkers</p></li>
+          </ul>
+        </paragraphs>
+        <p>Interesting trends that students may notice:
+          <ul>
+            <li><p>From about 16 years on, graph D is always larger than each of the other graphs. This means that on average people spend more time alone than with any other group. (Note: you can ask if this means that people pass the majority of time alone. This is not the case, and can be an interesting discussion. So: The value of D is larger than each of the other values of the graphs, but not always bigger than the sum of the other values.)</p></li>
+            <li><p>Graph E reaches a maximum at around 40 years old.</p></li>
+          </ul>
+        </p>
+      </solution>
+    </exercise>
+  </page>
+
+  <page>
+    <assemblage component="TODO">
+      <title>Structure: the labeled graph cards</title>
+      <p>On the slide (TG p. 17), a full-size column beside the exercises. Here a small row without tick numbers, since they show the matching answers.</p>
+    </assemblage>
+    <p>Using the handout with the 6 graph-cards, answer these questions:</p>
+
+    <image>
+      <latex-image>
+        <xi:include parse="text" href="tikz/timeTogetherness-data.tex"/>
+        <xi:include parse="text" href="tikz/timeTogetherness-graphCardsLabeled.tex"/>
+      </latex-image>
+      <shortdescription>A small row of the six graph cards with their labels: alone, with friends, with children, with family, with a partner, and with coworkers.</shortdescription>
+    </image>
+
+    <assemblage component="TODO">
+      <title>Writing space for these two exercises?</title>
+      <p>The slide (TG p. 17) has no writing space for these exercises. Should they get some?</p>
+    </assemblage>
+    <exercise xml:id="ex-ten-year-old">
+      <title>An average 10 year old<ellipsis/></title>
+      <statement>
+        <sidebyside widths="70% 22%" margins="0% 0%" valign="top">
+          <stack>
+            <p>How many hours does an average 10 year-old American spend with each group of people?</p>
+            <p>Plot the corresponding point on each graph. Be ready to explain.</p>
+            <p>Compare with other teams!</p>
+          </stack>
+          <image source="timeTogetherness-girlSmile.jpg">
+            <shortdescription>A smiling girl, about 10 years old.</shortdescription>
+          </image>
+        </sidebyside>
+      </statement>
+      <solution>
+        <assemblage component="TODO">
+          <title>Teacher guidance?</title>
+          <p>Except the Possible projections, this (TG p. 21) reads as teacher guidance. Move it to the teacher notes?</p>
+        </assemblage>
+        <p>There is not a single correct answer to this question, so you should not focus on having all students get to the same answer.</p>
+        <p>However, focus on three things:
+          <ul>
+            <li><p>That students reason about the values in terms of the real-life situations, and maybe about things they notice about their siblings, or themselves a few years ago</p></li>
+            <li><p>That students make sure that the values are naturally compatible with the trends in the graph</p></li>
+            <li><p>That students can contrast their answers to help them revise their estimations.</p></li>
+          </ul>
+        </p>
+        <paragraphs>
+          <title>Possible projections</title>
+          <ul>
+            <li><p>A with partner: 0</p></li>
+            <li><p>B with family: 6</p></li>
+            <li><p>C with friends: 1.5</p></li>
+            <li><p>D alone: 3</p></li>
+            <li><p>E with children: 5.5</p></li>
+            <li><p>F with coworkers: 0</p></li>
+          </ul>
+        </paragraphs>
+      </solution>
+    </exercise>
+
+    <exercise xml:id="ex-you-at-35">
+      <title>You at 35 years old<ellipsis/> (&amp; 75)</title>
+      <statement>
+        <sidebyside widths="70% 22%" margins="0% 0%" valign="top">
+          <stack>
+            <p>When you are 35, how many hours would you like to spend with each group of people?</p>
+            <p>Each student plots 6 points!</p>
+            <p>Compare your choices.</p>
+            <p>Then, redo for age 75!</p>
+          </stack>
+          <image source="timeTogetherness-birthdayCake.jpg">
+            <shortdescription>A birthday cake with many lit candles.</shortdescription>
+          </image>
+        </sidebyside>
+      </statement>
+      <solution>
+        <assemblage component="TODO">
+          <title>Teacher guidance?</title>
+          <p>Most of this (TG p. 22) reads as teacher guidance. Move it to the teacher notes?</p>
+        </assemblage>
+        <p>There are many possible answers, depending on each student's preferences. However, answers need to be consistent with the fact that a day only has a limited number of hours. Make sure that students take that into account. Remember:
+          <ul>
+            <li><p>No time is allocated for sleeping and self-care</p></li>
+            <li><p>Time may count toward 2+ groups sometimes (ex: having dinner with family and coworkers)</p></li>
+          </ul>
+        </p>
+        <p>The SW has a space for students to write values if they want, before plotting.</p>
+        <p>Ask each student to compare their results (their points) with the actual graphs: how far are they from the averages given by the graphs? In other words: did the graphs predict students' preferences? How well?</p>
+      </solution>
+    </exercise>
+  </page>
+
+  <page>
+    <assemblage component="TODO">
+      <title>Do these two lists belong to the previous exercise?</title>
+      <p>These lists (TG p. 19) look like the ones for ages 35 and 75 in <xref ref="ex-you-at-35" text="type-global-title"/>. Move or label them?</p>
+    </assemblage>
+    <sidebyside widths="30% 30%" margins="auto">
+      <p>
+        <ul>
+          <li><p>family <fillin characters="4"/></p></li>
+          <li><p>children <fillin characters="4"/></p></li>
+          <li><p>coworkers <fillin characters="4"/></p></li>
+          <li><p>friends <fillin characters="4"/></p></li>
+          <li><p>partner <fillin characters="4"/></p></li>
+          <li><p>alone <fillin characters="4"/></p></li>
+        </ul>
+      </p>
+      <p>
+        <ul>
+          <li><p>family <fillin characters="4"/></p></li>
+          <li><p>children <fillin characters="4"/></p></li>
+          <li><p>coworkers <fillin characters="4"/></p></li>
+          <li><p>friends <fillin characters="4"/></p></li>
+          <li><p>partner <fillin characters="4"/></p></li>
+          <li><p>alone <fillin characters="4"/></p></li>
+        </ul>
+      </p>
+    </sidebyside>
+
+    <exercise xml:id="ex-change-one-graph" workspace="6cm">
+      <title>Change one graph together</title>
+      <statement>
+        <p>Together, pick one of the 6 graphs. Would you be happy if this graph told your life story? If not, how would you modify it?</p>
+        <p>Together, plot your dream graph. (You'll need to negotiate and agree, since you'll make just 1 graph!)</p>
+        <p>Describe your graph in a few words:</p>
+      </statement>
+      <solution>
+        <assemblage component="TODO">
+          <title>Is this the solution of this exercise?</title>
+          <p>Its source title (TG p. 22) is <q>d) A path for each of you</q>, which fits <xref ref="ex-dream-alone" text="type-global-title"/> better. Move it?</p>
+        </assemblage>
+        <assemblage component="TODO">
+          <title>Teacher guidance?</title>
+          <p>This (TG p. 22) reads as teacher guidance. Move it to the teacher notes?</p>
+        </assemblage>
+        <p>There is not a single correct answer to this question, but students should reason about why their graph looks the way it does. Also, students should try to be realistic. This may not be easy at first, but you can <q>negotiate</q> with them and convince them to shoot for a graph that is not super amazing, but reasonably good!</p>
+        <p>A real fun part in this activity is to see how the three graphs compare: the average graph, and each of the two student's graphs.</p>
+      </solution>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise xml:id="ex-dream-alone" workspace="6cm">
+      <title>Time Being alone: A dream for myself</title>
+      <statement>
+        <sidebyside widths="58% 38%" margins="0% 0%" valign="top">
+          <stack>
+            <p>Individually, think about the graph representing the time an average American spends alone (time with yourself). How would you like it to be in the future personally for each of you?</p>
+            <p>Use the large paper to plot your dream graph.</p>
+            <p>(Each student plots a different one).</p>
+            <p>Compare and discuss!</p>
+            <p>Be ready to brainstorm: how Americans could make that change? (Focus on just one <em>age range</em>.)</p>
+          </stack>
+          <image source="timeTogetherness-nightSky.jpg">
+            <shortdescription>A person with a bright flashlight stands alone on top of a rocky hill under a starry night sky.</shortdescription>
+          </image>
+        </sidebyside>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

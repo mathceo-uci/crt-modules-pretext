@@ -1,0 +1,882 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <xi:include href="./docinfo.ptx"/>
+  <book xml:id="timeTogetherness-tg">
+    <title>Time and Togetherness</title>
+    <subtitle>Teaching Guide</subtitle>
+
+    <frontmatter xml:id="frontmatter">
+      <xi:include href="./timeTogetherness-bibinfo.ptx"/>
+      <titlepage>
+        <titlepage-items/>
+      </titlepage>
+      <colophon>
+        <colophon-items/>
+      </colophon>
+      <xi:include href="./timeTogetherness-tg-intro.ptx"/>
+      <xi:include href="./aboutMathCEO.ptx"/>
+      <!-- <xi:include href="./mentoringTips.ptx"/> -->
+    </frontmatter>
+
+    <chapter xml:id="chap-time-spent-with-others">
+      <title>Time Spent with Others (35 min)</title>
+      <introduction>
+        <assemblage component="TODO">
+          <title>Name of Part 1?</title>
+          <p>Cover, contents and overview (TG pp. 2, 3, 5): <q>Time Spent with Others</q>. Part slide and Manipulatives page (pp. 8, 6): <q>How We Spend Our Time</q>.</p>
+        </assemblage>
+
+        <p>In this part, students will be introduced to a rich situation in which 6 graphs are presented at the same time, accounting for average time spent (for a person in the U.S) with different groups of people (or alone). We want students to reflect about themselves, but also to discuss about <q>loneliness</q> in the U.S., its consequences, and what to do about it.</p>
+
+        <p>Mathematically, we want students to make sense of data visually, in the form of graphs that evolve through time, understanding the meaning of individual points <m>(x,y)</m>, but also being able to describe growth behaviour, including: going up, going down, reaching a maximum or a minimum, growing faster each time, approaching some value, etc. All of this should be informal, without using slopes nor calculus.</p>
+
+        <assemblage component="TODO">
+          <title>Task or exercise?</title>
+          <p><q>task</q> (TG p. 8) should probably be <q>exercise</q>, as in the links.</p>
+        </assemblage>
+
+        <paragraphs>
+          <title>Breakdown</title>
+          <p>
+          <dl>
+            <li>
+              <title><xref ref="sec-warm-up" text="type-global"/></title>
+              <p><xref ref="sec-warm-up" text="title"/></p>
+              <p>Familiarize students with the topic of <q>time spent with people</q>, through polling students.</p>
+            </li>
+            <li>
+              <title><xref ref="sec-the-graphs" text="type-global"/></title>
+              <p><xref ref="sec-the-graphs" text="title"/></p>
+              <p>Students solve tasks <xref ref="ex-match-graphs" text="local"/> to <xref ref="ex-dream-alone" text="local"/> in small groups.</p>
+            </li>
+          </dl>
+          </p>
+        </paragraphs>
+
+        <objectives>
+          <ul>
+            <li><p>Analyze real world data from different perspectives (personal, global)</p></li>
+            <li><p>Predict data using known data (projections in time)</p></li>
+            <li><p>Abstract general shape of a graph (by sketching it, and describing it without all the details)</p></li>
+          </ul>
+        </objectives>
+
+        <assemblage component="TODO">
+          <title>Materials merged from two pages</title>
+          <p>The first two items are from the Part 1 slide (TG p. 8; its policy items are listed in Part 2 only). The rest are from the Manipulatives page (p. 6).</p>
+        </assemblage>
+
+        <paragraphs>
+          <title>Materials</title>
+          <ul>
+            <li><p>Student Workbook (<url href="https://mathceo-uci.github.io/timeTogetherness-sw.pdf">pdf</url> / <url href="https://mathceo-uci.github.io/timeTogetherness-workbook">web</url>)</p></li>
+            <li><p>Whiteboards &amp; Markers</p></li>
+            <li>
+              <p>Paddle Boards (1 for each student)</p>
+              <p>For <xref ref="sec-warm-up" text="type-global-title"/></p>
+              <p>Polling: Each student writes values (# of hours) in each category, for all others to see and discuss.</p>
+            </li>
+            <li>
+              <p>Large Graphics (<url href="external/timeTogetherness-blm-largeGraphic.pdf">PDF</url>) (1 for each 2-3 students)</p>
+              <p>For <xref ref="sec-the-graphs" text="type-global-title"/></p>
+              <p>2-sided graphics, 11’’x17’’ (one with the 6 graphs, the other with axes only). Use transparent cover sheets if possible.</p>
+            </li>
+            <li>
+              <p>Matching cards (12 for each 2-3 students)</p>
+              <p>For <xref ref="sec-the-graphs" text="type-global-title"/></p>
+              <p>Graphs for each of the 6 categories, and their categories. To match <url href="external/timeTogetherness-blm-graphCards.pdf">graphs</url> &lt;-&gt; <url href="external/timeTogetherness-blm-groupCards.pdf">descriptions</url>.</p>
+            </li>
+            <li>
+              <p>Solutions cards (<url href="external/timeTogetherness-blm-graphsSolutions.pdf">2-sided sheets</url>)</p>
+              <p>For <xref ref="sec-the-graphs" text="type-global-title"/></p>
+              <p>Labeled Graphs. Give to students to help them check their answers to <xref ref="ex-match-graphs" text="type-global"/>.</p>
+            </li>
+          </ul>
+        </paragraphs>
+
+      </introduction>
+
+      <section xml:id="sec-warm-up">
+        <title>Warm Up (10 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Introduce students to the topic about <q>time spent</q> in a friendly and relatable way</p></li>
+              <li><p>Have students share personal things</p></li>
+            </ul>
+          </paragraphs>
+
+          <p>Have students work in teams of 2 and share the Student Workbook. Point to the Student Workbook page for <xref ref="timeTogetherness-ws-howDoYouSpendYourTime" text="type-global-title"/>, in which students will fill out a table about how many hours they spend their time with certain groups of people:
+            <ul>
+              <li><p>with children (up to 10 years old), including siblings or friends</p></li>
+              <li><p>with senior people (65 years old or more)</p></li>
+              <li><p>alone</p></li>
+            </ul>
+          </p>
+
+          <p>Explain what senior means, if you need, and tell students to guess the age of people for both children or senior, and fill the table to the best of their ability.</p>
+
+          <p>Each column is filled out by each student, so there is no discussion for that.</p>
+
+          <p>Once all teams are done, have students share the results by using paddle boards or whiteboards (so everyone sees all numbers at the same time):
+            <ul>
+              <li><p>first share all data about time spent with children</p></li>
+              <li><p>then share all data about time spent with seniors</p></li>
+              <li><p>finally share all data about time spent alone</p></li>
+            </ul>
+          </p>
+
+          <p>For data about time spent alone (or other), have a quick mathematical discussion (and have students share personal aspects related to the data), noticing:
+            <ul>
+              <li><p>the <term>maximum</term> and <term>minimum</term> values</p></li>
+              <li><p>the <term>mode(s)</term> (most frequent value or values)</p></li>
+              <li><p>an <term>average</term> (estimate, no need to compute!)</p></li>
+              <li><p>the <term>variation</term> (for example, max minus min could be a reasonable way, but students can go deeper, without using any formulas, but just intuition)</p></li>
+            </ul>
+          </p>
+
+          <assemblage component="TODO">
+            <title>Which Meeting 1?</title>
+            <p><q>Meeting 1</q> (TG p. 10) is outside this module. Keep, reword, or drop?</p>
+          </assemblage>
+          <p>If possible, connect with Meeting 1 about ideas of average and variation.</p>
+
+          <p>End with this question: <q><em>Do you think that as you grow older, you will spend more time alone? Less? About the same?</em></q> Just poll a few students, but don't discuss.</p>
+        </introduction>
+
+        <xi:include href="./timeTogetherness-ws-howDoYouSpendYourTime.ptx"/>
+      </section>
+
+      <section xml:id="sec-the-graphs">
+        <title>The Graphs (25 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Make sense of a complex graphic having six different graphs</p></li>
+              <li><p>Discover what each graph represents</p></li>
+              <li><p>Personal connections and thinking globally</p></li>
+            </ul>
+          </paragraphs>
+
+          <assemblage component="TODO">
+            <title>Structure: the video</title>
+            <p>In the source it has its own slide (TG p. 9), before the Warm Up.</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Video: The Graphs (overview) (~5 min)</title>
+            <video youtube="kCkD8gTZcLk" width="80%"/>
+          </paragraphs>
+
+          <assemblage component="TODO">
+            <title>Structure: teacher notes for the five tasks</title>
+            <p>On the slides (TG pp. 12, 13, 18), the notes sit beside their Student Workbook pages. Here they come first, titled with links to the exercises, which replace the headings <q>Matching</q> and <q>You at 35<ellipsis/> (and 75)</q>.</p>
+          </assemblage>
+
+          <assemblage component="TODO">
+            <title>Task or exercise?</title>
+            <p><q>task</q> (TG p. 12) should probably be <q>exercise</q>, as in the links.</p>
+          </assemblage>
+          <p>Have students work in teams of 2. Give each team a large (11x17) version of the graphic <q>How Americans Spend their Time</q>, in cover sheets (if you have), so that they use markers to complete the work there. There are 5 tasks:</p>
+
+          <assemblage component="TODO">
+            <title>Task or exercise?</title>
+            <p><q>task</q> (TG p. 12) should probably be <q>exercise</q>, as in the links.</p>
+          </assemblage>
+
+          <assemblage component="TODO">
+            <title>Is Preparation HW 3 the same as Anticipating student's thinking?</title>
+            <p><q>Preparation HW 3</q> (TG p. 12) is not in this module. Are its clues the items below (p. 13)?</p>
+          </assemblage>
+
+          <paragraphs>
+            <title><xref ref="ex-match-graphs" text="type-local-title"/></title>
+            <p>You can launch this part as a little contest, giving 1 point for each correct match. This task is a <q>detective work</q> activity in which students need to use common sense and reasoning to decide which graph corresponds with which of the six groups of people. In our Preparation HW 3, we have included clues about how you could guide students and what to expect to arrive to correct matches.</p>
+            <p>Go over the answers, and discuss with trends that students see. This is a good time to practice describing trends using growth language.</p>
+            <p>For example: ask students to create graph B (<q>with family</q>), and describe it. After teams make their creations, they compare and revise (to get very close creations), and then take turns naming features, such as <q>it never goes up</q>, <q>it has a sharp decrease at the beginning</q>, <q>it stops changing at some point</q>, <q>it becomes horizontal</q>.</p>
+            <p>Make sure to go back and forth between abstract language, and commenting about the real situation.</p>
+          </paragraphs>
+
+          <paragraphs>
+            <title>Anticipating student's thinking</title>
+            <p>Read the following descriptions of possible student thinking. Try to decide at which conclusion students would arrive for each. Remember that this is just one approach of many possible ones.
+              <ol>
+                <li>
+                  <p>Students can reason that after 40 years, the graph for <q>time being alone</q> has a sharp increase, because, for example, some friendships are lost, or <q>empty nesting</q> happens (kids leave home).</p>
+                  <p><em>Using this reasoning, which graph corresponds then to <q>time being alone</q>?</em></p>
+                </li>
+                <li>
+                  <p>Students can reason that at age 15 (and of course before), a person probably spends more time with family than with friends, with coworkers (most still don't work), and with a partner. Suppose they already deduced that D is the graph of <q>time alone</q>.</p>
+                  <p><em>Using this reasoning, which graph corresponds then to <q>time with family</q>?</em></p>
+                </li>
+                <li>
+                  <p>Students can reason that in one's teens and early 20s when a person is typically in school or college, they probably spend more time with friends than later in life when their work, partner and children might end up taking up a lot of their time.</p>
+                  <p><em>Using this reasoning, which graph corresponds then to <q>time with friends</q>?</em></p>
+                </li>
+                <li>
+                  <p>Students can reason that many people have kids in their late 20s and 30s, who might <q>leave the nest</q> after the kids are about 18-24 years old.</p>
+                  <p><em>Using this reasoning, which graph corresponds then to <q>time with children</q>?</em></p>
+                </li>
+              </ol>
+            </p>
+          </paragraphs>
+
+          <paragraphs>
+            <title><xref ref="ex-ten-year-old" text="type-local-title"/></title>
+            <p>Students extend the graph (project back to 10 year olds). There is not a single answer, but we expect that students' answers are relatively close together. Make sure to ask students to support their thinking in two ways: mathematically (looking at the trends of the graphs), and in terms of the context (checking that their answers make sense, and using their knowledge of 10 year-olds).</p>
+          </paragraphs>
+
+          <paragraphs>
+            <title><xref ref="ex-you-at-35" text="type-local-title"/></title>
+            <p>This question is more personal, about how students see themselves in the future. They use the real world data as reference, but do NOT need to answer with the same values. Students share their answers and compare (not to agree, but to understand).</p>
+          </paragraphs>
+
+          <assemblage component="TODO">
+            <title>Task or exercise?</title>
+            <p><q>task</q> (TG p. 18) should probably be <q>exercise</q>, as in the links.</p>
+          </assemblage>
+
+          <paragraphs>
+            <title><xref ref="ex-change-one-graph" text="type-local-title"/></title>
+            <p>Both students will pick the same group of people, and collaborate to create the graph.</p>
+            <p>This task builds on <xref ref="ex-you-at-35" text="type-local"/> but this time it involves creating a graph through all life, and not just two points in time. In that sense, it's a more demanding task than <xref ref="ex-you-at-35" text="type-local"/>. Also, it involves sharing and negotiating, because students will need to produce a single graph!</p>
+          </paragraphs>
+
+          <paragraphs>
+            <title><xref ref="ex-dream-alone" text="type-local-title"/></title>
+            <p>This part starts individual, and envisions a desirable graph for time spent alone as the student goes 15 to 80 years old.</p>
+          </paragraphs>
+
+          <p>For <xref ref="ex-change-one-graph" text="type-local"/> and <xref ref="ex-dream-alone" text="type-local"/>, students create the graphs in the large cover sheet graphic (11x17 inches). See the section on manipulatives.</p>
+        </introduction>
+
+        <xi:include href="./timeTogetherness-ws-howAmericansSpendTime.ptx"/>
+      </section>
+    </chapter>
+
+    <chapter xml:id="chap-exploring-loneliness">
+      <title>Exploring Loneliness (25 min)</title>
+      <introduction>
+        <assemblage component="TODO">
+          <title>PENDING: introduction and goals of Part 2</title>
+          <p>The source (TG p. 23) copies Part 1's Introduction and Goals (p. 8) word for word. Write the ones for this part.</p>
+        </assemblage>
+
+        <p>In this part, students will be introduced to a rich situation in which 6 graphs are presented at the same time, accounting for average time spent (for a person in the U.S) with different groups of people (or alone). We want students to reflect about themselves, but also to discuss about <q>loneliness</q> in the U.S., its consequences, and what to do about it.</p>
+
+        <p>Mathematically, we want students to make sense of data visually, in the form of graphs that evolve through time, understanding the meaning of individual points <m>(x,y)</m>, but also being able to describe growth behaviour, including: going up, going down, reaching a maximum or a minimum, growing faster each time, approaching some value, etc. All of this should be informal, without using slopes nor calculus.</p>
+
+        <paragraphs>
+          <title>Breakdown</title>
+          <p>
+          <dl>
+            <li>
+              <title><xref ref="sec-public-policies" text="type-global"/></title>
+              <p><xref ref="sec-public-policies" text="title"/></p>
+              <p>Discuss public policies (included in cards) to tackle loneliness for seniors</p>
+            </li>
+            <li>
+              <title><xref ref="sec-final-reflections" text="type-global"/></title>
+              <p><xref ref="sec-final-reflections" text="title"/></p>
+              <p>Reflect about loneliness in general, and how data can help us understand the topic</p>
+            </li>
+          </dl>
+          </p>
+        </paragraphs>
+
+        <objectives>
+          <ul>
+            <li><p>Analyze real world data from different perspectives (personal, global)</p></li>
+            <li><p>Predict data using known data (projections in time)</p></li>
+            <li><p>Abstract general shape of a graph (by sketching it, and describing it without all the details)</p></li>
+          </ul>
+        </objectives>
+
+        <assemblage component="TODO">
+          <title>What are the Public Policy Questions?</title>
+          <p>Not clear whether this is a printed set (<q>1 set for table</q>, TG p. 6) or the TG text (pp. 26–28). The source has no file for it, and its link on p. 6 points to the policy cards (p. 44). Here it links to the text.</p>
+        </assemblage>
+
+        <assemblage component="TODO">
+          <title>Materials merged from two pages</title>
+          <p>In each item, the first line is from the Part 2 slide (TG p. 23) and the rest from the Manipulatives page (p. 6).</p>
+        </assemblage>
+
+        <assemblage component="TODO">
+          <title>One card per student, or per team?</title>
+          <p>Manipulatives page (TG p. 6): one card per student. Activity slide (p. 24): one card per team.</p>
+        </assemblage>
+
+        <paragraphs>
+          <title>Materials</title>
+          <ul>
+            <li><p>Student Workbook (<url href="https://mathceo-uci.github.io/timeTogetherness-sw.pdf">pdf</url> / <url href="https://mathceo-uci.github.io/timeTogetherness-workbook">web</url>)</p></li>
+            <li>
+              <p>Public Policy Cards (<url href="external/timeTogetherness-blm-policyCards.pdf">pdf</url>) (A set of 12, including 2 blank ones)</p>
+              <p>12 Public Policy cards (1 set for the table)</p>
+              <p>For <xref ref="sec-public-policies" text="type-global-title"/></p>
+              <p>Use a drafting mechanism so that each student ends up with 1 card. Some cards are blank</p>
+            </li>
+            <li>
+              <p><xref ref="public-policy-questions" text="custom">Public Policy Questions</xref> (To ask to students)</p>
+              <p>Public Policy questions (1 set for table)</p>
+              <p>For <xref ref="sec-public-policies" text="type-global-title"/></p>
+              <p>These include lists of PROs and CONs for each policy, as well as follow up questions that you can ask students, to keep rich conversations.</p>
+            </li>
+            <li><p>Whiteboards &amp; Markers</p></li>
+          </ul>
+        </paragraphs>
+
+      </introduction>
+
+      <section xml:id="sec-public-policies">
+        <title>Public Policies (20 min)</title>
+        <introduction>
+          <assemblage component="TODO">
+            <title>Which name for this activity?</title>
+            <p>Contents, Breakdown and its slide (TG pp. 3, 23, 24): <q>Public Policies</q>. Overview and policy slides (pp. 5, 26–28): <q>Loneliness</q>.</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Reflect about the loneliness trend in the U.S.</p></li>
+              <li><p>Introduce the idea of <q>public policies</q>.</p></li>
+              <li><p>Discuss public policies that could help decrease the time being alone for seniors.</p></li>
+            </ul>
+          </paragraphs>
+
+          <p>Concentrate on the graph about the time Americans spend alone. Quickly describe some of the main causes of loneliness in the U.S, according to an important survey:
+            <ul>
+              <li><p><em>Technology</em> <mdash/> 73% of those surveyed selected technology as contributing to loneliness</p></li>
+              <li><p><em>Insufficient time with family</em> <mdash/> 66% chose this issue as a reason for loneliness</p></li>
+              <li><p><em>People are overworked</em> or too busy or tired <mdash/> 62% surveyed picked this concern</p></li>
+              <li><p><em>Mental health</em> challenges that harm relationships with others <mdash/> 60% of people rated this as a significant problem</p></li>
+              <li><p>Living in a society that is <em>too individualistic</em> <mdash/> 58% named this as a cause of the loneliness problem</p></li>
+              <li><p><em>No religious or spiritual life</em>, too much focus on one's own feelings, and the changing nature of work <mdash/> with more remote and hybrid schedules <mdash/> were perceived causes of loneliness selected by around 50% of people.</p></li>
+            </ul>
+          </p>
+
+          <p>Source: <url href="https://www.gse.harvard.edu/ideas/usable-knowledge/24/10/what-causing-our-epidemic-loneliness-and-how-can-we-fix-it" visual="gse.harvard.edu">Harvard Graduate School of Education</url></p>
+
+          <p>Tell students that we will have a discussion about ideas to reduce the time spent alone by seniors.</p>
+
+          <assemblage component="TODO">
+            <title>Where does the note below go?</title>
+            <p>In the source the next note is a page on its own (TG p. 29), after the policy questions. It could also go with the matching task.</p>
+          </assemblage>
+          <note>
+            <title>After 40 years old, the graph of <q>time of Americans being alone</q> has a sharp increase. Why is that?</title>
+            <p>It can be a mix of social, demographic, and lifestyle factors:
+              <ol>
+                <li>
+                  <title>Changes in Family Structure</title>
+                  <p>
+                    <ul>
+                      <li><p>Empty nest: Children grow up and leave home, reducing daily social interactions.</p></li>
+                      <li><p>Divorce and separation: Midlife is a common time for relationship changes.</p></li>
+                      <li><p>Some people remain single, and their social networks may shrink over time.</p></li>
+                    </ul>
+                  </p>
+                </li>
+                <li>
+                  <title>Social Circles Shrinking</title>
+                  <p>
+                    <ul>
+                      <li><p>Friendships often take a back seat to work and family in earlier adulthood.</p></li>
+                      <li><p>After 40, people may not maintain or form as many new close friendships.</p></li>
+                      <li><p>Retirement or career shifts can also reduce daily interaction with coworkers.</p></li>
+                    </ul>
+                  </p>
+                </li>
+                <li>
+                  <title>Cultural Norms</title>
+                  <p>American culture tends to emphasize independence and self-reliance, sometimes at the expense of intergenerational or community living.</p>
+                </li>
+                <li>
+                  <title>Health and Mobility</title>
+                  <p>Physical or mental health problems can worsen in midlife, making it harder to socialize or get out of the house.</p>
+                </li>
+                <li>
+                  <title>Technology and Remote Living</title>
+                  <p>More people work remotely or rely on digital communication, which can lessen face-to-face interaction and increase perceived loneliness.</p>
+                </li>
+                <li>
+                  <title>Death of Parents or Older Relatives</title>
+                  <p>As people enter their 40s and 50s, they often start losing older family members.</p>
+                </li>
+              </ol>
+            </p>
+          </note>
+
+          <paragraphs>
+            <title>Introducing Public Policies</title>
+            <p>Keep the same teams of 2. Explain the meaning of <q>public policies</q>. Tell students that each team will pick exactly one public policy, and later we will discuss them. Follow this to have each team (pair of students) end up with a single policy card to discuss:
+              <ul>
+                <li><p><alert>Read the cards 1 by 1</alert> (any order). Right after they read each, first team to raise hands picks that card. It's ok if no team picks a particular card.</p></li>
+                <li><p>Any time, a team can <alert>decide to change</alert> policy, exchanging cards. This makes them pay attention!</p></li>
+                <li><p><alert>Read until each team has a card.</alert> Tell students that there are blank cards if they want to create a new policy.</p></li>
+                <li><p><alert>Give 3 minutes</alert> for teams to prepare what they will say about their policy. They can add or modify information.</p></li>
+                <li><p><alert>Teams present.</alert> As they present, other students can ask questions, including:
+                  <ul>
+                    <li><p>1 PRO of the policy</p></li>
+                    <li><p>1 CON of the policy</p></li>
+                  </ul>
+                </p></li>
+                <li><p><alert>Voting:</alert> students vote individually for the 2 best public policies. (Each student votes for 2.)</p></li>
+              </ul>
+            </p>
+          </paragraphs>
+
+          <definition xml:id="def-public-policy">
+            <title>Public policy</title>
+            <statement>
+              <p>A <term>public policy</term> is an institutionalized proposal or a decided set of elements like laws, regulations, guidelines, and actions to solve or address relevant and problematic social issues, guided by a conception and often implemented by programs.</p>
+              <p>Source: <url href="https://en.wikipedia.org/wiki/Public_policy" visual="en.wikipedia.org">Wikipedia</url></p>
+            </statement>
+          </definition>
+        </introduction>
+
+        <xi:include href="./timeTogetherness-ws-publicPolicies.ptx"/>
+
+        <conclusion>
+          <assemblage component="TODO">
+            <title>Where do the Public Policy Questions go?</title>
+            <p>Not clear. The Manipulatives page (TG p. 6) lists them as a set for the table, but there is no file for them: their only content is TG pp. 26–28, three TG slides after the activity. Here they follow the worksheet, in order 1 to 10 (the slides mix it), each with its description from the box on p. 26.</p>
+          </assemblage>
+
+          <paragraphs xml:id="public-policy-questions">
+            <title>Public Policy Questions</title>
+            <p>These include lists of PROs and CONs for each policy, as well as follow up questions that you can ask students, to keep rich conversations.</p>
+
+            <p>
+            <ol>
+              <li>
+                <title>Free Dance Classes for Seniors</title>
+                <p>Fun weekly dance classes where older adults can move, laugh, and make friends in a relaxed environment.</p>
+                <p>
+                  <ul>
+                    <li>
+                      <title>Pros</title>
+                      <p>
+                        <ul>
+                          <li><p>Fun way to meet people and stay active.</p></li>
+                          <li><p>Can be done in parks or community centers.</p></li>
+                          <li><p>Music and dancing can boost mood.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Cons</title>
+                      <p>
+                        <ul>
+                          <li><p>Some older adults may feel shy or nervous.</p></li>
+                          <li><p>Might not work well in small towns with fewer options.</p></li>
+                          <li><p>Needs teachers and money.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Questions to Ask</title>
+                      <p>
+                        <ul>
+                          <li><p>How can we make shy people feel welcome?</p></li>
+                          <li><p>Should the classes be every week or every day?</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                  </ul>
+                </p>
+              </li>
+              <li>
+                <title>Living Together: Young People + Seniors</title>
+                <p>A program that matches older adults with younger roommates to share housing, chores, and daily conversation.</p>
+                <p>
+                  <ul>
+                    <li>
+                      <title>Pros</title>
+                      <p>
+                        <ul>
+                          <li><p>Older adults and young people can help each other.</p></li>
+                          <li><p>It can make housing cheaper for both.</p></li>
+                          <li><p>They might become good friends.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Cons</title>
+                      <p>
+                        <ul>
+                          <li><p>Different ages might not agree on noise, sleep, or habits.</p></li>
+                          <li><p>People might feel uncomfortable sharing space.</p></li>
+                          <li><p>Needs a way to match the right people.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Questions to Ask</title>
+                      <p>
+                        <ul>
+                          <li><p>How can we help them get along?</p></li>
+                          <li><p>What rules should they have?</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                  </ul>
+                </p>
+              </li>
+              <li>
+                <title>Free Bus or Train Rides for Seniors</title>
+                <p>Gives older adults free rides on public transportation so they can go out, meet people, and stay active.</p>
+                <p>
+                  <ul>
+                    <li>
+                      <title>Pros</title>
+                      <p>
+                        <ul>
+                          <li><p>Makes it easier for older people to get out.</p></li>
+                          <li><p>Helps them go to events, shops, or visit friends.</p></li>
+                          <li><p>Saves money.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Cons</title>
+                      <p>
+                        <ul>
+                          <li><p>Doesn't help if there's no bus nearby.</p></li>
+                          <li><p>Doesn't fix loneliness by itself.</p></li>
+                          <li><p>Costs cities money.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Questions to Ask</title>
+                      <p>
+                        <ul>
+                          <li><p>Should the buses go to special places like parks or dances?</p></li>
+                          <li><p>How do we make seniors feel safe on public transportation?</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                  </ul>
+                </p>
+              </li>
+              <li>
+                <title>Volunteer Programs Just for Seniors</title>
+                <p>Programs that help seniors find cool volunteer jobs where they can help others and also meet new people.</p>
+                <p>
+                  <ul>
+                    <li>
+                      <title>Pros</title>
+                      <p>
+                        <ul>
+                          <li><p>Gives seniors something meaningful to do.</p></li>
+                          <li><p>Great way to make new friends.</p></li>
+                          <li><p>Can help the whole community.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Cons</title>
+                      <p>
+                        <ul>
+                          <li><p>Some older adults can't move around easily.</p></li>
+                          <li><p>Might be nervous to start something new.</p></li>
+                          <li><p>Not everyone has internet to sign up.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Questions to Ask</title>
+                      <p>
+                        <ul>
+                          <li><p>What kind of volunteer jobs would be good for them?</p></li>
+                          <li><p>How can we help them sign up and get started?</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                  </ul>
+                </p>
+              </li>
+              <li>
+                <title><q>Friendly Calls</q> Phone Program</title>
+                <p>A program where volunteers regularly call older adults just to chat and check in on them.</p>
+                <p>
+                  <ul>
+                    <li>
+                      <title>Pros</title>
+                      <p>
+                        <ul>
+                          <li><p>Super easy way to check in with seniors.</p></li>
+                          <li><p>Can cheer someone up in just a few minutes.</p></li>
+                          <li><p>Great for people who can't leave their homes.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Cons</title>
+                      <p>
+                        <ul>
+                          <li><p>Talking on the phone might feel awkward.</p></li>
+                          <li><p>Some calls might feel too quick or random.</p></li>
+                          <li><p>Not everyone likes talking to strangers.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Questions to Ask</title>
+                      <p>
+                        <ul>
+                          <li><p>Should we match callers based on shared interests?</p></li>
+                          <li><p>What could they talk about?</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                  </ul>
+                </p>
+              </li>
+              <li>
+                <title>Seniors Visit Schools to Tell Stories or Teach</title>
+                <p>Older adults visit schools to share stories, life lessons, or cool things they know how to do.</p>
+                <p>
+                  <ul>
+                    <li>
+                      <title>Pros</title>
+                      <p>
+                        <ul>
+                          <li><p>They can share fun or cool stories from the past.</p></li>
+                          <li><p>Builds friendship between generations.</p></li>
+                          <li><p>Shows students that older people have a lot to offer.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Cons</title>
+                      <p>
+                        <ul>
+                          <li><p>Some may not be comfortable in front of a class.</p></li>
+                          <li><p>Schools might have rules that make it tricky.</p></li>
+                          <li><p>Needs rides and planning.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Questions to Ask</title>
+                      <p>
+                        <ul>
+                          <li><p>What should they talk about<mdash/>life stories, history, advice?</p></li>
+                          <li><p>How could schools make them feel welcome?</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                  </ul>
+                </p>
+              </li>
+              <li>
+                <title>Doctors <q>Prescribe</q> Social Activities</title>
+                <p>Doctors help lonely patients find clubs, classes, or group activities<mdash/>just like giving medicine, but for loneliness.</p>
+                <p>
+                  <ul>
+                    <li>
+                      <title>Pros</title>
+                      <p>
+                        <ul>
+                          <li><p>Treats loneliness like an important health problem.</p></li>
+                          <li><p>Helps connect people to events or clubs.</p></li>
+                          <li><p>Easy to do during regular doctor visits.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Cons</title>
+                      <p>
+                        <ul>
+                          <li><p>Doctors may be too busy to explain activities.</p></li>
+                          <li><p>People may ignore the advice.</p></li>
+                          <li><p>Needs good programs to send people to.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Questions to Ask</title>
+                      <p>
+                        <ul>
+                          <li><p>What kind of activities could a doctor suggest?</p></li>
+                          <li><p>Should doctors work with community centers?</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                  </ul>
+                </p>
+              </li>
+              <li>
+                <title>Mini-Grants to Start Community Events</title>
+                <p>Small amounts of money to help people start fun social events like game nights, craft clubs, or walks.</p>
+                <p>
+                  <ul>
+                    <li>
+                      <title>Pros</title>
+                      <p>
+                        <ul>
+                          <li><p>Neighbors can create fun things like craft nights or game clubs.</p></li>
+                          <li><p>Every place can do something different.</p></li>
+                          <li><p>Brings people together!</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Cons</title>
+                      <p>
+                        <ul>
+                          <li><p>Might be hard to apply for a grant.</p></li>
+                          <li><p>Only certain people might find out about it.</p></li>
+                          <li><p>Needs someone to organize.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Questions to Ask</title>
+                      <p>
+                        <ul>
+                          <li><p>What types of events would you plan?</p></li>
+                          <li><p>How would you tell seniors about it?</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                  </ul>
+                </p>
+              </li>
+              <li>
+                <title>Monthly Potluck Dinners for Seniors</title>
+                <p>Community dinners where everyone brings food to share, eat together, and hang out.</p>
+                <p>
+                  <ul>
+                    <li>
+                      <title>Pros</title>
+                      <p>
+                        <ul>
+                          <li><p>Good food + friendly faces = happiness.</p></li>
+                          <li><p>Helps people make friends over time.</p></li>
+                          <li><p>Can mix it with music, games, or dance.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Cons</title>
+                      <p>
+                        <ul>
+                          <li><p>Some people have food allergies or feel nervous.</p></li>
+                          <li><p>Hard for those who can't drive.</p></li>
+                          <li><p>Needs helpers and space.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Questions to Ask</title>
+                      <p>
+                        <ul>
+                          <li><p>What would make a potluck fun and welcoming?</p></li>
+                          <li><p>Should younger people be invited too?</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                  </ul>
+                </p>
+              </li>
+              <li>
+                <title>Tech Help and Free Devices for Seniors</title>
+                <p>Classes and free devices to help seniors learn texting, video calls, or playing games online.</p>
+                <p>
+                  <ul>
+                    <li>
+                      <title>Pros</title>
+                      <p>
+                        <ul>
+                          <li><p>Helps them talk to family and join online events.</p></li>
+                          <li><p>Can learn fun stuff like games or art tutorials.</p></li>
+                          <li><p>Feels more connected to the world.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Cons</title>
+                      <p>
+                        <ul>
+                          <li><p>Tech can be confusing or frustrating.</p></li>
+                          <li><p>Need patient teachers.</p></li>
+                          <li><p>Some people might not want to try.</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                    <li>
+                      <title>Questions to Ask</title>
+                      <p>
+                        <ul>
+                          <li><p>What's the best way to teach tech to older adults?</p></li>
+                          <li><p>Should schools or libraries help run these classes?</p></li>
+                        </ul>
+                      </p>
+                    </li>
+                  </ul>
+                </p>
+              </li>
+            </ol>
+            </p>
+          </paragraphs>
+        </conclusion>
+      </section>
+
+      <section xml:id="sec-final-reflections">
+        <title>Final Reflections (5 min)</title>
+        <assemblage component="TODO">
+          <title>PENDING: content for Final Reflections</title>
+          <p>The source has only the Breakdown sentence below (TG p. 23).</p>
+        </assemblage>
+
+        <p>Reflect about loneliness in general, and how data can help us understand the topic</p>
+      </section>
+    </chapter>
+
+    <chapter xml:id="chap-challenges">
+      <title>Challenges</title>
+      <introduction>
+        <assemblage component="TODO">
+          <title>Is Challenges part of this module?</title>
+          <p>This chapter comes from the separate CHALLENGES deck (<c>CHALLENGES - TIME AND TOGETHERNESS - PRETEXT IMAGES.pptx</c>), not from the TG or SW PDF. It is included here, but it is not clear that it belongs to the module.</p>
+        </assemblage>
+        <p>[[[Students create two different graphs for each of 14 situations in which a quantity changes over time, then describe them to a partner.]]]</p>
+      </introduction>
+
+      <xi:include href="./timeTogetherness-ws-challenges.ptx"/>
+    </chapter>
+
+    <backmatter xml:id="backmatter">
+      <title>Backmatter</title>
+
+      <appendix xml:id="appendix-image-attributions">
+        <title>Image Attributions</title>
+
+        <p>The images listed below originate from an external source or an AI tool. All other images in this module were created by UCI MATH CEO and are released under the same license as the book, except the logos, which belong to their respective owners and are not covered by this license.</p>
+
+        <!-- Entry format, ordering, and xref anchoring: see -->
+        <!-- DOCUMENTATION/conventions.md, "Image attributions". -->
+        <ul>
+          <li><p><xref ref="timeTogetherness-ws-howDoYouSpendYourTime" text="custom">Portrait</xref>: <url href="https://www.flickr.com/photos/47850033@N08/36119610724" visual="flickr.com">Asian grandfather</url> by Nithi clicks, <url href="https://creativecommons.org/licenses/by/2.0/" visual="creativecommons.org">CC BY 2.0</url>.</p></li>
+          <li><p><xref ref="timeTogetherness-ws-howDoYouSpendYourTime" text="custom">Family of three generations</xref>: <url href="https://www.flickr.com/photos/67835627@N05/7301112084" visual="flickr.com">10070029</url> by moodboardphotography, <url href="https://creativecommons.org/licenses/by/2.0/" visual="creativecommons.org">CC BY 2.0</url>.</p></li>
+          <li><p><xref ref="timeTogetherness-ws-howDoYouSpendYourTime" text="custom">Person under a night sky</xref>: <url href="https://commons.wikimedia.org/wiki/File:Stars_Flashlight_Cajon_Pass_(Unsplash).jpg" visual="commons.wikimedia.org">Stars Flashlight Cajon Pass</url> by Jeremy Bishop. Public domain (CC0 1.0).</p></li>
+          <li><p><xref ref="timeTogetherness-ws-howDoYouSpendYourTime" text="custom">Two people</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="timeTogetherness-ws-howAmericansSpendTime" text="custom">Graph cards and chart of who Americans spend their time with</xref>: redrawn from <url href="https://ourworldindata.org/grapher/time-spent-with-relationships-by-age-us" visual="ourworldindata.org">Who Americans spend their time with, by age</url> by Our World in Data, with data from the U.S. Bureau of Labor Statistics, <url href="https://creativecommons.org/licenses/by/4.0/" visual="creativecommons.org">CC BY 4.0</url>.</p></li>
+          <li><p><xref ref="ex-ten-year-old" text="custom">Smiling girl</xref>: <url href="https://www.flickr.com/photos/96267708@N00/27120827" visual="flickr.com">Smile</url> by Manish Bansal, <url href="https://creativecommons.org/licenses/by/2.0/" visual="creativecommons.org">CC BY 2.0</url>.</p></li>
+          <li><p><xref ref="ex-you-at-35" text="custom">Birthday cake</xref>: <url href="https://www.flickr.com/photos/87933807@N00/4939561910" visual="flickr.com">Birthday Cake Candles, Harvey Family Summer Birthday Celebration 2010</url> by Ryan Harvey, <url href="https://creativecommons.org/licenses/by-sa/2.0/" visual="creativecommons.org">CC BY-SA 2.0</url>.</p></li>
+          <li><p><xref ref="ex-dream-alone" text="custom">Person under a night sky</xref>: <url href="https://commons.wikimedia.org/wiki/File:Stars_Flashlight_Cajon_Pass_(Unsplash).jpg" visual="commons.wikimedia.org">Stars Flashlight Cajon Pass</url> by Jeremy Bishop. Public domain (CC0 1.0).</p></li>
+        </ul>
+      </appendix>
+
+      <xi:include href="./colophon.ptx"/>
+
+    </backmatter>
+  </book>
+</pretext>

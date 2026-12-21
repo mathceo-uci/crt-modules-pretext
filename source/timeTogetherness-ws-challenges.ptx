@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="timeTogetherness-ws-challenges">
+  <title>Challenges</title>
+  <page>
+    <p>For each situation and quantity changing over time, create two different graphs that could represent that. (The horizontal axis will be time). Describe the graphs to a partner and discuss!</p>
+
+    <exercise xml:id="ex-challenge-roller-coaster" workspace="3.5cm">
+      <statement>
+        <p>Speed of a roller coaster</p>
+      </statement>
+    </exercise>
+    <exercise xml:id="ex-challenge-bathtub" workspace="3.5cm">
+      <statement>
+        <p>Water level in a bathtub</p>
+      </statement>
+    </exercise>
+    <exercise xml:id="ex-challenge-battery" workspace="3.5cm">
+      <statement>
+        <p>Battery life of a phone</p>
+      </statement>
+    </exercise>
+    <exercise xml:id="ex-challenge-school-trip" workspace="3.5cm">
+      <statement>
+        <p>Distance from home on a school trip</p>
+      </statement>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise xml:id="ex-challenge-basketball" workspace="3.5cm">
+      <statement>
+        <p>Height of a basketball after being thrown</p>
+      </statement>
+    </exercise>
+    <exercise xml:id="ex-challenge-heart-rate" workspace="3.5cm">
+      <statement>
+        <p>Heart rate during a workout</p>
+      </statement>
+    </exercise>
+    <exercise xml:id="ex-challenge-ice-cream" workspace="3.5cm">
+      <statement>
+        <p>Ice cream melting on a hot day</p>
+      </statement>
+    </exercise>
+    <exercise xml:id="ex-challenge-cafeteria" workspace="3.5cm">
+      <statement>
+        <p>Noise level at a school cafeteria</p>
+      </statement>
+    </exercise>
+    <exercise xml:id="ex-challenge-fish" workspace="3.5cm">
+      <statement>
+        <p>Number of fish in a pond after adding some</p>
+      </statement>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise xml:id="ex-challenge-soda" workspace="3.5cm">
+      <statement>
+        <p>Amount of soda in a bottle after opening it</p>
+      </statement>
+    </exercise>
+    <exercise xml:id="ex-challenge-bicycle-tire" workspace="3.5cm">
+      <statement>
+        <p>Air pressure in a bicycle tire with a slow leak</p>
+      </statement>
+    </exercise>
+    <exercise xml:id="ex-challenge-energy" workspace="3.5cm">
+      <statement>
+        <p>Energy level throughout the school day</p>
+      </statement>
+    </exercise>
+    <exercise xml:id="ex-challenge-swing" workspace="3.5cm">
+      <statement>
+        <p>Height of a child on a swing</p>
+      </statement>
+    </exercise>
+    <exercise xml:id="ex-challenge-classroom-test" workspace="3.5cm">
+      <statement>
+        <p>Noise level in a classroom during a test</p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

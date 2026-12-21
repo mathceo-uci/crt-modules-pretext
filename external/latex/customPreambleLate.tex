@@ -622,6 +622,9 @@
 }%
 
 % ---- Title used in the running header -------------------------------
+% The header shows the worksheet's short title (#4 below), so a long
+% title can have a <shorttitle> that fits. Without one, PreTeXt passes
+% the full title as #4.
 % \section* does not set titleps' \sectiontitle, so store the title
 % in \wstitle ourselves. \gdef makes it global, so the value is kept
 % across page breaks and stays correct on overflow pages. Empty until
@@ -667,7 +670,7 @@
   \renewcommand{\shortitleptx}{#4}%
   \renewcommand{\authorsptx}{#5}%
   \renewcommand{\epigraphptx}{#6}%
-  \gdef\wstitle{#2}%                 % give the title to the header (use #4 for the short title)
+  \gdef\wstitle{#4}%                 % give the short title to the header
   \section*{#2}%                     % starred: no number; rendered by the invisible body format below
   \addcontentsline{toc}{section}{#4}%
   \label{#7}%

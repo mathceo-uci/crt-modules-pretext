@@ -110,7 +110,9 @@ TODO comments use `<assemblage component="TODO">` so they render visibly in the 
 </assemblage>
 ```
 
-Title conventions: `PENDING: [action]` for pending tasks; `[question]?` for open decisions. Place the assemblage as a sibling block element — never inside `<caption>`, `<title>`, or other inline-only contexts (move it before/after the containing element instead).
+Title conventions: `PENDING: [action]` for pending tasks; `[question]?` for open decisions; `Structure: [what]` for a change from the source's structure (see [Ingesting a module](ingesting-a-module.md#flag-structural-changes-with-a-todo)). Place the assemblage as a sibling block element — never inside `<caption>`, `<title>`, or other inline-only contexts (move it before/after the containing element instead).
+
+Keep the text short: one or two sentences saying what differs from the source or what to decide. Give the source page, as "(TG p. 12)". Put the TODO above the content it describes, never below it.
 
 ### Never a direct child of `<ul>`/`<ol>`
 A list accepts only `<li>`, so an assemblage placed directly in `<ul>`/`<ol>` is **silently dropped**: the build still reports success and the TODO simply never appears in the output. Put it *inside* the relevant `<li>` (after that item's `<p>`), which is where it belongs anyway since it annotates one item:
@@ -217,6 +219,9 @@ Run `pretext generate latex-image` (or `-g`) before building if SVGs are missing
 
 ### Charts and graphs
 Draw a graph with numbered axes with pgfplots, which the shared preamble loads. Put the settings someone may want to change, such as `\plotwidth` and `\plotheight`, in a "Settings" block at the top of the file, before the drawing. Worked examples: `betterWorld-povertyAxes.tex` and `betterWorld-literacyAxes.tex`. A simple picture without numbered axes, such as the bar charts in `betterWorld-dietsBars.tex`, can be drawn with plain TikZ, with its settings on top the same way.
+
+### Data tables inside a `<latex-image>`
+A table that pgfplots reads inline (`\pgfplotstableread{…}`) must end each row with `\\` and set `row sep=\\`. The web build passes the picture code to LaTeX as part of one long argument, where line ends are lost, so rows separated only by new lines run together and the picture fails to build. Print is not affected. Keep the table in its own file and include it before the picture in the same `<latex-image>`, so several pictures share one copy of the data. Worked example: `timeTogetherness-data.tex` with `timeTogetherness-chart.tex`.
 
 ### Comments inside LaTeX code use `%`
 The contents of `<latex-image>`, `<latex-image-preamble>`, and the LaTeX macro blocks in `docinfo.ptx` are LaTeX code. Write comments there as LaTeX comments, with `%` at the start of each line. Use `<!-- … -->` only between XML elements.

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preface xml:id="preface-intro-instructor" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Module introduction</title>
+
+  <assemblage component="TODO">
+    <title>Left out of the module introduction</title>
+    <p>Left out from TG p. 5: the pull quote (it repeats the first paragraph), the activity times in the Overview (the Breakdowns have them), and the chart thumbnail.</p>
+  </assemblage>
+
+  <assemblage component="TODO">
+    <title>Pictures from the slides not in the book</title>
+    <p>Not in the book: the chart thumbnails and alarm clocks (TG pp. 8, 23), the Manipulatives pictures (p. 6), the hand-drawn curves (pp. 12, 19, 20), the matching lines (p. 16), and the policies page icons (p. 25).</p>
+  </assemblage>
+
+  <p>In this module, we explore graphs (based on real data) about how Americans spend time (who they spend time with) through the years, making sense of <term>growth behaviour</term>, using logical thinking and personal knowledge to identify what each graph means, and learning and reflecting about <term>loneliness as a social problem</term>, and ways to tackle it.</p>
+
+  <p>This activity is about exploring 2D graphs that <q>tell stories</q> where things change through time. Students investigate situations and describe the change in the graphs in terms of the real world. They include ideas about maximum and minimum values, averages, and trends (such as <q>the graph becomes constant/stable</q>).</p>
+
+  <p>Students also <q>play detectives</q>, and use reasoning and predictions to match graphs with different situations, and modify, extend, and create new graphs to express their expectations.</p>
+
+  <p>We will pay attention not only to the visual aspect of graphing, but also how students communicate graph trends orally, with body gestures, or using tables or lists of values.</p>
+
+  <p>We will close the module with an activity about brainstorming ways to reduce loneliness via public policies, which will help students think about systemic solutions to issues in society.</p>
+
+  <paragraphs>
+    <title>Overview</title>
+    <ol>
+      <li>
+        <title><xref ref="chap-time-spent-with-others" text="title"/></title>
+        <p>We will explore real world data about the amount of time that Americans spend with different people, play detectives to discover what each graph represents, make new data projections, and reflect about the data</p>
+      </li>
+      <li>
+        <title><xref ref="chap-exploring-loneliness" text="title"/></title>
+        <p>We will learn about public policies, and discuss ideas that could help curb loneliness for seniors.</p>
+      </li>
+    </ol>
+  </paragraphs>
+
+  <objectives>
+    <title>Math</title>
+    <ul>
+      <li>
+        <p>Graphs and Situations</p>
+        <ul>
+          <li><p>We will analyze graphs in terms of their growth change, using formal and informal language, as well as hand gestures.</p></li>
+          <li><p>We will match situations in which something changes to graphs that describe them, reasoning about how likely it is that the graph describes the situation.</p></li>
+          <li><p>Given a situation in which something is changing through time, we will sketch a possible graph and justify why it has that particular shape.</p></li>
+          <li><p>We will identify and describe trends in real world data, including sharp changes, steady increase or decrease, and end-behavior.</p></li>
+          <li><p>We will predict data in a reasonable way by using known data in a graph (projections in time).</p></li>
+        </ul>
+      </li>
+    </ul>
+  </objectives>
+
+  <objectives>
+    <title>Enrichment</title>
+    <dl>
+      <li>
+        <title>Appreciate</title>
+        <p>We will appreciate the life stories of students, and respect our differences.</p>
+      </li>
+      <li>
+        <title>Share</title>
+        <p>We will share cultural stories, along with activities, values, preferences, people, and beliefs associated with it.</p>
+      </li>
+      <li>
+        <title>Empower</title>
+        <p>We will empower students to ask lots of questions and participate, all in a positive environment.</p>
+      </li>
+      <li>
+        <title>Frame</title>
+        <p>We will frame the principles upon which we will be having all our quarter's meetings, and discuss why this is important.</p>
+      </li>
+      <li>
+        <title>Encourage</title>
+        <p>We will encourage everyone to follow our agreements with kindness, but with persistence.</p>
+      </li>
+    </dl>
+  </objectives>
+</preface>

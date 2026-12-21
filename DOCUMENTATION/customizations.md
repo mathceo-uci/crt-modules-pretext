@@ -27,7 +27,7 @@ Print/PDF only. PreTeXt exports the LaTeX for the modules with its own preamble,
 - **Exercise-title spacing**: the gap under an exercise title is pulled tight (`\ptxextitleshrink`) and made uniform across paragraph, list and sidebyside bodies (sidebyside skip tied to `\parskip + 1ex`).
 - **Blue accent** (`exblue`): colours exercise titles and numbers, enumerate labels, and list-item titles.
 - **Enlarged chapter title**: the title is set at 30pt (`\chaptertitlesize`); the "Part N" label line is left as stock renders it.
-- **Worksheet page layout**: worksheets take their own `\newgeometry`, a centred title in the running header, the Math CEO logo pinned to the outer top corner (mirrored per leaf), and a footer with part title and page number; the heading is unnumbered (`\section*`).
+- **Worksheet page layout**: worksheets take their own `\newgeometry`, a centred title in the running header (the worksheet's `<shorttitle>` if it has one, since a long title does not fit on one line), the Math CEO logo pinned to the outer top corner (mirrored per leaf), and a footer with part title and page number; the heading is unnumbered (`\section*`).
 - **Even page count**: pads a blank final page so the document ends on an even count for double-sided printing.
 
 ## Print / LaTeX: emitted-LaTeX overrides (`xsl/custom-latex.xsl`)

@@ -11,6 +11,14 @@
   - Two things to decide first: what the credit line should say, and whether to keep or remove the PreTeXt, Runestone, and MathJax logos.
 
 
+## Handouts built from the source (all modules)
+- [ ] (Maybe later; it adds a new moving part) **Build some handout PDFs from the source instead of exporting them from Google Slides**, so a handout cannot drift from the book. Not started. Notes for whoever picks this up:
+  - Picture handouts (such as the Time and Togetherness large graphic, graph cards and solution cards) would be standalone LaTeX files that reuse the book's picture code and data, with only their Settings changed. A script, or a step in `publish.py`, would compile them with pdflatex into `external/`. Each file can have its own page size, such as 11x17.
+  - Text handouts (such as the Time and Togetherness Public Policy Questions) would be a PreTeXt `<handout>` in its own file. The Teaching Guide would include it, and a small print target per module would include the same file to make the PDF.
+  - Card sets that are mostly layout (cards to cut out) would stay in Google Slides. They share no content with the book.
+  - Cost: a folder for the standalone files, a build step, an extra print target for modules with text handouts, and notes in `building.md` and `customizations.md`.
+  - Start with the Time and Togetherness large graphic, the handout most likely to drift: it shows the slides' chart, while the book draws the chart from the data.
+
 ## Repository license
 - [ ] **Decide on a separate license for the code.** The whole repository is under CC BY-NC-SA 4.0 (`LICENSE`), but Creative Commons advises against using its licenses for software. The code (`scripts/`, `xsl/`, and similar) could go under a software license such as MIT, with CC BY-NC-SA kept for the curriculum content. If we do this, the README's License section should say which license covers which folders.
 
@@ -43,3 +51,11 @@ The first draft has both books and all seven worksheets. Most open questions are
 - [ ] Add a cover, `external/betterWorld-cover.pdf`. Until it exists, `publish.py` publishes the Student Workbook PDF without one. Credit it in the SW image attributions (see [Image attributions](conventions.md#image-attributions-appendix-image-attributions)).
 - [ ] Fix the Our World in Data logo on page 2 of `external/betterWorld-blm-solutionsLarge.pdf`. It is cut off in the Google Slides file too.
 - [ ] Write the More Insights activity (`sec-more-insights`). The source has one sentence for it.
+
+## Time and Togetherness
+The first draft has both books and all four worksheets. The CHALLENGES deck, which is not in the TG PDF, became the Challenges chapter. The module follows the TG and SW PDFs. The TG deck also has notes, outside the slides, about a revised "Ready" version of the deck; they are not used. Most open questions are TODO notes in the Teaching Guide. The other tasks are:
+- [ ] Add a cover, `external/timeTogetherness-cover.pdf`. Until it exists, `publish.py` publishes the Student Workbook PDF without one. Credit it in the SW image attributions (see [Image attributions](conventions.md#image-attributions-appendix-image-attributions)).
+- [ ] Write the Final Reflections activity (`sec-final-reflections`). The source has one sentence for it.
+- [ ] Decide whether the Public Policy Questions need a handout. The source lists them as a set for the table but has no file for them. One could be cut from TG pp. 26–28 into `external/timeTogetherness-blm-policyQuestions.pdf`, or built from the source (see [Handouts built from the source](#handouts-built-from-the-source-all-modules)).
+- [ ] Review the `[[[ … ]]]` text (`grep -rn '\[\[\[' source/timeTogetherness-*.ptx`).
+- [ ] The graphs are drawn with pgfplots from Our World in Data's table, downloaded on 2026-12-19, in `source/tikz/timeTogetherness-data.tex`. The handouts show the chart as it was in the slides, so check that the two still agree.

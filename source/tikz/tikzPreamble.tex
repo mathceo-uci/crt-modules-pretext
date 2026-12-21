@@ -9,6 +9,10 @@
 % make sure this matches the print one set in customPreambleLate.tex to avoid clashes. 
 \usepackage[default]{lato}
 % --------- pgf settings -------------------------
+% Use the pgfplots defaults of version 1.18. Without a compat level,
+% pgfplots keeps its oldest defaults, which put an axis label a fixed
+% 35pt from the axis, however narrow the tick numbers are.
+\pgfplotsset{compat=1.18}
 % assume math mode: tick numbers are math mode; this drops the $...$ wrap
 % so the digits print in Lato, not the math font.
 \pgfplotsset{/pgf/number format/assume math mode=true}

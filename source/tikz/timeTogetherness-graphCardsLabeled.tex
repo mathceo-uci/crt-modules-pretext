@@ -1,0 +1,50 @@
+% The six graph cards with their labels, small and in one row, in the order
+% of the slide: alone, with friends, with children, with family, with a
+% partner, with coworkers. They show the answers of the matching task, so
+% they are a small reminder of the handout, without tick numbers.
+% Needs the table \timedata from timeTogetherness-data.tex.
+\begin{tikzpicture}
+  % ---------- Settings ----------
+  \def\cardwidth{2.3cm}% width of one card's axes
+  \def\cardheight{1.4cm}% height of one card's axes
+  \def\cardgap{2.65cm}% distance between the left edges of two cards
+  \definecolor{cardlabel}{HTML}{2E7D5B}% green of the labels
+
+  % ---------- Drawing ----------
+  \pgfplotsset{timecard/.style={
+    scale only axis, width=\cardwidth, height=\cardheight,
+    xmin=0, xmax=80, ymin=0, ymax=8,
+    xtick={0,20,...,80}, ytick={0,2,...,8},
+    xticklabels={}, yticklabels={},
+    grid=major, grid style={gray!30},
+    axis line style={gray},
+    tick style={draw=none},
+    every axis plot/.append style={thick, blue!70!cyan, no marks},
+  }}
+  \tikzset{cardlabel/.style={text=cardlabel, font=\scriptsize, align=center,
+    inner sep=1pt}}
+  \begin{axis}[timecard, at={(0,0)}]
+    \addplot table[x=age, y=alone] {\timedata};
+    \node[cardlabel, anchor=south east] at (rel axis cs:0.97,0.05) {alone};
+  \end{axis}
+  \begin{axis}[timecard, at={(\cardgap,0)}]
+    \addplot table[x=age, y=friends] {\timedata};
+    \node[cardlabel, anchor=north east] at (rel axis cs:0.97,0.95) {with\\friends};
+  \end{axis}
+  \begin{axis}[timecard, at={(2*\cardgap,0)}]
+    \addplot table[x=age, y=children] {\timedata};
+    \node[cardlabel, anchor=north east] at (rel axis cs:0.97,0.95) {with\\children};
+  \end{axis}
+  \begin{axis}[timecard, at={(3*\cardgap,0)}]
+    \addplot table[x=age, y=family] {\timedata};
+    \node[cardlabel, anchor=north east] at (rel axis cs:0.97,0.95) {with\\family};
+  \end{axis}
+  \begin{axis}[timecard, at={(4*\cardgap,0)}]
+    \addplot table[x=age, y=partner] {\timedata};
+    \node[cardlabel, anchor=north west] at (rel axis cs:0.03,0.95) {with a\\partner};
+  \end{axis}
+  \begin{axis}[timecard, at={(5*\cardgap,0)}]
+    \addplot table[x=age, y=coworkers] {\timedata};
+    \node[cardlabel, anchor=north east] at (rel axis cs:0.97,0.95) {with\\coworkers};
+  \end{axis}
+\end{tikzpicture}

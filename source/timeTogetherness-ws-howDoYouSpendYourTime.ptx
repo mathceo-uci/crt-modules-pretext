@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="timeTogetherness-ws-howDoYouSpendYourTime">
+  <title>How Do You Spend Your Time?</title>
+  <page>
+    <sidebyside widths="32% 32% 32%" margins="0% 0%" valign="middle">
+      <image source="timeTogetherness-grandfather.jpg">
+        <shortdescription>Portrait of a smiling older man with white hair and a white shirt.</shortdescription>
+      </image>
+      <image source="timeTogetherness-family.jpg">
+        <shortdescription>A smiling family of three generations outdoors: grandparents, parents and a boy.</shortdescription>
+      </image>
+      <image source="timeTogetherness-nightSky.jpg">
+        <shortdescription>A person with a bright flashlight stands alone on top of a rocky hill under a starry night sky.</shortdescription>
+      </image>
+    </sidebyside>
+
+    <sidebyside widths="8% 20%" margins="0% 70%" valign="middle">
+      <image source="timeTogetherness-twoPeople.png" decorative="yes"/>
+      <p>Teams of 2</p>
+    </sidebyside>
+
+    <exercise xml:id="ex-hours-daily">
+      <statement>
+        <p>How Many Hours do you spend your time daily with these groups of people?</p>
+        <tabular halign="center" top="minor" left="minor" right="minor" rowstretch="1.8">
+          <col width="38%" halign="left"/>
+          <col width="25%" halign="center"/>
+          <col width="25%" halign="center"/>
+          <row header="yes" bottom="minor">
+            <cell><nbsp/></cell><cell colspan="2"># of hours daily</cell>
+          </row>
+          <row header="yes" bottom="minor">
+            <cell><nbsp/></cell><cell>Student #1</cell><cell>Student #2</cell>
+          </row>
+          <row bottom="minor"><cell><p>with children (10-)</p></cell><cell><p><nbsp/></p></cell><cell><p><nbsp/></p></cell></row>
+          <row bottom="minor"><cell><p>with senior people (65+)</p></cell><cell><p><nbsp/></p></cell><cell><p><nbsp/></p></cell></row>
+          <row bottom="minor"><cell><p>alone</p></cell><cell><p><nbsp/></p></cell><cell><p><nbsp/></p></cell></row>
+        </tabular>
+        <p>EACH PERSON FILLS ONE COLUMN</p>
+        <p>Think about a weekly average.</p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>
