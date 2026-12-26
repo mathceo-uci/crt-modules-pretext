@@ -65,3 +65,11 @@ body:not(.letter):not(.a4) section.worksheet > .heading {
 .note.remark-like > .heading:has(.title) > :is(.type, .codenumber, .space) {
   display: none;
 }
+
+/* Scale of the TikZ pictures: page text (16px) divided by the font size of
+   the pictures. That is 10, PreTeXt's default, because publication-tg.ptx
+   does not set the font-size of <latex>.
+   See TIKZ PICTURES AT ONE SCALE in custom-common.css. */
+:root {
+  --tikz-scale: calc(16 / 10);
+}

@@ -38,3 +38,10 @@
 .exercise-like > .heading:first-child + :is(.para, .para.logical, .introduction) > .para.logical:first-child > .para:first-child {
   display: inline;
 }
+
+/* Scale of the TikZ pictures: page text (16px) divided by the font size of
+   the pictures, which is the font-size of <latex> in publication-sw.ptx.
+   See TIKZ PICTURES AT ONE SCALE in custom-common.css. */
+:root {
+  --tikz-scale: calc(16 / 11);
+}

@@ -34,7 +34,7 @@ Print/PDF only. PreTeXt exports the LaTeX for the modules with its own preamble,
 
 Used only where a fix must change the LaTeX PreTeXt exports because a `customPreambleLate.tex` override would not work. See [`xsl/custom-latex.xsl`](../xsl/custom-latex.xsl) — its comments explain each override.
 
-- **latex-images print at native size**: drops stock's `\resizebox{\linewidth}{!}` wrapper so absolute sizes hold. → [latex-images](conventions.md#latex-image-and-tikz)
+- **latex-images print at native size**: drops stock's `\resizebox{\linewidth}{!}` wrapper so absolute sizes hold, and centers the picture whatever `@width` and `@margins` say. → [latex-images](conventions.md#latex-image-and-tikz)
 - **Side-by-side tables keep their type size**: drops stock's `\noindent\resizebox` around `tabular[ancestor::sidebyside]`. → [tables](conventions.md#tables)
 - **Visible task/inline workspace boxes**: `mode="workspace"` emits `\workspacebox` instead of stock's invisible `\rule`. This `\workspacebox` is then styled in [`external/latex/customPreambleLate.tex`](../external/latex/customPreambleLate.tex).
 - **Chapters open on any page** (`openany`): the `sidedness` template appends `openany` to `\documentclass`, so a chapter starts on the next page rather than being forced onto a recto (which the publication file's `open-odd` cannot switch off).
@@ -45,7 +45,7 @@ Used only where a fix must change the LaTeX PreTeXt exports because a `customPre
 
 These are shared across all modules, and use built-in customization functionality that PreTeXt provides.
 
-- **Element renames**: `chapter → Part`, `section → Activity`, `objectives → Goals` ([why the Goals title rule](conventions.md#elements-and-semantics)), `colophon → Credits and License` (hits both colophons — see [authors & credits](conventions.md#authors-and-credits)).
+- **Element renames**: `chapter → Part`, `section → Activity`, `exercise-worksheet → Exercise` (a link says "Exercise 2", not "Worksheet Exercise 2"), `objectives → Goals` ([why the Goals title rule](conventions.md#elements-and-semantics)), `colophon → Credits and License` (hits both colophons — see [authors & credits](conventions.md#authors-and-credits)).
 - **`workspaceboxstyle` TikZ style**: the shared box style in `tikz/tikzPreamble.tex`, used by both figure answer boxes and the print write-in workspace box (`\workspacebox`); never hardcode the fill inline. → [latex-images](conventions.md#latex-image-and-tikz)
 - **`latex-image-preamble`**: `docinfo.ptx`'s `<latex-image-preamble>` loads `tikz/tikzPreamble.tex` (`\usepackage[default]{lato}` + `assume math mode=true` so SVG text matches the sans page; also packages, libraries, `workspaceboxstyle`, `treeblue`). → [latex-images](conventions.md#latex-image-and-tikz)
 - **External assets folder**: declared here as `<directories external="../external"/>` (not in the publication file, where only the *generated* assets directory is set).
@@ -63,6 +63,8 @@ See the files for details. Some notable rules:
 - **Definitions as boxes**: the same box on the web, in both books. → [definitions](conventions.md#definitions)
 - **Terms line up in description lists**: in a Breakdown, an entry that ends in a list pushed the next term below its definition. The CSS removes the space under that list.
 - **Caption stays under a figure beside text**: stock PreTeXt puts the caption of a figure or table in a second row of the side-by-side, so beside a tall text panel the caption lands below all the text, far from its image. In a side-by-side that has a text panel, the CSS lays the figure or table panel out as one block, so the caption follows its image. → [version baseline](reference/version-baseline.md)
+- **TikZ pictures at one scale**: every latex-image gets the scale at which its normal text is as large as the page text, and `@width` does nothing, so letters and lines match between pictures. The scale depends on the font size of the pictures (10 in the TG, 11 in the SW), so it is set in `custom-tg.css` and `custom-sw.css`. → [latex-images](conventions.md#a-latex-image-keeps-its-native-size)
+- **A video's own still shows**: a `<video>` with `preview="…"` should show that image until it is clicked, but stock PreTeXt leaves the player on top of it. The CSS hides the player until the click. → [version baseline](reference/version-baseline.md)
 
 ## Chapter introduction on the chapter page (`xsl/custom-html-sw.xsl`)
 

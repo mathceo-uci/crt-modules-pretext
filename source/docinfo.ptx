@@ -47,6 +47,10 @@
        lookup and prints "[objectives]" instead. -->
   <rename element="objectives" xml:lang="en-US">Goals</rename>
 
+  <!-- A link to a worksheet's exercise says "Exercise 2", not "Worksheet
+       Exercise 2". -->
+  <rename element="exercise-worksheet" xml:lang="en-US">Exercise</rename>
+
   <!-- Specify the default type of cross reference: -->
   <!-- <cross-references text="type-global" /> -->
 

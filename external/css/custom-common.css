@@ -126,3 +126,38 @@ dl.description-list > dd :is(ul, ol) {
 .definition.definition-like > .heading:has(.title) > :is(.type, .codenumber, .space) {
   display: none;
 }
+
+/* Video with its own still (preview="…" on <video>): PreTeXt puts the still
+   and the player in the same box and means to hide the player until a click.
+   Its theme has no rule that hides it, so the player covers the still.
+   The click sets display: block on the element itself, which wins over this. */
+.video-box > .hidden-content {
+  display: none;
+}
+
+/* ─── TIKZ PICTURES AT ONE SCALE ─────────────────────────────────────────────
+   PreTeXt stretches every picture to its @width, so the letters and lines of
+   TikZ pictures come out at a different size in each one. Here every TikZ
+   picture gets the same scale, and its @width and @margins do nothing. Its
+   size is set in the TikZ code, as in print.
+   The scale makes the normal text of a picture as large as the text of the
+   page, 16 pixels. The SVG files count a LaTeX point as one pixel, so the
+   scale is 16 divided by the font size of the book's pictures. That size is
+   not the same in the two kinds of book, so custom-tg.css and custom-sw.css
+   each set --tikz-scale. A picture too wide for its place shrinks.
+   Only TikZ pictures are in generated/latex-image/, so other images are not
+   affected. The !important is needed because PreTeXt writes the width and
+   margins on the element itself. */
+.image-box:has(> img[src*="generated/latex-image/"]) {
+  width: auto !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+.image-box > img[src*="generated/latex-image/"] {
+  display: block;
+  zoom: var(--tikz-scale);
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  margin-inline: auto !important;
+}

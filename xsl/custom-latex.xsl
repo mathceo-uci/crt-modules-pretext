@@ -100,6 +100,19 @@
         <xsl:text>\end{center}%&#xa;</xsl:text>
     </xsl:template>
 
+    <!-- The image's @width and @margins do nothing in print. PreTeXt    -->
+    <!-- puts every image in a box of that width. The picture inside     -->
+    <!-- keeps its native size, so in a narrower box it would stick out  -->
+    <!-- on the right and sit off center. This gives every latex-image a -->
+    <!-- box as wide as the text, so the picture is always centered.     -->
+    <!-- An image that is itself a side-by-side panel does not come here: -->
+    <!-- it is centered in its panel.                                    -->
+    <xsl:template match="image[latex-image]" mode="layout-parameters">
+        <left-margin>0</left-margin>
+        <width>100</width>
+        <right-margin>0</right-margin>
+    </xsl:template>
+
     <!-- =============================================================== -->
     <!-- Extra \documentclass options                                    -->
     <!--                                                                 -->

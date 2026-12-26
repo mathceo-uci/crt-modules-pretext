@@ -61,6 +61,7 @@ A plain build never deletes pages from `output/<target>/`, so a removed division
 That orphan is not linked from the TOC, but it still matches a `grep` of `output/`, which makes deleted content look like it is still published and can make a change look unapplied when it actually worked.
 So do not trust a grep of `output/` after a structural removal until the target has been rebuilt with `--clean`.
 This is a separate remedy from `-g`: `--clean` wipes the target's output directory, `-g` regenerates assets into `generated-assets/`.
+Do not use both in one command: together they also empty `generated-assets/` and `.cache/`, which all modules share, so the next build of every other module has to make its pictures again.
 
 ## Asset (re)generation
 
@@ -68,7 +69,8 @@ Asset (re)generation is decided by a cache hash, not by whether the file exists 
 `pretext build` compares a per-asset-type source hash against `.cache/.<target>_assets.json` (which holds one hash each for `latex-image`, `qrcode`, …); it regenerates only when that hash *changed* or is *absent*.
 So a **fresh clone** (no `.cache/` — it is gitignored) generates everything on a plain build, but if you **delete or hand-edit an asset while the cache is intact**, a plain build (even `--clean`, which only wipes `output/`) considers it up-to-date and **skips** it — leaving the file missing.
 Force it with `pretext build -g <target>`, which regenerates regardless of the cache.
-So: plain build for normal work; `-g` whenever an asset is stale, was deleted, or the "Cannot resolve URI" error appears.
+A change in `source/tikz/tikzPreamble.tex` is not noticed either, because the hash covers only the code of each picture: the web pictures keep the old look until you build each web target with `-g`, or run `pretext generate latex-image -t <target>`. Print always uses the current preamble.
+So: plain build for normal work; `-g` whenever an asset is stale, was deleted, `tikzPreamble.tex` changed, or the "Cannot resolve URI" error appears.
 
 ## Publishing (`scripts/publish.py`)
 
