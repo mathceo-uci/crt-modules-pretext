@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="regionsCollege-ws-collegeAdmissions" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>College Admissions</title>
+  <page>
+    <sidebyside widths="55% 40%" margins="0% 0%" valign="middle">
+      <stack>
+        <p><alert>A total of 140</alert> students were selected nationwide to a first round of admissions in a California College.</p>
+        <p>Students were selected partly looking at traits A, B, C:
+          <ul>
+            <li><p>A: Academic excellence</p></li>
+            <li><p>B: Being well-rounded</p></li>
+            <li><p>C: Coping skills</p></li>
+          </ul>
+        </p>
+      </stack>
+      <image source="regionsCollege-map-ucCampuses.png">
+        <shortdescription>Map of California with 9 University of California campuses, from north to south: Davis, Berkeley, Merced, Santa Cruz, Santa Barbara, UCLA, Riverside, Irvine and San Diego. A star marks Sacramento.</shortdescription>
+      </image>
+    </sidebyside>
+
+    <exercise xml:id="ex-traits" workspace="5cm">
+      <statement>
+        <p>How do you think someone can show B, and C? Why are these important? Which other traits or skills do you think may be used for this selection? Which traits you would rather NOT use? Why?</p>
+      </statement>
+    </exercise>
+  </page>
+
+  <page>
+    <assemblage component="TODO">
+      <title>Structure: one exercise from two pages</title>
+      <p>The instruction for the clues is on one page (TG p. 18) and the clues are on the next (p. 19), each with the same diagram. Here they are one exercise with one diagram.</p>
+    </assemblage>
+
+    <exercise xml:id="ex-region-sizes">
+      <statement>
+        <p>You will read clues about regions in this Venn diagram. Figure out all the region sizes!</p>
+        <p><alert>Total: 140 students</alert></p>
+        <sidebyside widths="47% 49%" margins="0% 0%" valign="top">
+          <p>
+            <dl width="narrow">
+              <li><title>Clue 1</title><p><alert>90</alert> people have shown academic excellence (e.g., by earning good grades)</p></li>
+              <li><title>Clue 2</title><p><alert>48</alert> people are well-rounded (e.g., they held a leadership position in a school club/organization)</p></li>
+              <li><title>Clue 3</title><p><alert>32</alert> people have demonstrated great coping skills (e.g., by overcoming a challenge in life)</p></li>
+              <li><title>Clue 4</title><p><alert>20</alert> people exceed academically <alert>and</alert> are well-rounded (e.g., they took challenging classes in HS and did over 100 hours of community volunteering)</p></li>
+              <li><title>Clue 5</title><p><alert>9</alert> people are well-rounded <alert>and</alert> have great coping skills (e.g., they played an instrument in the school band and they experienced food insecurity growing up)</p></li>
+              <li><title>Clue 6</title><p><alert>13</alert> people exceeded academically <alert>and</alert> developed great coping skills (e.g., they got good scores on standardized college admission tests <alert>and</alert> bounced back from losses and setbacks)</p></li>
+              <li><title>Clue 7</title><p><alert>4</alert> people were well rounded <alert>and</alert> exceeded academically <alert>and</alert> demonstrated great coping skills</p></li>
+            </dl>
+          </p>
+          <stack>
+            <image>
+              <latex-image>
+                <xi:include parse="text" href="tikz/regionsCollege-vennTraits.tex"/>
+              </latex-image>
+              <shortdescription>Blank Venn diagram with three overlapping circles: A, Academic Excellence; B, Being Well-Rounded; and C, Coping skills.</shortdescription>
+            </image>
+            <p><alert>Are you able to complete the Venn Diagram? Do you want more clues?</alert></p>
+          </stack>
+        </sidebyside>
+      </statement>
+      <solution>
+        <image width="55%">
+          <latex-image>
+            <xi:include parse="text" href="tikz/regionsCollege-vennTraitsSolution.tex"/>
+          </latex-image>
+          <shortdescription>Completed Venn diagram. A only: 61. B only: 23. C only: 14. A and B only: 16. A and C only: 9. B and C only: 5. All three: 4. Outside the circles: 8.</shortdescription>
+        </image>
+      </solution>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise xml:id="ex-discuss-admissions" workspace="6cm">
+      <statement>
+        <p>Discuss with all your group:
+          <ul>
+            <li><p>To prepare for college admissions, which achievements you already got? Which further steps can you start taking now? Who can help you?</p></li>
+            <li><p>Why do you think that categories B and C are also used by the college, and not just A?</p></li>
+            <li><p>What kinds of barriers may students encounter when trying to cultivate A, B, and C?</p></li>
+          </ul>
+        </p>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-reflect-sets" workspace="8cm">
+      <title>Reflect</title>
+      <statement>
+        <p>Do you feel sometimes that you are part of a <q>set</q> that has less options or advantages than other <q>set</q> of people? Which set is larger? Who is to blame? Do these sets really exist in real life?</p>
+        <p>How about the other way around? Do you have more privilege than others in some ways? How?</p>
+        <p>What could be a good slogan about all this that you would share?</p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

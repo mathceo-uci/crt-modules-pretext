@@ -59,3 +59,13 @@ The first draft has both books and all four worksheets. The CHALLENGES deck, whi
 - [ ] Decide whether the Public Policy Questions need a handout. The source lists them as a set for the table but has no file for them. One could be cut from TG pp. 26–28 into `external/timeTogetherness-blm-policyQuestions.pdf`, or built from the source (see [Handouts built from the source](#handouts-built-from-the-source-all-modules)).
 - [ ] Review the `[[[ … ]]]` text (`grep -rn '\[\[\[' source/timeTogetherness-*.ptx`).
 - [ ] The graphs are drawn with pgfplots from Our World in Data's table, downloaded on 2026-12-19, in `source/tikz/timeTogetherness-data.tex`. The handouts show the chart as it was in the slides, so check that the two still agree.
+
+
+## Regions & College
+The first draft has both books and all five worksheets. It follows the TG and SW PDFs. The TG deck also has notes, outside the slides, about a revised "Ready" version of the deck; they are not used, and neither are the Spanish workbook and the coaching deck. Part 2 has no student pages, so it is only in the Teaching Guide. Most open questions are TODO notes in the Teaching Guide. The other tasks are:
+- [ ] Add a cover, `external/regionsCollege-cover.pdf`. Until it exists, `publish.py` publishes the Student Workbook PDF without one. Credit it in the SW image attributions (see [Image attributions](conventions.md#image-attributions-appendix-image-attributions)).
+- [ ] Confirm the authors in `source/regionsCollege-bibinfo.ptx`. They are copied from Time and Togetherness; the source does not name them.
+- [ ] Decide on the two proposals for the heart-token exercise (`ex-heart-tokens`): a more real situation, and new amounts. They are TODO notes in the worksheet. Then write its solution.
+- [ ] Write the missing solutions: the largest and smallest team (`ex-team-size`) and the tree (`ex-build-not-design`).
+- [ ] Write the Recap and More Discussion activities (`sec-recap`, `sec-more-discussion`). The source has one or two sentences for each.
+- [ ] Redo the video for A Venn Experiment. Its YouTube thumbnail shows a Nintendo character, which a still made for the module now covers.

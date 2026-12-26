@@ -1,0 +1,28 @@
+\begin{tikzpicture}
+% The four steps of A Venn Experiment, as circles joined by arrows.
+% ----- Settings -----
+\def\stepsize{2.6cm}%  width of each circle
+\def\stepgap{3.5}%     distance between the centers of the circles, in cm
+\definecolor{stepFill}{HTML}{FFF9C4}%    inside of the circles
+\definecolor{stepBorder}{HTML}{C9B458}%  border of the circles
+\definecolor{stepArrow}{HTML}{C27BA0}%   arrows
+\definecolor{stepCaption}{HTML}{1155CC}% text below the circles
+\tikzset{
+  stepcircle/.style={circle, draw=stepBorder, fill=stepFill, line width=1pt,
+               minimum size=\stepsize, inner sep=0pt, align=center},
+  stepcaption/.style={text=stepCaption, align=center, anchor=north},
+}
+% --------------------
+\node[stepcircle] (one)   at (0,0)          {2 names\\ per\\ teammate};
+\node[stepcircle] (two)   at (\stepgap,0)   {Make\\ list of\\ all names};
+\node[stepcircle] (three) at (2*\stepgap,0) {Brainstorm\\ 3 sets\\ together};
+\node[stepcircle] (four)  at (3*\stepgap,0) {Classify.\\ Place names\\ in the Venn\\ diagram};
+\foreach \stepA/\stepB in {one/two, two/three, three/four} {
+  \draw[stepArrow, line width=3pt, -{Stealth[length=4mm, width=5mm]},
+        shorten <=2pt, shorten >=2pt] (\stepA) -- (\stepB);
+}
+\node[stepcaption] at ([yshift=-2mm]one.south)   {individually};
+\node[stepcaption] at ([yshift=-2mm]two.south)   {VISIBLE!};
+\node[stepcaption] at ([yshift=-2mm]three.south) {Label the\\ Venn diagram};
+\node[stepcaption] at ([yshift=-2mm]four.south)  {Take turns.\\ Discuss!};
+\end{tikzpicture}

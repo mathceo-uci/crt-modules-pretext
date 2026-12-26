@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="regionsCollege-ws-designBuildBoth" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Design, Build, or Both</title>
+  <page>
+    <assemblage component="TODO">
+      <title>Which name for this activity?</title>
+      <p>Student Workbook page (TG p. 13): <q>Design, Build, or BOTH</q>. Contents and Breakdown (pp. 4, 8): <q>Design, Build, &amp; Both</q>. Activity page (p. 12): <q>Design, Build, and Both</q>.</p>
+    </assemblage>
+
+    <p>You belong to a team of future engineers that will create machines. Some students were lucky and had learned about design in their schools, or in private lessons. Other students did not have that chance, but learned about building.</p>
+
+    <exercise xml:id="ex-which-machine" workspace="1.2cm">
+      <statement>
+        <p>Decide together: which machine is your team building? Why?</p>
+      </statement>
+    </exercise>
+
+    <sidebyside widths="55% 40%" margins="0% 0%" valign="middle">
+      <p>You are told that:
+        <ul>
+          <li><p>15 engineers will help <alert>design</alert> the devices.</p></li>
+          <li><p>28 engineers will help <alert>build</alert> the devices.</p></li>
+        </ul>
+        Some may help in both. Everyone will do at least one.
+      </p>
+      <image>
+        <latex-image>
+          <xi:include parse="text" href="tikz/regionsCollege-designBuild.tex"/>
+        </latex-image>
+        <shortdescription>Blank Venn diagram with two overlapping circles: Designers above and Builders below.</shortdescription>
+      </image>
+    </sidebyside>
+
+    <assemblage component="TODO">
+      <title>PENDING: solution for the team sizes</title>
+      <p>The source has no solution for the largest and smallest possible size (TG p. 14 solves only the next exercise).</p>
+    </assemblage>
+
+    <exercise xml:id="ex-team-size" workspace="1.2cm">
+      <statement>
+        <p>What is the largest possible size of the team? The smallest possible size? How do you know?</p>
+        <p>Largest: <fillin characters="8"/> Smallest: <fillin characters="8"/></p>
+      </statement>
+    </exercise>
+
+    <assemblage component="TODO">
+      <title>PENDING: solution for the tree</title>
+      <p>The source does not say what the tree represents (TG p. 13), and has no solution for it.</p>
+    </assemblage>
+
+    <exercise xml:id="ex-build-not-design" workspace="3cm">
+      <statement>
+        <p>Suppose that the team has 40 engineers: How many people will <alert>build but not design</alert>? Reason with visuals!</p>
+        <sidebyside widths="45% 45%" margins="0% 0%" valign="middle">
+          <image>
+            <latex-image>
+              <xi:include parse="text" href="tikz/regionsCollege-yesNoTree.tex"/>
+            </latex-image>
+            <shortdescription>Tree that splits in two, twice. At each split, a solid green branch is marked Y and a dashed red branch is marked N. It has 4 ends.</shortdescription>
+          </image>
+          <p>What could this tree represent?<ellipsis/></p>
+        </sidebyside>
+      </statement>
+      <solution>
+        <assemblage component="TODO">
+          <title>Make this picture easier to follow?</title>
+          <p>The numbers say how many times each region is counted, but they look like numbers of people (TG p. 14). Proposal:
+            <ul>
+              <li><p>Move the sentence that explains them (<q>The numbers shown in each region<ellipsis/></q>) above the picture.</p></li>
+              <li><p>Write them as ×1, ×2, ×1.</p></li>
+              <li><p>Say that D is the set of designers, B the set of builders, and DB the people in both.</p></li>
+            </ul>
+          </p>
+        </assemblage>
+        <image width="85%">
+          <latex-image>
+            <xi:include parse="text" href="tikz/regionsCollege-designBuildCounted.tex"/>
+          </latex-image>
+          <shortdescription>Two Venn diagrams of Designers and Builders, joined by an arrow that says fix. On the left, the overlap is counted 2 times and each other region 1 time. On the right, every region is counted 1 time.</shortdescription>
+          <description>
+            <p>Two Venn diagrams of Designers and Builders. Each number tells how many times a region is counted.
+              <ul>
+                <li><p>Left, <q>Size of D plus Size of B</q>: designers only 1, overlap 2, builders only 1.</p></li>
+                <li><p>An arrow that says <q>fix</q> points to the right diagram.</p></li>
+                <li><p>Right, <q>Size of D plus Size of B minus Size of DB (intersection), Gives: Size of D union with B</q>: designers only 1, overlap 1, builders only 1.</p></li>
+              </ul>
+            </p>
+          </description>
+        </image>
+        <p>The numbers shown in each region tell us how many times the size of the region was counted. We can see that to <q>fix</q> our counting, we need to remove the size of the intersection.</p>
+        <p>We are given:
+          <ul>
+            <li><p>the size of B is 28</p></li>
+            <li><p>the size of D is 15</p></li>
+            <li><p>the size of B union D is 40</p></li>
+          </ul>
+        </p>
+        <p>So, <m>40 = 28 + 15 - X</m>, where <m>X</m> is the size of the intersection. So:
+          <ul>
+            <li><p>the size of BD, <m>X</m>, is 3.</p></li>
+          </ul>
+        </p>
+        <p>So:
+          <ul>
+            <li><p>People that will build but not design: <alert>25</alert> (or <m>28 - X = 28 - 3</m>)</p></li>
+          </ul>
+        </p>
+        <image width="80%">
+          <latex-image>
+            <xi:include parse="text" href="tikz/regionsCollege-designBuildSolution.tex"/>
+          </latex-image>
+          <shortdescription>Two Venn diagrams of 15 Designers and 28 Builders. In the first, the overlap is X and the other regions are unknown. In the second, designers only is 12, the overlap is 3, and builders only is 25.</shortdescription>
+        </image>
+      </solution>
+    </exercise>
+  </page>
+</worksheet>

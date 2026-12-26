@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="regionsCollege-ws-vennExperiment" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>A Venn Experiment</title>
+  <introduction>
+    <assemblage component="TODO">
+      <title>Structure: numbered exercises, and pictures redrawn</title>
+      <p>The source has no exercise numbers on this page (TG p. 11). Its diagram is beside the text; here it is in the second exercise, so that names fit in it. The dots, the Venn diagrams and the tree in this module are redrawn with TikZ.</p>
+      <p>AF, delete this TODO if it looks ok.</p>
+    </assemblage>
+
+    <sidebyside widths="60% 32%" margins="0% 0%" valign="middle">
+      <p>Each person will think of someone: a friend, family member, or hero</p>
+      <image>
+        <latex-image>
+          <xi:include parse="text" href="tikz/regionsCollege-peopleDots.tex"/>
+        </latex-image>
+        <shortdescription>Two rows of 7 dots: a blue dot for each person, and below it a red dot for the person they thought of.</shortdescription>
+      </image>
+    </sidebyside>
+
+    <p>Our <term>universe</term> will include all of us, plus the people that each person thought about.</p>
+
+    <p>Example: If we are 7 people, we will have 14 (<m>2 \times 7</m>) elements in our universe! (Or less, if there are duplicates.)</p>
+  </introduction>
+
+  <exercise xml:id="ex-brainstorm-features">
+    <statement>
+      <p><alert>Brainstorm</alert> 3 independent features that people may have. Not too rare, nor too common! Each feature leads to a <term>basic set</term> of people.</p>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="ex-label-venn">
+    <statement>
+      <p><alert>Label</alert> the Venn diagram. How many regions / sets / categories of people do you see?</p>
+      <image width="60%">
+        <latex-image>
+          <xi:include parse="text" href="tikz/regionsCollege-vennABC.tex"/>
+        </latex-image>
+        <shortdescription>Blank Venn diagram with three overlapping circles, labeled A, B and C.</shortdescription>
+      </image>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="ex-place-names">
+    <title>Take turns</title>
+    <statement>
+      <p>Place the names of all the people/elements from your universe in the different regions of the diagram. Predict: which region will be the most crowded?</p>
+    </statement>
+  </exercise>
+
+  <exercise xml:id="ex-discuss-venn">
+    <statement>
+      <p>Discuss the outcome. What do you notice?</p>
+    </statement>
+  </exercise>
+</worksheet>

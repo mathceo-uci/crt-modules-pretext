@@ -1,0 +1,23 @@
+% The venn colors, styles and positions are set in tikzPreamble.tex.
+\begin{tikzpicture}
+% ----- Settings -----
+\def\vennradius{2.9}% radius of each circle, in cm
+% Each letter sits around its own circle, at an angle in degrees:
+% 0 is right, 90 is top, 180 is left, 270 is bottom.
+\def\letterangleA{122}
+\def\letterangleB{134}
+\def\letterangleC{313}
+\def\letterdistance{1.15}% from the center of the circle, in multiples of the radius
+% --------------------
+\begin{scope}[x=\vennradius cm, y=\vennradius cm]
+  \coordinate (setA) at (0,0);
+  \coordinate (setB) at (\vennBx,\vennBy);
+  \coordinate (setC) at (\vennCx,\vennCy);
+  \draw[vennline, vennPurple] (setA) circle[radius=1];
+  \draw[vennline, vennOrange] (setB) circle[radius=1];
+  \draw[vennline, vennGreen] (setC) circle[radius=1];
+  \node[vennletter, vennPurple] at ([shift={(\letterangleA:\letterdistance)}]setA) {A};
+  \node[vennletter, vennOrange] at ([shift={(\letterangleB:\letterdistance)}]setB) {B};
+  \node[vennletter, vennGreen] at ([shift={(\letterangleC:\letterdistance)}]setC) {C};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preface xml:id="preface-introduction-student" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Introduction</title>
+
+  <p><em>Let's solve set counting problems with sets, find patterns, and reflect about privilege in the context of college admissions.</em></p>
+
+  <assemblage component="TODO">
+    <title>Structure: Part 2 is not in this book</title>
+    <p>Let's Talk College! has no student pages, so it is only in the Teaching Guide. Its text from the cover slide (TG p. 3) is still below. Keep it here?</p>
+  </assemblage>
+
+  <paragraphs>
+    <title>Overview</title>
+    <p>
+      <dl>
+        <li>
+          <title><xref ref="chap-can-you-count-them" text="title"/></title>
+          <p>We will solve set counting problems, find abstract patterns, and reflect about privilege in sets of people and what to do about it.</p>
+        </li>
+        <li>
+          <title>Let's Talk College! (25 min)</title>
+          <p>Let's talk about roads to college in universities! What do we need to get there? Why does it matter?</p>
+        </li>
+      </dl>
+    </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Math Topics</title>
+    <ul>
+      <li><p>sets and logic</p></li>
+      <li><p>Venn diagrams</p></li>
+      <li><p>tables</p></li>
+      <li><p>trees</p></li>
+      <li><p>set operations</p></li>
+      <li><p>inclusion-exclusion principles</p></li>
+    </ul>
+  </paragraphs>
+
+  <objectives>
+    <title>Enrichment</title>
+    <ul>
+      <li><p>privilege</p></li>
+      <li><p>imbalance</p></li>
+      <li><p>social justice</p></li>
+      <li><p>diversity</p></li>
+    </ul>
+  </objectives>
+</preface>

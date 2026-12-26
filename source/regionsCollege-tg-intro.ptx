@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preface xml:id="preface-intro-instructor" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Module introduction</title>
+
+  <assemblage component="TODO">
+    <title>PENDING: Essential questions and More resources</title>
+    <p>The contents page lists both (TG p. 4), but the source has no pages for them. Write them, or leave them out?</p>
+  </assemblage>
+
+  <assemblage component="TODO">
+    <title>Left out of the book</title>
+    <p>Left out: the cover picture (TG p. 1), the grades, <q>6th - 9th</q> (p. 3), the pull quote (p. 6, it repeats the second paragraph), and the stopwatch icons (pp. 8, 28).</p>
+  </assemblage>
+
+  <p>In this module, students will learn about set operations, and counting sizes of sets by discovering and using inclusion-exclusion principles, which helps count elements in sets built with unions, intersections, and complements. They will use explicit lists, Venn Diagrams, trees, tables, and also abstract representations of sets (such as builder notation, or descriptions of sets in words, orally and in writing).</p>
+
+  <p>This meeting relates with social justice and <term>privilege</term> (something that is a special advantage or opportunity that is available only to certain people, that can be given and taken away) and will have students reflect on how they see this in their daily lives, as well as a larger scale. Students will see privilege imbalances in the mathematical sets that they explore (educational, economic, demographic, etc.), and will brainstorm ways to fix those imbalances with math modelling.</p>
+
+  <paragraphs>
+    <title>Overview</title>
+    <ol>
+      <li>
+        <title><xref ref="chap-can-you-count-them" text="title"/></title>
+        <p>We will learn about sets and how to represent them, and will solve problems involving sets. We will reflect about unfair situations and how we could do something about them. During this part, we will practice how to use several representations to model sets.</p>
+      </li>
+      <li>
+        <title><xref ref="chap-lets-talk-college" text="title"/></title>
+        <p>Lead a discussion and encourage your students to contribute.</p>
+      </li>
+    </ol>
+  </paragraphs>
+
+  <note>
+    <title>Time management tips</title>
+    <ul>
+      <li><p>In <xref ref="chap-can-you-count-them" text="type-global"/>: <xref ref="sec-design-build-both-continued" text="type-global"/> is totally optional. It is a follow up to <xref ref="sec-design-build-both" text="type-global"/>.</p></li>
+      <li><p>As a teacher, guide your peers if they are stuck on some part that does not seem much productive (e.g., a long explanation of something that kids already understand.)</p></li>
+      <li><p>Be aware of <q>downtime</q> moments where nothing happens, and react fast to move on.</p></li>
+    </ul>
+  </note>
+
+  <objectives>
+    <title>Math</title>
+    <ul>
+      <li>
+        <p>Sets</p>
+        <ul>
+          <li><p>We will represent sets visually using Venn diagrams and binary trees, as well as explicit lists and set descriptions. (No need to use abstract expressions such as <m>(A \cup B) \cap C</m>.)</p></li>
+          <li><p>Given 2 or more basic regions, we will make sense of the other sets (or <q>regions</q>) that result when combining them, and represent them visually.</p></li>
+          <li><p>We will solve counting problems involving sets, using reasoning and counting expressions that have addition and subtraction of set intersections.</p></li>
+          <li><p>We will generalize set situations to the case of 4 basic sets, where we want to count the number of elements in the union of them.</p></li>
+        </ul>
+      </li>
+    </ul>
+  </objectives>
+
+  <objectives>
+    <title>Enrichment</title>
+    <dl>
+      <li>
+        <title>Build</title>
+        <p>We will build a set-picture of us and people that we care about, in the context of Venn diagrams, and share traits about the people that matter to us, and celebrate them.</p>
+      </li>
+      <li>
+        <title>Empower</title>
+        <p>We will empower students to prepare for successful paths to colleges, universities, and other ways to access education.</p>
+      </li>
+      <li>
+        <title>Frame</title>
+        <p>We will frame some systemic changes that would be needed to have more representations of specific groups in education, and what to do about privilege and stigmas.</p>
+      </li>
+      <li>
+        <title>Resist</title>
+        <p>We will resist damaging biases that we or others have towards certain groups of people, and learn about how we can recognize them or bring them to the front.</p>
+      </li>
+    </dl>
+  </objectives>
+</preface>

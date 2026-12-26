@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="regionsCollege-ws-typesOfPrivilege">
+  <title>Types of Privilege</title>
+  <page>
+    <assemblage component="TODO">
+      <title>Structure: this page comes earlier than in the source</title>
+      <p>In the Student Workbook it is the last page of all (SW p. 8), after Design, Build, or Both (continued). The Teaching Guide uses it in College Admissions (TG p. 24), so it is here.</p>
+    </assemblage>
+
+    <exercise xml:id="ex-privilege-surprise">
+      <statement>
+        <p>Look at the diagram. Which types of privilege surprise you?</p>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-privilege-question-marks">
+      <statement>
+        <p>What would you write in the circles with a question mark?</p>
+      </statement>
+    </exercise>
+
+    <image source="regionsCollege-privilegeTypes.jpg" width="90%">
+      <shortdescription>Diagram titled What are some types of privilege? It has 8 circles with types of privilege, 3 circles with question marks, two quotes about what privilege is, and what you can do.</shortdescription>
+      <description>
+        <p>Diagram titled <q>What are some types of privilege?</q>, with the subtitle <q>And what can we do about privilege blindness?</q> From top to bottom, it has:
+          <ul>
+            <li><p>Eight circles of different sizes: Religion, Ability, Gender Identity, Race, Class, Sexuality, Gender and Education. Three smaller circles have only a question mark.</p></li>
+            <li><p><q>These are just a few types of privilege. Can you think of others?</q></p></li>
+            <li><p>Under <q>So<ellipsis/> what is privilege?</q>, two quotes. <q>Privilege is the benefits and advantages held by a group in power, or in a majority, that arise because of the oppression and suppression of minority groups.</q> <q>Privilege is, by the social justice definition, the advantages people have that they don't often think about because they never have to experience the oppressive side.</q></p></li>
+            <li><p>Under <q>And what can you do?</q>: <q>Notice it. Talk about it. Listen to people who do not share your privileges.</q></p></li>
+          </ul>
+        </p>
+      </description>
+    </image>
+  </page>
+</worksheet>

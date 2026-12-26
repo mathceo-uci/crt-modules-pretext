@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <xi:include href="./docinfo.ptx"/>
+  <book xml:id="regionsCollege-sw">
+    <title>Regions &amp; College</title>
+    <subtitle>Student Workbook</subtitle>
+
+    <frontmatter xml:id="frontmatter">
+      <xi:include href="./regionsCollege-bibinfo.ptx"/>
+      <titlepage>
+        <titlepage-items/>
+      </titlepage>
+      <colophon>
+        <colophon-items/>
+      </colophon>
+      <xi:include href="./aboutMathCEO.ptx"/>
+      <xi:include href="./regionsCollege-sw-intro.ptx"/>
+    </frontmatter>
+
+    <chapter xml:id="chap-can-you-count-them">
+      <title>Can You Count Them? (60 min)</title>
+      <introduction>
+        <image decorative="yes" width="60%">
+          <latex-image>
+            <xi:include parse="text" href="tikz/regionsCollege-vennFilled.tex"/>
+          </latex-image>
+        </image>
+      </introduction>
+      <xi:include href="./regionsCollege-ws-vennExperiment.ptx"/>
+      <xi:include href="./regionsCollege-ws-designBuildBoth.ptx"/>
+      <xi:include href="./regionsCollege-ws-collegeAdmissions.ptx"/>
+      <xi:include href="./regionsCollege-ws-typesOfPrivilege.ptx"/>
+      <xi:include href="./regionsCollege-ws-designBuildBothContinued.ptx"/>
+    </chapter>
+
+    <backmatter xml:id="backmatter">
+      <title>Backmatter</title>
+
+      <appendix xml:id="appendix-image-attributions">
+        <title>Image Attributions</title>
+
+        <p>The images listed below originate from an external source or an AI tool. All other images in this module were created by UCI MATH CEO and are released under the same license as the book, except the logos, which belong to their respective owners and are not covered by this license.</p>
+
+        <!-- Entry format, ordering, and xref anchoring: see -->
+        <!-- DOCUMENTATION/conventions.md, "Image attributions". -->
+        <ul>
+          <li><p><xref ref="regionsCollege-ws-collegeAdmissions" text="custom">Map of California</xref>: drawn for this module from <url href="https://www.naturalearthdata.com/" visual="naturalearthdata.com">Natural Earth</url> data. Public domain.</p></li>
+          <li><p><xref ref="regionsCollege-ws-typesOfPrivilege" text="custom">Types of privilege diagram</xref>: drawn for this module and licensed as a whole under <url href="https://creativecommons.org/licenses/by-sa/3.0/" visual="creativecommons.org">CC BY-SA 3.0</url> (share-alike), because it adapts quotes from <url href="https://rationalwiki.org/wiki/Privilege" visual="rationalwiki.org">Privilege</url>, RationalWiki, CC BY-SA 3.0.</p></li>
+        </ul>
+      </appendix>
+
+      <xi:include href="./colophon.ptx"/>
+
+    </backmatter>
+  </book>
+</pretext>

@@ -1,0 +1,16 @@
+% The venn colors, styles and positions are set in tikzPreamble.tex.
+\begin{tikzpicture}
+% Decorative: the filled circles that open Part 1.
+% ----- Settings -----
+\def\vennradius{3}% radius of each circle, in cm
+\def\vennopacity{0.2}% strength of the fill, from 0 to 1
+% --------------------
+\begin{scope}[x=\vennradius cm, y=\vennradius cm]
+  \fill[vennPurple, fill opacity=\vennopacity] (0,0) circle[radius=1];
+  \fill[vennOrange, fill opacity=\vennopacity] (\vennBx,\vennBy) circle[radius=1];
+  \fill[vennBlue, fill opacity=\vennopacity] (\vennCx,\vennCy) circle[radius=1];
+  \draw[vennline, vennPurple] (0,0) circle[radius=1];
+  \draw[vennline, vennOrange] (\vennBx,\vennBy) circle[radius=1];
+  \draw[vennline, vennBlue] (\vennCx,\vennCy) circle[radius=1];
+\end{scope}
+\end{tikzpicture}

@@ -72,6 +72,17 @@
     <target name="timeTogetherness-sw-print" format="latex" source="timeTogetherness-sw.ptx" publication="publication-sw.ptx" xsl="custom-latex.xsl">
       <stringparams latex.preamble.late="\input{external/latex/customPreambleLate.tex}"/>
     </target>
+
+    <!-- regionsCollege -->
+    <target name="regionsCollege-tg-web" format="html" source="regionsCollege-tg.ptx" publication="publication-tg.ptx">
+      <stringparams html.css.extra="external/css/custom-tg.css" author.tools="yes"/>
+    </target>
+    <target name="regionsCollege-sw-web" format="html" source="regionsCollege-sw.ptx" publication="publication-sw.ptx" xsl="custom-html-sw.xsl">
+      <stringparams html.css.extra="external/css/custom-sw.css" author.tools="yes"/>
+    </target>
+    <target name="regionsCollege-sw-print" format="latex" source="regionsCollege-sw.ptx" publication="publication-sw.ptx" xsl="custom-latex.xsl">
+      <stringparams latex.preamble.late="\input{external/latex/customPreambleLate.tex}"/>
+    </target>
     
   </targets>
 </project>

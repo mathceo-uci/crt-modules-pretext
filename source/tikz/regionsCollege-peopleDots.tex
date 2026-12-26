@@ -1,0 +1,11 @@
+\begin{tikzpicture}
+% ----- Settings -----
+\def\people{7}% dots in each row
+% --------------------
+\definecolor{dotBlue}{HTML}{3C78D8}
+\definecolor{dotRed}{HTML}{CC4125}
+\foreach \i in {1,...,\people} {
+  \draw[dotBlue, fill=dotBlue!30, line width=0.8pt] (0.6*\i,0.5) circle[radius=0.11];
+  \draw[dotRed, fill=dotRed!30, line width=0.8pt] (0.6*\i,0) circle[radius=0.11];
+}
+\end{tikzpicture}

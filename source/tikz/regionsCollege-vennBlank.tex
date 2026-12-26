@@ -1,0 +1,11 @@
+% The venn colors, styles and positions are set in tikzPreamble.tex.
+\begin{tikzpicture}
+% ----- Settings -----
+\def\vennradius{2.9}% radius of each circle, in cm
+% --------------------
+\begin{scope}[x=\vennradius cm, y=\vennradius cm]
+  \draw[vennline, vennPurple] (0,0) circle[radius=1];
+  \draw[vennline, vennOrange] (\vennBx,\vennBy) circle[radius=1];
+  \draw[vennline, vennBlue] (\vennCx,\vennCy) circle[radius=1];
+\end{scope}
+\end{tikzpicture}

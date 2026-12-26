@@ -1,0 +1,22 @@
+\begin{tikzpicture}
+% ----- Settings -----
+\def\levelsep{2.6}% horizontal length of a branch, in cm
+\def\firstsplit{1.3}%  half the height of the first split, in cm
+\def\secondsplit{0.7}% half the height of the second splits, in cm
+\definecolor{treeYes}{HTML}{38761D}
+\definecolor{treeNo}{HTML}{990000}
+\tikzset{
+  yes/.style={treeYes, line width=1.6pt},
+  no/.style={treeNo, line width=1.2pt, dashed},
+}
+% --------------------
+\coordinate (root) at (0,0);
+\coordinate (y) at (\levelsep,\firstsplit);
+\coordinate (n) at (\levelsep,-\firstsplit);
+\draw[yes] (root) -- node[above left] {Y.} (y);
+\draw[no] (root) -- node[below left] {N.} (n);
+\draw[yes] (y) -- node[above] {Y.} ++(\levelsep,\secondsplit);
+\draw[no] (y) -- node[below] {N.} ++(\levelsep,-\secondsplit);
+\draw[yes] (n) -- node[above] {Y.} ++(\levelsep,\secondsplit);
+\draw[no] (n) -- node[below] {N.} ++(\levelsep,-\secondsplit);
+\end{tikzpicture}

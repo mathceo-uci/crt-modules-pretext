@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="regionsCollege-ws-designBuildBothContinued" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Design, Build, or Both (continued) (optional)</title>
+  <shorttitle>Design, Build, or Both (continued)</shorttitle>
+  <page>
+    <assemblage component="TODO">
+      <title>Structure: exercise numbers start again</title>
+      <p>In the source these are parts d), e) and f) of the first Design, Build, or Both page (TG pp. 26, 27). Here they are a new worksheet, so they start at 1. <q>A new proposal</q>, which has no letter, is its own exercise.</p>
+    </assemblage>
+
+    <assemblage component="TODO">
+      <title>Make this situation more real?</title>
+      <p>It is hard to care about <q>heart tokens</q>, and the director is counted as an engineer (TG p. 26). Proposal:
+        <ul>
+          <li><p>Use a $5,000 prize that the team wins for its machine, instead of tokens.</p></li>
+          <li><p>Write <q>each person gets</q> in the first table, as in the second. The director is not part of the team of engineers.</p></li>
+        </ul>
+      </p>
+    </assemblage>
+
+    <assemblage component="TODO">
+      <title>Are the token amounts right?</title>
+      <p>A team of 40 has 25 builders only and 12 designers only (TG p. 14). Then each builder gets 48, and each designer gets <m>1000 \div 12</m>, not a whole number. Proposal:
+        <ul>
+          <li><p>Designers &amp; Builders: 300 in total, 100 each (no change).</p></li>
+          <li><p>Builders only: 1,300 in total, 52 each.</p></li>
+          <li><p>Designers only: 900 in total, 75 each.</p></li>
+        </ul>
+        The builders still get more in total but less per person, which seems to be the point. The spreadsheet <c>COMPUTATIONS - REGIONS &amp; COLLEGE - PRETEXT IMAGES.xlsx</c> has the two groups the other way round (12 builders only, 25 designers only), probably from an earlier version. That gives 100 and 40, which favors the builders.</p>
+    </assemblage>
+
+    <assemblage component="TODO">
+      <title>PENDING: solution for the token table</title>
+      <p>The source has no solution for this table (TG p. 26). It depends on the question above.</p>
+    </assemblage>
+
+    <exercise xml:id="ex-heart-tokens">
+      <statement>
+        <p>Your team of 40 engineers gets <alert>5,000 digital <q>heart tokens</q></alert>. The director (who is not part of the team) decides to distribute the tokens as shown in the table. <alert>Complete the table</alert>.</p>
+        <tabular halign="center" top="medium" left="minor" right="minor" rowstretch="1.4">
+          <row header="yes" bottom="medium"><cell>Role</cell><cell># of heart tokens</cell><cell>each engineer gets</cell></row>
+          <row bottom="minor"><cell>Director</cell><cell>2,500</cell><cell>2,500</cell></row>
+          <row bottom="minor"><cell>Designers &amp; Builders</cell><cell>300</cell><cell><nbsp/></cell></row>
+          <row bottom="minor"><cell>Builders only</cell><cell>1,200</cell><cell><nbsp/></cell></row>
+          <row bottom="medium"><cell>Designers only</cell><cell>1,000</cell><cell><nbsp/></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-discuss-tokens" workspace="2.5cm">
+      <statement>
+        <p>Discuss: what do you notice about the table?
+          <ul>
+            <li><p>Do you agree with the director's reasoning?</p></li>
+            <li><p>What do you like? What don't you like?</p></li>
+            <li><p>Is this proposal fair? Why?</p></li>
+          </ul>
+        </p>
+      </statement>
+    </exercise>
+
+    <exercise xml:id="ex-new-proposal" workspace="2.5cm">
+      <title>A new proposal</title>
+      <statement>
+        <p>Work with 1-2 partners. Create another table-proposal. Give a <q>speech</q> to convince the director that they should reconsider. Make reasonable assumptions about your team's work, and make sure to mention them.</p>
+        <tabular halign="center" top="medium" left="minor" right="minor" rowstretch="1.4">
+          <row header="yes" bottom="medium"><cell>Role</cell><cell># of heart tokens</cell><cell>each person gets</cell></row>
+          <row bottom="minor"><cell>Director</cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+          <row bottom="minor"><cell>Designers &amp; Builders</cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+          <row bottom="minor"><cell>Builders only</cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+          <row bottom="minor"><cell>Designers only</cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+          <row bottom="medium"><cell>TOTAL</cell><cell>5,000</cell><cell><nbsp/></cell></row>
+        </tabular>
+      </statement>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise xml:id="ex-own-puzzle">
+      <title>Make your own puzzle!</title>
+      <statement>
+        <p>Create a similar real-life scenario with 2 or 3 basic sets, and a Venn diagram.</p>
+        <p>You will need to:
+          <ul>
+            <li><p>Choose a real-life story or situation</p></li>
+            <li><p>Specify the meanings of the basic sets</p></li>
+            <li><p>Decide the size of each region</p></li>
+            <li><p>Reveal <em>only</em> some quantities (it's a puzzle after all!)</p></li>
+          </ul>
+        </p>
+        <p>You may reveal only some clues (to make it non-unique solution), or enough clues to make it unique solution<ellipsis/></p>
+        <p>Check that your puzzle is solvable: using logic, draw some conclusions: <em>If I know the sizes of<ellipsis/> then I can find the size of<ellipsis/></em></p>
+        <p><alert>Have another team solve the problem!</alert></p>
+        <image width="60%">
+          <latex-image>
+            <xi:include parse="text" href="tikz/regionsCollege-vennBlank.tex"/>
+          </latex-image>
+          <shortdescription>Blank Venn diagram with three overlapping circles, without labels.</shortdescription>
+        </image>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <xi:include href="./docinfo.ptx"/>
+  <book xml:id="regionsCollege-tg">
+    <title>Regions &amp; College</title>
+    <subtitle>Teaching Guide</subtitle>
+
+    <frontmatter xml:id="frontmatter">
+      <xi:include href="./regionsCollege-bibinfo.ptx"/>
+      <titlepage>
+        <titlepage-items/>
+      </titlepage>
+      <colophon>
+        <colophon-items/>
+      </colophon>
+      <xi:include href="./regionsCollege-tg-intro.ptx"/>
+      <xi:include href="./aboutMathCEO.ptx"/>
+      <!-- <xi:include href="./mentoringTips.ptx"/> -->
+    </frontmatter>
+
+    <chapter xml:id="chap-can-you-count-them">
+      <title>Can You Count Them? (60 min)</title>
+      <introduction>
+        <assemblage component="TODO">
+          <title>How long is Part 1?</title>
+          <p>60 min in the source (TG pp. 3, 8), which counts the optional activity. The image map says it was changed to 30 min (+15 optional).</p>
+        </assemblage>
+
+        <image decorative="yes" width="35%">
+          <latex-image>
+            <xi:include parse="text" href="tikz/regionsCollege-vennFilled.tex"/>
+          </latex-image>
+        </image>
+
+        <p>Students will learn about sets and how to represent them in visual ways. This includes explicit lists, but also Venn diagrams, and tree representations (which work similar to those about counting).</p>
+
+        <p>Students will solve problems involving unions, intersections, and complements of sets, using mathematical reasoning. They will discover particular versions of the so called <q>inclusion+exclusion principles</q>, and try to generalize them to more sets.</p>
+
+        <p>Students will reflect about unfair situations of privilege, and how we could do something about them. They will use contexts that are relevant to them, including one about college admissions.</p>
+
+        <paragraphs>
+          <title>Breakdown</title>
+          <p>
+          <dl>
+            <li>
+              <title><xref ref="sec-venn-experiment" text="type-global"/></title>
+              <p><xref ref="sec-venn-experiment" text="title"/></p>
+              <p>Students discover how Venn diagrams work.</p>
+            </li>
+            <li>
+              <title><xref ref="sec-design-build-both" text="type-global"/></title>
+              <p><xref ref="sec-design-build-both" text="title"/></p>
+              <p>A counting activity with just 2 basic sets. Students create a new situation, and start thinking about privilege.</p>
+            </li>
+            <li>
+              <title><xref ref="sec-college-admissions" text="type-global"/></title>
+              <p><xref ref="sec-college-admissions" text="title"/></p>
+              <p>Students explore counting situations with more than 2 sets, and keep reflecting about privilege and diversity.</p>
+            </li>
+            <li>
+              <title><xref ref="sec-design-build-both-continued" text="type-global"/></title>
+              <p><xref ref="sec-design-build-both-continued" text="title"/></p>
+              <p>We continue the explorations from <xref ref="sec-design-build-both" text="type-global"/>.</p>
+            </li>
+          </dl>
+          </p>
+        </paragraphs>
+
+        <objectives>
+          <ul>
+            <li><p>Represent sets visually using Venn diagrams and trees, as well as lists and descriptions.</p></li>
+            <li><p>Given 2 or more basic regions, make sense of the other sets (<q>regions</q>) that result when combining them, and represent them.</p></li>
+            <li><p>Solve counting problems involving sets, using reasoning and counting expressions involving addition and subtraction.</p></li>
+          </ul>
+        </objectives>
+
+        <paragraphs>
+          <title>Materials</title>
+          <ul>
+            <li><p>Student Workbook (<url href="https://mathceo-uci.github.io/regionsCollege-sw.pdf">pdf</url> / <url href="https://mathceo-uci.github.io/regionsCollege-workbook">web</url>)</p></li>
+            <li><p>Mini-whiteboards</p></li>
+            <li><p>Pens</p></li>
+            <li><p>Counters</p></li>
+          </ul>
+        </paragraphs>
+      </introduction>
+
+      <section xml:id="sec-venn-experiment">
+        <title>A Venn Experiment (10 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Approach to set representations in a game-like activity</p></li>
+              <li><p>Student's voices and choices are part of the activity</p></li>
+              <li><p>Check how students talk and think with logic (logical operators: and, not, or), to prepare for what's next to come</p></li>
+              <li><p>If time, go deeper: ask for a different representation (paragraph, list, table, tree) of the Venn diagram</p></li>
+            </ul>
+          </paragraphs>
+
+          <paragraphs>
+            <title>Explain the Venn experiment</title>
+            <ul>
+              <li><p>Each teammate will think of someone else. It can be any person, real or fictional.</p></li>
+              <li><p>The teammate writes 2 names: their name, and the name of the other person.</p></li>
+              <li><p>This means that if there are <m>N</m> teammates, we will get <m>2N</m> elements (or less, in the event that 2 teammates thought about the same person, maybe a common friend that is not in Math CEO).</p></li>
+              <li><p>Make a common list of all the names, for all to see!</p></li>
+              <li><p>Together, brainstorm 3 independent properties of people (such as <q>Speaks Spanish</q>, <q>Likes K-pop</q>, etc.) Avoid judgemental/too general/hard to verify properties such as <q>Friendly</q>, <q>Forgetful</q>, <q>Boring</q>, etc.).</p></li>
+              <li><p>Label the common large diagram with the 3 properties.</p></li>
+              <li><p>Take turns classifying each element (persons) into the region. There are 8 options, including placing the person outside of the 3 basic sets.</p></li>
+            </ul>
+          </paragraphs>
+
+          <image width="100%">
+            <latex-image>
+              <xi:include parse="text" href="tikz/regionsCollege-fourSteps.tex"/>
+            </latex-image>
+            <shortdescription>Four steps joined by arrows. 1: 2 names per teammate, individually. 2: Make list of all names, visible! 3: Brainstorm 3 sets together, label the Venn diagram. 4: Classify, place names in the Venn diagram. Take turns, discuss!</shortdescription>
+          </image>
+
+          <note>
+            <title>Cultural TIP (Voice)</title>
+            <p>Allow students to modify, or nurture the experiment in several ways. Be flexible and adjust to your students. For example, if a student wants to write one more name, it's ok! Also, you could maybe try a second round having 4 basic sets instead of 3, if a student is interested in seeing how it would look!</p>
+          </note>
+
+          <assemblage component="TODO">
+            <title>PENDING: redo this video</title>
+            <p>The image map says the video itself should be redone: its YouTube thumbnail shows Kirby, a Nintendo character. Until then a still made for the module covers the thumbnail (TG p. 10).</p>
+          </assemblage>
+
+          <paragraphs xml:id="video-venn-experiment">
+            <title>Video: A Venn Experiment, by Quynh (~5 min)</title>
+            <video youtube="BLlUgcA7Ohc" width="80%" preview="regionsCollege-vennVideoStill.jpg"/>
+          </paragraphs>
+        </introduction>
+
+        <xi:include href="./regionsCollege-ws-vennExperiment.ptx"/>
+      </section>
+
+      <section xml:id="sec-design-build-both">
+        <title>Design, Build, &amp; Both (10 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>A problem to solve using 2 basic sets that intersect.</p></li>
+              <li><p>Focus on reasoning and modeling, more than <q>right answers</q>.</p></li>
+              <li><p>Make sure that students see the general principle for 2 sets (that they need to subtract the size of the intersection)</p></li>
+            </ul>
+          </paragraphs>
+
+          <p>This activity contains a problem-sequence about sets. Point students to the Student Workbook page for <xref ref="regionsCollege-ws-designBuildBoth" text="type-global-title"/>. The context is about an engineering team that is creating devices. This may motivate some students. But what if it does not? Reflect about this (you may share during coaching):</p>
+
+          <note>
+            <title>Equity: Opportunities, challenges, adaptations</title>
+            <p>Consider these 2 values related to <alert>equity</alert>:
+              <ul>
+                <li><title>Make all students represented in the activity</title><p>That they see themselves in the SW!</p></li>
+                <li><title>Provide cultural STEM role models</title><p>That they see achievable models and path to professions</p></li>
+              </ul>
+            </p>
+            <p>
+              <ol>
+                <li><title>Opportunities</title><p>How does the fact that the context is about engineering contribute to the values above?</p></li>
+                <li><title>Challenges</title><p>How does the fact that the context is about engineering may limit the values above?</p></li>
+                <li><title>Adaptations</title><p>How could you anticipate adapting <xref ref="ex-which-machine" text="type-local"/> such that the 2 values above can be achieved? Is this adaptation useful to do only if needed, or right from the start?</p></li>
+              </ol>
+            </p>
+            <p>Reflections make us grow!! Discussions are encouraged!</p>
+          </note>
+
+          <p><xref ref="ex-team-size" text="type-local"/> is a short discussion about the <q>range</q> of sizes, and helps students make sense of the situation.</p>
+
+          <p>Some tips:
+            <ul>
+              <li><p>Students should not just give the answers, but justify them.</p></li>
+              <li><p>Students may overlook the fact that every engineer does at least one thing between building and designing. Anticipate this!</p></li>
+              <li><p>Students may overlook the fact that some engineers do both building and designing. They may think that since <m>15 + 28 \neq 40</m>, there is a mistake in the problem. Anticipate this!</p></li>
+            </ul>
+          </p>
+
+          <assemblage component="TODO">
+            <title>Structure: the video</title>
+            <p>In the source it comes after the worksheet and its solutions (TG p. 15). It also covers the optional activity.</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Video: Design, Build &amp; Both, and its continuation, by Karl (~6 min)</title>
+            <video youtube="Zno6PIvyM-I" width="80%"/>
+          </paragraphs>
+        </introduction>
+
+        <xi:include href="./regionsCollege-ws-designBuildBoth.ptx"/>
+      </section>
+
+      <section xml:id="sec-college-admissions">
+        <title>College Admissions (15 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Game-like activity, similar to a logic puzzle, with clues</p></li>
+              <li><p>Venn diagram with 3 sets. Total size of universe given, and students need to find the sizes of the 8 different regions (including the <q>outside</q> region)</p></li>
+              <li><p>Clues are in the SW, explored in order, by students.</p></li>
+              <li><p>Continue the discussion about privilege.</p></li>
+            </ul>
+          </paragraphs>
+
+          <p>This activity continues in the same direction as <xref ref="sec-design-build-both" text="type-global"/>, but this time dealing with 3 basic sets A, B, C. It will play similar to a logic puzzle, where kids make sense of clues (involving some of the 8 natural regions induced by the Venn diagram), and use them to solve the problem.</p>
+
+          <p>Along the way, students will make sense of finding the size of the union of A, B, and C, and will realize that adding the sizes of A, B, and C add too much, but subtracting the intersections (AB, AC, BC) subtracts too much, so they need to <em>add something back</em>. So, this formula is more complicated than the one for 2 sets (2 sets: <q>Size of A union B is the sum of the sizes of A and B, minus the size of the intersection AB</q>). Students should be able to discover it (without formalizing).</p>
+
+          <p><alert>Don't give them the formula for the case of 3 sets! You would be bringing down the cognitive complexity of this task.</alert> However, you can test the formula that students suggest, by using simpler cases with smaller numbers.</p>
+
+          <p>If students want to investigate the case of 4 sets (A, B, C, D) in which they need to find the size of the union in terms of adding/subtracting intersections, have students pursue it!</p>
+
+          <p>Learn more about: <url href="https://brilliant.org/wiki/principle-of-inclusion-and-exclusion-pie/" visual="brilliant.org">principle of inclusion and exclusion (PIE)</url></p>
+
+          <note>
+            <title>Tip: Linking math concepts to student's lives and communities</title>
+            <p>Similar to <xref ref="sec-venn-experiment" text="type-global"/>, in which the content was linked to student's personal lives, in this activity you will be linking the math to student's lives, but also to their communities, by bringing the idea that preparing for college is not a solitary process, but a communal one that involves different categories and one can prepare with help.</p>
+          </note>
+
+          <assemblage component="TODO">
+            <title>Structure: the videos</title>
+            <p>In the source the first video comes before the worksheet (TG p. 17), and the second between the clues and the solutions (p. 20).</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Video: College Admissions, by Karl (~6 min)</title>
+            <video youtube="nJoSuNUzmeQ" width="80%"/>
+          </paragraphs>
+
+          <paragraphs>
+            <title>Video: Social Justice &amp; College Admissions, by Mercedes (~5 min)</title>
+            <video youtube="XFlArL60kic" width="80%"/>
+          </paragraphs>
+        </introduction>
+
+        <xi:include href="./regionsCollege-ws-collegeAdmissions.ptx"/>
+
+        <!-- Text between two worksheets leaves both without a number. Here that is -->
+        <!-- on purpose: the notes belong between them. -->
+        <paragraphs>
+          <title>Discussing privilege</title>
+          <p>Close this activity by connecting the counting back to real life. Point at the diagram and say: <q>We just counted how many groups a person can belong to at the same time. Privilege works in a similar fashion: It is not one circle, but many circles that overlap.</q></p>
+          <p>Ask: <q>Which of these types of privilege surprised you?</q> and <q>Why do you think that the diagram leaves some circles with a question mark?</q> Let students add their own ideas for the empty circles, like language, age or where you live. Keep the talk about groups and examples, not about anyone in the room.</p>
+          <p>Then read the Ijeoma Oluo quote together and ask: <q>What do you think <sq>privilege blindness</sq> means?</q> and <q>What is one thing a person can do when they notice they have an advantage someone else does not?</q> Bring the answers back to the line at the bottom of the diagram that says <q>Notice it. Talk about it. Listen to people who do not share your privileges.</q> Finish by saying: <q>This diagram shows 8 types of privilege. Like the Venn regions we counted, a person can be inside or outside each one, so there are <m>2^8 = 256</m> different combinations. Two people can share 7 circles and still have different lives because of the 8th.</q></p>
+          <blockquote>
+            <p>When we identify where our privilege intersects with somebody else's oppression, we'll find our opportunities to make real change.</p>
+            <attribution>Ijeoma Oluo</attribution>
+          </blockquote>
+        </paragraphs>
+
+        <xi:include href="./regionsCollege-ws-typesOfPrivilege.ptx"/>
+      </section>
+
+      <section xml:id="sec-design-build-both-continued">
+        <title>Design, Build, &amp; Both (continued) (optional) (25 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Analysis of a rewards table: is it fair? Is there a privilege imbalance? Why? How to fix it?</p></li>
+              <li><p>Students create a similar problem with 2 or 3 sets.</p></li>
+            </ul>
+          </paragraphs>
+
+          <assemblage component="TODO">
+            <title>Is the first exercise part of this activity?</title>
+            <p>The source says this activity has parts c), d), e), and f) (TG p. 25), but c) is on the first worksheet and its solution comes there (pp. 13, 14). The links below follow the source.</p>
+          </assemblage>
+
+          <p><alert>This is a continuation of <xref ref="sec-design-build-both" text="type-global"/>.</alert> It consists of <xref ref="ex-build-not-design" text="type-global"/>, <xref ref="ex-heart-tokens" text="type-local"/>, <xref ref="ex-discuss-tokens" text="type-local"/> (with <xref ref="ex-new-proposal" text="type-local"/>), and <xref ref="ex-own-puzzle" text="type-local"/> to explore more things.</p>
+
+          <p>In <xref ref="ex-build-not-design" text="type-global"/>, students reason about sets in different ways, using intersection and also complements.</p>
+
+          <p><xref ref="ex-heart-tokens" text="type-local"/> and <xref ref="ex-discuss-tokens" text="type-local"/> bring a table of distribution of rewards. Students interpret that data, and use proportional thinking to make conclusions about what to make of this situation, in terms of math and the context. Is this distribution fair? Why?</p>
+
+          <p>Students will not just critique the proposal, but use math to try to fix it. They will need to prepare a short <q>speech</q> to convince the director to change the plan. This involves not just logical reasoning, but <q>negotiation and communication skills</q>, in being able to make a convincing argument, using emotions. Engage students into roleplaying!</p>
+
+          <p><xref ref="ex-own-puzzle" text="type-local"/> is <sq>Make your own puzzle!</sq>, an activity where students create a new problem about sets, using 2 or 3 basic sets.</p>
+
+          <note>
+            <title>Deep Logical Thinking: Tips to have students extend their knowledge</title>
+            <p>These are things that you are looking for your students:
+              <ul>
+                <li><p>Even after students complete an activity, they are interested in learning more.</p></li>
+                <li><p>Students create their own challenge or extension questions for each other or for themselves, changing the rules or the numbers.</p></li>
+                <li><p>After completing the activity one way, students attempt to try different methods to complete the activity, often looking for more general or powerful ways, that would apply to lots of problems.</p></li>
+              </ul>
+            </p>
+            <p>Think about these aspects, and share during coaching:
+              <ul>
+                <li><p>As teachers, how can we spark these initiatives?</p></li>
+                <li><p>What type of teaching would allow for that?</p></li>
+                <li><p>Which actions can we take?</p></li>
+              </ul>
+            </p>
+          </note>
+        </introduction>
+
+        <xi:include href="./regionsCollege-ws-designBuildBothContinued.ptx"/>
+      </section>
+    </chapter>
+
+    <chapter xml:id="chap-lets-talk-college">
+      <title>Let's Talk College! (25 min)</title>
+      <introduction>
+        <p>In this part, we will go back to the results of <xref ref="sec-college-admissions" text="type-global"/>, and carry a whole class discussion about college, together with students.</p>
+
+        <image source="regionsCollege-map-ucCampuses.png" width="50%">
+          <shortdescription>Map of California with 9 University of California campuses, from north to south: Davis, Berkeley, Merced, Santa Cruz, Santa Barbara, UCLA, Riverside, Irvine and San Diego. A star marks Sacramento.</shortdescription>
+        </image>
+
+        <paragraphs>
+          <title>Breakdown</title>
+          <p>
+          <dl>
+            <li>
+              <title><xref ref="sec-recap" text="type-global"/></title>
+              <p><xref ref="sec-recap" text="title"/></p>
+              <p>Recap the discussions that happened. Share the slogans that students created.</p>
+            </li>
+            <li>
+              <title><xref ref="sec-more-discussion" text="type-global"/></title>
+              <p><xref ref="sec-more-discussion" text="title"/></p>
+              <p>General Discussion about college admissions.</p>
+            </li>
+          </dl>
+          </p>
+        </paragraphs>
+
+        <paragraphs>
+          <title>Materials</title>
+          <ul>
+            <li><p>Student Workbook (<url href="https://mathceo-uci.github.io/regionsCollege-sw.pdf">pdf</url> / <url href="https://mathceo-uci.github.io/regionsCollege-workbook">web</url>)</p></li>
+            <li><p>Mini-whiteboards</p></li>
+          </ul>
+        </paragraphs>
+      </introduction>
+
+      <section xml:id="sec-recap">
+        <title>Recap (10 min)</title>
+        <assemblage component="TODO">
+          <title>PENDING: content for Recap</title>
+          <p>The source does not seem to have this besides the sentences in the opening page for part 2 (TG p. 28).</p>
+        </assemblage>
+        <p>Recap the discussions that happened. Share the slogans that students created.</p>
+      </section>
+
+      <section xml:id="sec-more-discussion">
+        <title>More Discussion (15 min)</title>
+        <assemblage component="TODO">
+          <title>PENDING: content for More Discussion</title>
+          <p>The source does not seem to have this besides the sentences in the opening page for part 2 (TG p. 28).</p>
+        </assemblage>
+        <p>General Discussion about college admissions.</p>
+      </section>
+    </chapter>
+
+    <backmatter xml:id="backmatter">
+      <title>Backmatter</title>
+
+      <appendix xml:id="appendix-image-attributions">
+        <title>Image Attributions</title>
+
+        <p>The images listed below originate from an external source or an AI tool. All other images in this module were created by UCI MATH CEO and are released under the same license as the book, except the logos, which belong to their respective owners and are not covered by this license.</p>
+
+        <!-- Entry format, ordering, and xref anchoring: see -->
+        <!-- DOCUMENTATION/conventions.md, "Image attributions". -->
+        <ul>
+          <li><p><xref ref="sec-venn-experiment" text="custom">Still of the Venn experiment video</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="regionsCollege-ws-collegeAdmissions" text="custom">Map of California</xref>: drawn for this module from <url href="https://www.naturalearthdata.com/" visual="naturalearthdata.com">Natural Earth</url> data. Public domain.</p></li>
+          <li><p><xref ref="regionsCollege-ws-typesOfPrivilege" text="custom">Types of privilege diagram</xref>: drawn for this module and licensed as a whole under <url href="https://creativecommons.org/licenses/by-sa/3.0/" visual="creativecommons.org">CC BY-SA 3.0</url> (share-alike), because it adapts quotes from <url href="https://rationalwiki.org/wiki/Privilege" visual="rationalwiki.org">Privilege</url>, RationalWiki, CC BY-SA 3.0.</p></li>
+          <li><p><xref ref="chap-lets-talk-college" text="custom">Map of California</xref>: drawn for this module from <url href="https://www.naturalearthdata.com/" visual="naturalearthdata.com">Natural Earth</url> data. Public domain.</p></li>
+        </ul>
+      </appendix>
+
+      <xi:include href="./colophon.ptx"/>
+
+    </backmatter>
+  </book>
+</pretext>

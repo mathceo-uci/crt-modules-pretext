@@ -1,0 +1,34 @@
+% The venn colors, styles and positions are set in tikzPreamble.tex.
+\begin{tikzpicture}
+% The numbers say how many times each region is counted.
+% ----- Settings -----
+\def\vennradius{1.3}%  radius of each circle, in cm
+\def\fixedshift{7.4}%  distance between the two diagrams, in cm
+% Each label sits around its own circle, at an angle in degrees:
+% 0 is right, 90 is top, 180 is left. It turns to follow the circle.
+\def\designersangle{166}
+\def\buildersangle{185}
+\def\labeldistance{1.21}% from the center of the circle, in multiples of the radius
+% --------------------
+% \both is how many times the overlap is counted: 2, then 1 after the fix.
+\foreach \xpos/\both in {0/2, \fixedshift/1} {
+  \begin{scope}[xshift=\xpos cm, x=\vennradius cm, y=\vennradius cm]
+    \coordinate (designers) at (0,0);
+    \coordinate (builders) at (0,\vennTwoY);
+    \draw[vennline, vennPurple] (designers) circle[radius=1];
+    \draw[vennline, vennOrange] (builders) circle[radius=1];
+    \node[vennPurple, font=\bfseries, rotate=\designersangle-90]
+      at ([shift={(\designersangle:\labeldistance)}]designers) {Designers};
+    \node[vennOrange, font=\bfseries, rotate=\buildersangle-90]
+      at ([shift={(\buildersangle:\labeldistance)}]builders) {Builders};
+    \node at (0,0.35) {1};
+    \node at (0,-0.595) {\both};
+    \node at (0,-1.55) {1};
+  \end{scope}
+}
+\draw[-{Stealth[length=4mm]}, line width=2pt, vennOrange!70!red]
+  (2.0,-0.77) -- node[above, text=black] {fix} (4.8,-0.77);
+\node[align=center, anchor=north] at (0,-3.1) {Size of D plus Size of B};
+\node[align=center, anchor=north] at (\fixedshift,-3.1)
+  {Size of D plus Size of B minus\\ Size of DB (intersection),\\ Gives: Size of D union with B};
+\end{tikzpicture}

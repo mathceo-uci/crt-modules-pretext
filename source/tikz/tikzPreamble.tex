@@ -1,5 +1,5 @@
 \usepackage{tikz, pgfplots}
-\usetikzlibrary{positioning,matrix,arrows,arrows.meta}
+\usetikzlibrary{calc,positioning,matrix,arrows,arrows.meta}
 \usetikzlibrary{shapes,decorations,shadows,fadings,patterns}
 \usetikzlibrary{decorations.markings}
 % ----- Global Colors ----------
@@ -28,6 +28,27 @@
     line width=0.8pt, 
     rounded corners=2pt}
 }
+% ---------- Regions & College: Venn diagrams --------------------------
+% Used by the regionsCollege-venn* and regionsCollege-designBuild* pictures.
+% After a change in this file, build with -g to redraw the web pictures.
+% ----- Colors of the sets -----
+\definecolor{vennPurple}{HTML}{A64D79}% set A, and Designers
+\definecolor{vennOrange}{HTML}{E69138}% set B, and Builders
+\definecolor{vennBlue}{HTML}{3C78D8}%   set C
+\definecolor{vennGreen}{HTML}{6AA84F}%  set C in A Venn Experiment
+% ----- Styles -----
+\tikzset{
+  vennline/.style={line width=1.3pt},
+  vennletter/.style={font=\bfseries},
+  venntrait/.style={draw, rounded corners=4pt, line width=0.8pt, align=center,
+                    text=black, inner sep=3pt},
+}
+% ----- Position of the circles, in multiples of the radius -----
+% Three sets: A is at (0,0).
+\def\vennBx{-0.85}\def\vennBy{-0.85}
+\def\vennCx{0.12}\def\vennCy{-1.10}
+% Two sets: Designers is at (0,0), and Builders is this far below.
+\def\vennTwoY{-1.19}
 % ---------- placeholder for a restricted image --------------------------
 % Stands in for an image whose license does not allow sharing yet, so the
 % real image never reaches any output. Draw it at the real image's printed size.

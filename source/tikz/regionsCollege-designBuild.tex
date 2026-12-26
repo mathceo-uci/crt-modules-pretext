@@ -1,0 +1,21 @@
+% The venn colors, styles and positions are set in tikzPreamble.tex.
+\begin{tikzpicture}
+% ----- Settings -----
+\def\vennradius{1.7}% radius of each circle, in cm
+% Each label sits around its own circle, at an angle in degrees:
+% 0 is right, 90 is top, 180 is left. It turns to follow the circle.
+\def\designersangle{166}
+\def\buildersangle{185}
+\def\labeldistance{1.18}% from the center of the circle, in multiples of the radius
+% --------------------
+\begin{scope}[x=\vennradius cm, y=\vennradius cm]
+  \coordinate (designers) at (0,0);
+  \coordinate (builders) at (0,\vennTwoY);
+  \draw[vennline, vennPurple] (designers) circle[radius=1];
+  \draw[vennline, vennOrange] (builders) circle[radius=1];
+  \node[vennPurple, font=\bfseries, rotate=\designersangle-90]
+    at ([shift={(\designersangle:\labeldistance)}]designers) {Designers};
+  \node[vennOrange, font=\bfseries, rotate=\buildersangle-90]
+    at ([shift={(\buildersangle:\labeldistance)}]builders) {Builders};
+\end{scope}
+\end{tikzpicture}
