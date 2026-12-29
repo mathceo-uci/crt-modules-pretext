@@ -19,6 +19,18 @@ pretext build --clean <target>             # wipe output/<target>/ first (after 
 If a build fails with "Cannot resolve URI ... generated-assets/..." (e.g. a missing latex-image or qrcode file), structural edits likely shifted asset auto-numbering.
 Try `pretext build -g <target>` (force-regenerates all assets) to fix it.
 
+## Previewing and rebuilding on save (`scripts/watch.py`)
+
+`pretext view` shows the pages, but PreTeXt has no option to rebuild them when a file changes. This script does both for one web target:
+
+```bash
+python3 scripts/watch.py hawaii-tg-web
+```
+
+It opens the pages in the browser. Leave it running while you edit, and reload the page after each build. Stop it with Ctrl+C. If a file has an error, the script shows it and builds again after the next save.
+
+It also makes the pictures again when a plain build would not: after a change in `tikzPreamble.tex`, and after you move content (see [Asset (re)generation](#asset-regeneration)). It does not accept print targets, because a rebuild loses any hand edits to the `.tex` file.
+
 ## `*-print` targets to PDF (via pdflatex)
 
 `*-print` targets do **not** produce a PDF.
@@ -69,6 +81,7 @@ Asset (re)generation is decided by a cache hash, not by whether the file exists 
 `pretext build` compares a per-asset-type source hash against `.cache/.<target>_assets.json` (which holds one hash each for `latex-image`, `qrcode`, …); it regenerates only when that hash *changed* or is *absent*.
 So a **fresh clone** (no `.cache/` — it is gitignored) generates everything on a plain build, but if you **delete or hand-edit an asset while the cache is intact**, a plain build (even `--clean`, which only wipes `output/`) considers it up-to-date and **skips** it — leaving the file missing.
 Force it with `pretext build -g <target>`, which regenerates regardless of the cache.
+Moving content can also leave pictures missing, with no error: PreTeXt names each picture by its place in the book, but the hash covers only its code. Run `pretext generate -t <target>` and build again, which is faster than `-g` because it uses the cached copies of the pictures.
 A change in `source/tikz/tikzPreamble.tex` is not noticed either, because the hash covers only the code of each picture: the web pictures keep the old look until you build each web target with `-g`, or run `pretext generate latex-image -t <target>`. Print always uses the current preamble.
 So: plain build for normal work; `-g` whenever an asset is stale, was deleted, `tikzPreamble.tex` changed, or the "Cannot resolve URI" error appears.
 
