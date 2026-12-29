@@ -93,7 +93,7 @@ python3 scripts/publish.py --dry-run hawaii-tg-web    # show the plan, change no
 
 **Web targets.** For each one it builds (skip with `--no-build`), strips, then replaces that target's folder in the site folder, leaving the others untouched.
 The build starts from an empty output folder (`--clean`), so a page removed from the book is not published from an old build.
-It also leaves out the TODO notes: for the length of the build it sets the publication file's `<version include="…"/>` to every component except `TODO`, then puts the file back exactly as it was. Add `--with-todos` to keep them.
+It also leaves out the TODO notes: for the length of the build it sets the publication file's `<version include="…"/>` to every component except `TODO`, then puts the file back exactly as it was. Leaving out a note can change the names of the pictures after it, so the script also checks that no picture is missing, and makes the missing ones. Add `--with-todos` to keep them.
 Because this build replaces your local copy in `output/`, the script says at the start which web targets it will rebuild, and once every target is published it rebuilds them again with a plain build, so the local copies keep their TODOs.
 
 **Student Workbook PDFs** (`{module}-sw-print`). For each one it first asks *Rebuild with pretext? This replaces {module}-sw.tex and any hand edits to it. [y/N]*. The answer defaults to no, as it does when there is no terminal to ask in; `--no-build` skips the question. It then adds the [cover](#cover-pages), compiles the PDF with pdflatex (running it as many times as needed), and copies it to the site root.

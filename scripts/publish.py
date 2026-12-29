@@ -515,6 +515,22 @@ def without_todos(pub_path):
             f.write(original)
 
 
+def picture_missing(name):
+    """Whether a built page uses a generated file that does not exist.
+
+    PreTeXt names a generated picture by its place in the book, but makes it
+    again only when its code changes. So a picture goes missing, with no error,
+    when something before it is moved, added or left out."""
+    folder = os.path.join(ROOT, "output", name)
+    for page in os.listdir(folder):
+        if page.endswith(".html"):
+            with open(os.path.join(folder, page), encoding="utf-8", errors="replace") as f:
+                for path in re.findall(r'"(generated/[^"#?]+)"', f.read()):
+                    if not os.path.exists(os.path.join(folder, path)):
+                        return True
+    return False
+
+
 def pretext_build(name, clean=False):
     """Build a target. With clean, the target's output folder is emptied
     first. A plain build never deletes pages, so a page dropped from the book
@@ -522,6 +538,13 @@ def pretext_build(name, clean=False):
     working("Building with pretext")
     run_logged(["pretext", "build"] + (["--clean"] if clean else []) + [name],
                f"{name}-pretext.log")
+    # Leaving out a TODO note changes the names of the pictures after it, and
+    # PreTeXt does not make them again. `pretext generate` does.
+    if name.endswith("-web") and picture_missing(name):
+        run_logged(["pretext", "generate", "-t", name], f"{name}-pretext-generate.log")
+        run_logged(["pretext", "build", name], f"{name}-pretext.log")
+        if picture_missing(name):
+            raise RuntimeError(f"a page of {name} uses a picture that was not generated")
     done_working()
     ok("Built with pretext")
 
