@@ -112,7 +112,9 @@ TODO comments use `<assemblage component="TODO">` so they render visibly in the 
 
 Title conventions: `PENDING: [action]` for pending tasks; `[question]?` for open decisions; `Structure: [what]` for a change from the source's structure (see [Ingesting a module](ingesting-a-module.md#flag-structural-changes-with-a-todo)). Place the assemblage as a sibling block element — never inside `<caption>`, `<title>`, or other inline-only contexts (move it before/after the containing element instead).
 
-Keep the text short: one or two sentences saying what differs from the source or what to decide. Give the source page, as "(TG p. 12)". Put the TODO above the content it describes, never below it.
+Keep the text short: one or two sentences saying what differs from the source or what to decide. Give the source page, as "(TG p. 12)". Put the TODO above the content it describes. The exception is a note that only asks someone to check something, such as a redrawn picture: put it right below, and say to delete it if the content looks fine.
+
+Two people check a picture redrawn in TikZ. The first note asks the editor to compare it with the source. When the editor has checked it, do not delete the note. Address it to an author by their initials instead: "AF, compare with TG p. 31. Delete this note if it looks ok. It looks fine to me."
 
 ### Never a direct child of `<ul>`/`<ol>`
 A list accepts only `<li>`, so an assemblage placed directly in `<ul>`/`<ol>` is **silently dropped**: the build still reports success and the TODO simply never appears in the output. Put it *inside* the relevant `<li>` (after that item's `<p>`), which is where it belongs anyway since it annotates one item:
@@ -157,9 +159,10 @@ A table's width is set in **completely different ways in HTML and print**, and s
 
 **Print — the width comes from `col/@width`; `tabular/@width` is ignored completely.** The catch is that a column's width only takes hold on cells that contain a `<p>`, and the decision is made per *cell*, not per column (core keys on `test="p"`). A `<p>` cell becomes a fixed `m{width}` column that wraps to that width; a plain cell becomes an auto `l`/`c`/`r` column that ignores the width and stretches to its own content. So a single plain cell defeats the width for its whole column. **To hold a column to its `col/@width` in print, wrap every body cell in that column in a `<p>`** — setting it on one row is not enough.
 
-Two more silent traps:
+Three more silent traps:
 - A `<col>` with no `@width` counts as 20%.
-- Never wrap a `header="yes"` cell in a `<p>`: core's paragraph branch silently drops the header bold. Leave headers plain — the column still takes its `<p>` width, as long as the header text is narrower than that width.
+- A header cell that does not fit on one line goes in a `<p>`, so that it wraps to its column. Put `<nbsp/>` between words that should stay together. Stock PreTeXt loses the bold of such a header in print; the repo's [`custom-latex.xsl` override](customizations.md#print--latex-emitted-latex-overrides-xslcustom-latexxsl) keeps it. Worked example: the table in `ndebeleArt-ws-symmetryTable.ptx`.
+- Avoid `<line>` in a cell. A `<line>` never wraps, so a long one makes the table too wide, and `rowstretch` spreads the lines apart in print. A cell with a `<line>` must hold only `<line>`s: any other text in it disappears, in print and on the web.
 
 Worked example: the two side-by-side tables in `palabras-ws-letsReadTagalog.ptx`.
 
@@ -230,6 +233,12 @@ The contents of `<latex-image>`, `<latex-image-preamble>`, and the LaTeX macro b
 The shared preamble is `source/tikz/tikzPreamble.tex`. It gets loaded by `docinfo.ptx`'s `<latex-image-preamble>`, so all picture setup is defined in one file.
 It loads packages and libraries, defines global colors (like `treeblue`) and settings that several pictures of a module share (like the Regions & College Venn diagrams), and sets Lato as the font (see "`<latex-image>` text renders in Lato" below).
 
+Put colors, styles and small figures that more than one picture uses here, not in a setup file next to the pictures. That way a common style can grow across modules. Look here before you define a new color or arrow. Every picture in every module loads this file, so:
+
+- Give each new name a prefix that says what it is for, such as `move` in `movearrow`.
+- Do not set general options, such as `node distance`, for all pictures. Put them in a named style that a picture asks for, as in `\begin{tikzpicture}[movehouses]`.
+- After a change, build with `-g` (see [Asset (re)generation](building.md#asset-regeneration)).
+
 ### Preview a picture with `tikz-tester.tex`
 `source/tikz/tikz-tester.tex` is a `standalone` document that `\input`s the shared preamble and one picture file. Point its `\input` at the picture you are editing and run `pdflatex tikz-tester.tex` inside `source/tikz/` to render just that picture, without building the whole target. It uses the same `tikzPreamble.tex` as the build, so the preview matches the book's image. Its `.pdf`/`.log`/`.aux` are gitignored.
 
@@ -238,6 +247,11 @@ It loads packages and libraries, defines global colors (like `treeblue`) and set
 
 ### Keep the normal text size in pictures
 Do not change the font size in a TikZ picture (`\small`, `\large` and so on) without a good reason. The main one is text that does not fit at the normal size. Pictures keep their native size, so normal text matches the page and the other pictures.
+
+### Place things relative to each other
+Avoid fixed coordinates and measured lengths in a TikZ picture. Describe how its parts relate instead: this goes below that, this starts where that ends. Then the picture still fits together when a text or a size changes. Put the few sizes that remain in the settings at the top of the file, and explain in a comment any number whose value is not obvious. Worked example: the logical progression styles in `tikzPreamble.tex`, used by `ndebeleArt-logicalProgression.tex`.
+
+A picture redrawn from a slide does not have to match it exactly. Prefer simple code that is easy to change.
 
 ### Place labels around a circle by angle
 Give a label that sits around a circle an angle and a distance from the center of that circle, not coordinates, and put both in the settings at the top of the file. Worked example: `regionsCollege-vennTraits.tex`. In `regionsCollege-designBuild.tex` the labels also turn to follow the circle.
@@ -383,6 +397,7 @@ These problems build without any error but drop or wrongly render content. They 
 | A credit/attribution is missing from the **PDF** | it was put in an assemblage (discarded in print) | [TODOs](#todos-and-assemblages) |
 | An `<icon>` renders as an empty box | name not in the closed 22-name list | [Images & media](#images-and-media) |
 | A table ignores its width | `@width` in HTML without the CSS rule, or inside `<sidebyside>`; print needs `col/@width` on `<p>` cells | [Tables](#tables) |
+| Text in a table cell disappears | the cell has a `<line>` and other text next to it | [Tables](#tables) |
 | A `<credit>` renders nowhere | `title`/`author` mixed with `role`/`entity` | [Authors & credits](#authors-and-credits) |
 | An author's institution is missing on the title page | bare `<institution>` not nested in `<affiliation>` | [Authors & credits](#authors-and-credits) |
 | Heading reads literally `[objectives]` | the `Goals` rename was emptied | [Elements](#elements-and-semantics) |

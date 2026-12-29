@@ -29,6 +29,7 @@ Line numbers are for core `34afc80` and will change over time; the re-check scri
 | Stock hardcodes the fill-in rule at `0.3pt` and builds `\ptxfillintext` from `textstyle` (preamble restates it for `\ptxfillinrule`) | [latex-preamble decisions](latex-preamble-decisions.md) | `pretext-latex-common.xsl:2202` (def), `:2211`/`:2214` (`0.3pt`) | STILL-PRESENT → override still required |
 | Stock `backcolophonstyle` uses `left/right skip=0.15\textwidth` (preamble widens to `0.08`) | [customPreambleLate.tex](../../external/latex/customPreambleLate.tex) | `pretext-latex-common.xsl:3058` | STILL-PRESENT → override still required |
 | Print tabular width is decided per **cell** (`test="p"` → `m{…\linewidth}`), not per column | [tables](../conventions.md#tables) | `pretext-latex-common.xsl:8129`, `:8434` | STILL-PRESENT → claim accurate |
+| Stock print sets the bold of a header cell only when the cell has no `<p>` (our XSL adds it to `row[@header = 'yes']/cell/p`). If stock starts to do it, drop ours | [custom-latex.xsl](../../xsl/custom-latex.xsl), [tables](../conventions.md#tables) | `pretext-latex-common.xsl:8434` (the `test="p"` branch, which has no `\bfseries`) | STILL-PRESENT → override still required |
 | `<icon>` has a closed list of **exactly 22** names; `youtube` is not one | [images-media](../conventions.md#images-and-media) | `pretext-common.xsl` `<iconinfo name="…">` (22 unique) | STILL 22 → claim accurate |
 | Two colophons share the name because core defines a single `string-id='colophon'` | [authors-credits](../conventions.md#authors-and-credits) | `xsl/localizations/en-US.xml:270` | STILL single → claim accurate |
 | Stock HTML sets `b-division-companion-chunks` to `true()`, so a chapter introduction gets its own page (our SW HTML sets it back to `false()` and overrides `mode="intermediate"` to show the introduction on the chapter page) | [customizations.md](../customizations.md#chapter-introduction-on-the-chapter-page-xslcustom-html-swxsl), [custom-html-sw.xsl](../../xsl/custom-html-sw.xsl) | `pretext-html.xsl` (`b-division-companion-chunks` set `true()`; `mode="intermediate"` template) | STILL-PRESENT → override still required |
@@ -69,7 +70,7 @@ chk "$X/pretext-latex-common.xsl" 'match="tabular\[ancestor::sidebyside\]"'     
 chk "$X/pretext-latex-common.xsl" 'ptxworkspacestrutwidth'                                "workspace invisible strut (custom-latex.xsl override)"
 chk "$X/pretext-latex-common.xsl" 'newcommand\{\\ptxfillintext\}'                         "fillin text macro / 0.3pt rule (preamble override)"
 chk "$X/pretext-latex-common.xsl" 'left skip=0.15.textwidth, right skip=0.15.textwidth'   "backcolophon 0.15 insets (preamble override)"
-chk "$X/pretext-latex-common.xsl" 'test="p"'                                              "tabular per-cell width"
+chk "$X/pretext-latex-common.xsl" 'test="p"'                                              "tabular per-cell width (and the header bold: see that branch by eye)"
 echo -n "icon names (expect 22): "; rg -o '<iconinfo name="[^"]+"' "$X/pretext-common.xsl" | sort -u | wc -l
 chk "$LOC/en-US.xml"              "string-id='colophon'"                                  "single colophon localization"
 chk "$X/pretext-html.xsl"         'name="b-division-companion-chunks" select="true'       "chapter-intro-as-own-page opt-in (custom-html-sw.xsl override)"

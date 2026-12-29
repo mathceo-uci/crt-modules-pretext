@@ -1,0 +1,15 @@
+\begin{tikzpicture}[line width=1.2pt, line join=round]
+% Shape 8, redrawn from a small screenshot in the slides.
+% ----- Settings -----
+\def\shapew{0.9}% width, in cm
+\def\shapeh{3}%   height, in cm
+% --------------------
+\begin{scope}
+  \clip (0,0) rectangle (\shapew,\shapeh);
+  % Each chevron points right. The number is how far right its tip is.
+  \foreach \tip in {0.45, 0.9, 1.35} {
+    \draw (\tip-1.2,0.5*\shapeh+1.65) -- (\tip,0.5*\shapeh) -- (\tip-1.2,0.5*\shapeh-1.65);
+  }
+\end{scope}
+\draw (0,0) rectangle (\shapew,\shapeh);
+\end{tikzpicture}

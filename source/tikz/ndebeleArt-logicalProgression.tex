@@ -1,0 +1,27 @@
+% The steps from trying examples to proving the main conjecture, with the
+% activity of each step. The boxes and arrows are set in tikzPreamble.tex.
+\begin{tikzpicture}[progression]
+\node[progresstry] (try)
+  {Try examples, \emph{feel} that it's impossible\\
+   \emph{No general conjecture yet. Build intuition.}};
+\node[progressmain] (main)
+  {Say the main conjecture (students' own words)\\
+   \emph{E.g.: No shape has exactly 2 symmetries}\\
+   \emph{E.g.: If a shape has 2 of the symmetries, it has the third one.}};
+\node[progressnew] (new)
+  {Say a new conjecture relating the three moves\\
+   \emph{Many are possible! (E.g.: Half-turn + X-flip = Y-flip)}};
+\node[progressjustify] (justify)
+  {Justify this new conjecture (visually)};
+\node[progressuse] (use)
+  {Use the new conjecture to prove the main conjecture};
+\pic {progressarrows};
+% ----- Bars: from the top of the first box of the activity to the bottom of its last -----
+\def\barwidth{0.6cm}
+\foreach \firstbox/\lastbox/\activity in {try/main/Art Symmetry, new/use/Murals} {
+  \fill[black!15, rounded corners=3pt]
+    ([xshift=\progressgap]\firstbox.north east) rectangle
+    ([xshift=\progressgap+\barwidth]\lastbox.south east)
+    node[midway, rotate=-90, text=black] {\activity};
+}
+\end{tikzpicture}

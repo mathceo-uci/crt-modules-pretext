@@ -1,0 +1,10 @@
+% Half-turn + vertical axis flip = horizontal axis flip.
+% Starts at the right panel: movestep arrows are the two moves, and the moveresult
+% one is the single move they equal.
+\begin{tikzpicture}[heartrow]
+\pic {heartpanels};
+\draw[movebigarrow, movestep] (left) -- node[movelabel] {vertical\\ axis ref} (middle);
+\draw[movebigarrow, moveresult] (right) -- node[movelabel] {horizontal\\ axis ref} (middle);
+% pos=0.25 is the middle of the horizontal part (0.5 is the corner).
+\draw[movebigarrow, movestep] (right.south) -- ++(0,-\heartturndepth) -| node[movelabel, pos=0.25] {half-turn} (left.south);
+\end{tikzpicture}

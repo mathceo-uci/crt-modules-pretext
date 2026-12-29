@@ -15,7 +15,7 @@
 - [ ] (Maybe later; it adds a new moving part) **Build some handout PDFs from the source instead of exporting them from Google Slides**, so a handout cannot drift from the book. Not started. Notes for whoever picks this up:
   - Picture handouts (such as the Time and Togetherness large graphic, graph cards and solution cards) would be standalone LaTeX files that reuse the book's picture code and data, with only their Settings changed. A script, or a step in `publish.py`, would compile them with pdflatex into `external/`. Each file can have its own page size, such as 11x17.
   - Text handouts (such as the Time and Togetherness Public Policy Questions) would be a PreTeXt `<handout>` in its own file. The Teaching Guide would include it, and a small print target per module would include the same file to make the PDF.
-  - Card sets that are mostly layout (cards to cut out) would stay in Google Slides. They share no content with the book.
+  - Card sets to cut out would also be standalone LaTeX files, if they share pictures with the book (such as the Symmetry in Ndebele Art shape cards and mini murals): a grid that repeats the book's pictures. Card sets that share nothing with the book can stay in Google Slides.
   - Cost: a folder for the standalone files, a build step, an extra print target for modules with text handouts, and notes in `building.md` and `customizations.md`.
   - Start with the Time and Togetherness large graphic, the handout most likely to drift: it shows the slides' chart, while the book draws the chart from the data.
 
@@ -69,3 +69,13 @@ The first draft has both books and all five worksheets. It follows the TG and SW
 - [ ] Write the missing solutions: the largest and smallest team (`ex-team-size`) and the tree (`ex-build-not-design`).
 - [ ] Write the Recap and More Discussion activities (`sec-recap`, `sec-more-discussion`). The source has one or two sentences for each.
 - [ ] Redo the video for A Venn Experiment. Its YouTube thumbnail shows a Nintendo character, which a still made for the module now covers.
+
+## Symmetry in Ndebele Art
+The first draft has both books and all four worksheets. It follows the TG and SW PDFs. The TG deck also has notes, outside the slides, about a revised "Ready" version of the deck; they are not used, and neither is the Spanish workbook. Most open questions are TODO notes in the Teaching Guide. The other tasks are:
+- [ ] Add a cover, `external/ndebeleArt-cover.pdf`. Until it exists, `publish.py` publishes the Student Workbook PDF without one. Credit it in the SW image attributions (see [Image attributions](conventions.md#image-attributions-appendix-image-attributions)).
+- [ ] Check the pictures recreated in TikZ against the slides. Still to check by the editor: the logical progression diagram of Part 1, and shape 8. The others have a TODO note for AF.
+- [ ] Decide what to do with shape 8. It is in the solutions and the teacher notes, but not in the workbook or the cards.
+- [ ] Write the missing solutions: the extra shape cards 11 to 20, and topic card 2.
+- [ ] Consider building the handouts from the source (see [Handouts built from the source](#handouts-built-from-the-source-all-modules)): the topic cards as a PreTeXt `<handout>`, and the shape cards, extra shape cards and mini murals as standalone LaTeX files. For now a correction has to be made in Google Slides and exported again.
+- [ ] Get the TikZ code of the shapes, the extra shapes and the mini-mural from AF, add it to the module and clean it up. The image map says they were drawn in TikZ, but `external/` has only pictures of them. (Also a TODO note in the module introduction.)
+- [ ] Review the `[[[ … ]]]` text (`grep -rn '\[\[\[' source/ndebeleArt-*.ptx`).

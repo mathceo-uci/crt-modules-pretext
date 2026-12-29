@@ -49,6 +49,109 @@
 \def\vennCx{0.12}\def\vennCy{-1.10}
 % Two sets: Designers is at (0,0), and Builders is this far below.
 \def\vennTwoY{-1.19}
+% ---------- Geometric moves: flips and half-turns --------------------------
+% Used by the ndebeleArt-moves-* and ndebeleArt-hearts* pictures.
+% ----- Shared by all of them -----
+\definecolor{moveblue}{HTML}{3C78D8}%   axis of a flip
+\definecolor{movefill}{HTML}{6FA8DC}%   a figure that is moved
+\definecolor{movestep}{HTML}{93C47D}%   arrows of moves done in a row
+\definecolor{moveresult}{HTML}{B4A7D6}% arrow of the single move they equal
+\tikzset{
+  moveaxis/.style={moveblue, dashed, line width=1.4pt},
+  movearrow/.style={->, line width=0.8pt},
+  movebigarrow/.style={line width=5pt, shorten <=0.2cm, shorten >=0.2cm,
+                       -{Triangle[length=4mm, width=5mm]}},
+  movelabel/.style={text=black, align=center, below=2mm},
+}
+% ----- The small house before and after a move -----
+% Start the picture with \begin{tikzpicture}[movehouses].
+\tikzset{
+  movehouses/.style={node distance=0.9cm},% space between the two houses
+  movehousebox/.style={minimum width=0.8cm, minimum height=1.1cm, inner sep=0pt},% room for a house
+  % The house, drawn around its center.
+  movehouse/.pic={
+    \draw[line width=1pt, top color=black!85, bottom color=black!10, line join=round]
+      (-0.4,-0.55) -- (-0.4,0.3) -- (0,0.55) -- (0.4,0.3) -- (0.4,-0.25)
+      -- (-0.05,-0.25) -- (-0.05,-0.55) -- cycle;},
+}
+% ----- The heart in three panels -----
+% Start the picture with \begin{tikzpicture}[heartrow] and \pic {heartpanels};
+% This draws the panels (left), (middle) and (right). Then add the arrows.
+\def\heartpanelsize{2.6cm}%  side of each panel; the figure inside grows with it
+\def\heartturndepth{0.95cm}% how far below the panels the half-turn arrow runs
+\def\heartspot{69:0.88}%     where the red spot is: angle and distance from the center
+\tikzset{
+  % Lengths without a unit: a panel goes from -1 to 1.
+  heartrow/.style={x=0.5*\heartpanelsize, y=0.5*\heartpanelsize, node distance=2.4cm},
+  heartpanel/.style={draw, minimum size=\heartpanelsize},
+  heartdot/.style={circle, inner sep=0pt, minimum size=0.24cm},
+  % The figure: a heart, two crescents and the red spot.
+  heart/.pic={
+    \fill[movefill] (0,0) to[out=140, in=-90] (-0.6,0.65) to[out=90, in=100] (0,0.65)
+      to[out=80, in=90] (0.6,0.65) to[out=-90, in=40] cycle;
+    \foreach \right in {0, -0.34}
+      \fill[movefill] (\right,-0.08) to[bend right=90, looseness=1.7] (\right,-0.9)
+        to[bend left=55] cycle;
+    \node[heartdot, draw=yellow!80!black, fill=red] at (\heartspot) {};},
+  % A dotted circle where the red spot was before a move.
+  heartoldspot/.pic={\node[heartdot, draw, densely dotted, line width=1pt] at (\heartspot) {};},
+  heartpanels/.pic={
+    \node[heartpanel] (left) {};
+    \node[heartpanel, right=of left] (middle) {};
+    \node[heartpanel, right=of middle] (right) {};
+    \pic at (left) {heart};
+    \pic[xscale=-1] at (middle) {heart};
+    \pic[rotate=180] at (right) {heart};
+    \pic at (middle) {heartoldspot};
+    \pic at (right) {heartoldspot};
+    \pic[xscale=-1] at (right) {heartoldspot};
+    \foreach \panel in {left, middle, right} {
+      \draw[moveaxis, line width=1pt] (\panel.west) -- (\panel.east) (\panel.north) -- (\panel.south);
+      \fill (\panel.center) circle[radius=0.12cm];
+    }},
+}
+% ---------- Logical progression: from trying examples to a proof -------------
+% Five boxes, each one below the one before it, joined by arrows. Used by the
+% ndebeleArt-logicalProgression* pictures. In a picture, write:
+%   \begin{tikzpicture}[progression]
+%   \node[progresstry]     (try)     {...};
+%   \node[progressmain]    (main)    {...};
+%   \node[progressnew]     (new)     {...};
+%   \node[progressjustify] (justify) {...};
+%   \node[progressuse]     (use)     {...};
+%   \pic {progressarrows};
+% To make it narrower, set \progresswidth before the first box.
+\def\progresswidth{12cm}%   width of the last box, the widest one
+\def\progressindent{0.6cm}% the other boxes start 2 to 4 indents to the right
+\def\progressgap{0.5cm}%    space between the boxes
+\definecolor{progressyellow}{HTML}{FFF2CC}% trying examples
+\definecolor{progressblue}{HTML}{C9DAF8}%   the main conjecture
+\definecolor{progressgreen}{HTML}{D0E0E3}%  the new conjecture
+\tikzset{
+  progression/.style={node distance=\progressgap and 0pt},
+  % A box: #1 = color, #2 = how many indents it starts to the right.
+  progressbox/.style 2 args={fill=#1, text width=\progresswidth-#2*\progressindent,
+    rounded corners=4pt, align=center, inner xsep=0pt, inner ysep=6pt},
+  % Below the box #1, with their right sides lined up.
+  progressbelow/.style={below left=of #1.south east},
+  % ----- The five boxes -----
+  progresstry/.style    ={progressbox={progressyellow}{3}},
+  progressmain/.style   ={progressbox={progressblue}{2},  progressbelow=try},
+  progressnew/.style    ={progressbox={progressgreen}{2}, progressbelow=main},
+  progressjustify/.style={progressbox={progressgreen}{4}, progressbelow=new},
+  progressuse/.style    ={progressbox={progressgreen}{0}, progressbelow=justify,
+    left color=progressgreen, right color=progressblue},% the new conjecture proves the main one
+  % ----- The arrows -----
+  progressarrow/.style={-{Stealth}, line width=0.8pt},
+  % Goes left #1 indents, then straight down to the top of the other box.
+  progressaround/.style={progressarrow,
+    to path={-- ++(-#1*\progressindent,0) coordinate (turn) -- (turn |- \tikztotarget.north)}},
+  progressarrows/.pic={
+    \draw[progressaround=0.5] (try.west)  to (main);
+    \draw[progressaround=1.5] (main.west) to (use);% further left, clear of the next one
+    \draw[progressaround=0.5] (new.west)  to (use);
+    \draw[progressarrow] ([xshift=\progressindent]new.south west) |- (justify);},
+}
 % ---------- placeholder for a restricted image --------------------------
 % Stands in for an image whose license does not allow sharing yet, so the
 % real image never reaches any output. Draw it at the real image's printed size.

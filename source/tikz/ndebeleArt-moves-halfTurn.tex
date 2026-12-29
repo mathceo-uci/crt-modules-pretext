@@ -1,0 +1,16 @@
+% Half-turn.
+\begin{tikzpicture}[movehouses]
+\node[movehousebox] (before) {};
+\node[movehousebox, right=of before] (after) {};
+\pic at (before) {movehouse};
+\pic[rotate=180] at (after) {movehouse};
+\draw[movearrow, shorten <=0.25cm, shorten >=0.1cm] (before) -- (after);
+% The curved arrow goes in the empty corner of the house, clear of its lines.
+% The tip is drawn apart, along the direction in which the curve ends (a
+% quarter turn from \turnend), because TikZ tilts the tips of small curves.
+\def\turnstart{-70}
+\def\turnend{130}
+\draw[line width=0.7pt] ([shift={(0.1,-0.25)}]before.south east)
+  arc[start angle=\turnstart, end angle=\turnend, radius=0.22cm] coordinate (turntip);
+\draw[->, line width=0.7pt] (turntip) -- ++(\turnend+90:0.05cm);
+\end{tikzpicture}

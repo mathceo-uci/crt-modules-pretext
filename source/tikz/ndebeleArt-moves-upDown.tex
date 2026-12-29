@@ -1,0 +1,9 @@
+% Flip up-down: the axis is horizontal.
+\begin{tikzpicture}[movehouses]
+\node[movehousebox] (before) {};
+\node[movehousebox, right=of before] (after) {};
+\pic at (before) {movehouse};
+\pic[yscale=-1] at (after) {movehouse};
+\draw[movearrow, shorten <=0.25cm, shorten >=0.1cm] (before) -- (after);
+\draw[moveaxis, shorten <=-0.2cm, shorten >=-0.2cm] (before.west) -- (before.east);
+\end{tikzpicture}

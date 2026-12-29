@@ -83,6 +83,17 @@
     <target name="regionsCollege-sw-print" format="latex" source="regionsCollege-sw.ptx" publication="publication-sw.ptx" xsl="custom-latex.xsl">
       <stringparams latex.preamble.late="\input{external/latex/customPreambleLate.tex}"/>
     </target>
+
+    <!-- ndebeleArt -->
+    <target name="ndebeleArt-tg-web" format="html" source="ndebeleArt-tg.ptx" publication="publication-tg.ptx">
+      <stringparams html.css.extra="external/css/custom-tg.css" author.tools="yes"/>
+    </target>
+    <target name="ndebeleArt-sw-web" format="html" source="ndebeleArt-sw.ptx" publication="publication-sw.ptx" xsl="custom-html-sw.xsl">
+      <stringparams html.css.extra="external/css/custom-sw.css" author.tools="yes"/>
+    </target>
+    <target name="ndebeleArt-sw-print" format="latex" source="ndebeleArt-sw.ptx" publication="publication-sw.ptx" xsl="custom-latex.xsl">
+      <stringparams latex.preamble.late="\input{external/latex/customPreambleLate.tex}"/>
+    </target>
     
   </targets>
 </project>

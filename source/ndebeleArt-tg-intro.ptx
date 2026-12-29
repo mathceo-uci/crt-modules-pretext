@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preface xml:id="preface-intro-instructor" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Module introduction</title>
+
+  <assemblage component="TODO">
+    <title>PENDING: get the TikZ code of the drawings</title>
+    <p>AF, the image map says that these were drawn in TikZ, but we only have pictures of them:
+      <ul>
+        <li><p>shapes 1 to 7, and the sheet of shape cards</p></li>
+        <li><p>the extra shape cards, 11 to 20</p></li>
+        <li><p>the mini-mural: blank, with no symmetry, and with half-turn symmetry</p></li>
+      </ul>
+      It may be a good idea to add their code to the module and clean it up, so that they are easy to change later.
+    </p>
+  </assemblage>
+
+  <image source="ndebeleArt-village01.jpg" decorative="yes" width="100%"/>
+
+  <p>In this module, we explore symmetries in art. We travel to South Africa and meet Ndebele patterns, which have a rich cultural history.</p>
+
+  <p>The Ndebele are a South African group famous for painting houses in dazzling geometric designs. Women used earth colors and chicken feathers as brushes, and later they added bright commercial paints. The designs have different meanings: some show celebration, others family or hope, and affirmation of identity. Their art is often passed from mother to daughter.</p>
+
+  <sidebyside widths="42% 35%" margins="5% 5%" valign="middle">
+    <image source="ndebeleArt-village03.jpg">
+      <shortdescription>A thatched roof with a horned skull on it, above walls painted with bright geometric patterns.</shortdescription>
+    </image>
+    <image source="ndebeleArt-diamondPanel.jpg" decorative="yes"/>
+  </sidebyside>
+
+  <p>[[[One of the best-known Ndebele artists is Esther Mahlangu, who brings the geometric designs and colors of these murals to canvases and other objects. See]]] <url href="https://www.thisiscolossal.com/2024/10/esther-mahlangu-serpentine-mural/" visual="thisiscolossal.com">murals by Esther Mahlangu</url>.</p>
+
+  <assemblage component="TODO">
+    <title>PENDING: check the new sentence above</title>
+    <p>The text in [[[ ]]] is new. It introduces the link to the murals, which is in a photo caption in the source (TG p. 4). If it looks fine, delete this TODO and the [[[ ]]].</p>
+  </assemblage>
+
+  <p>We will explore three main geometric moves and their symmetries: <alert>vertical axis flips</alert>, <alert>horizontal axis flips</alert>, and <alert>half-turns</alert>. Students will have chances to identify these symmetries in Ndebele shapes, practice spatial reasoning and applying transformations.</p>
+
+  <p>Finally, students will discover and justify why having exactly two out of the three symmetries is impossible. In other words, two of these symmetries automatically imply the third one.</p>
+
+  <paragraphs>
+    <title>Overview</title>
+    <ol>
+      <li>
+        <title><xref ref="chap-create-transform" text="title"/></title>
+        <p>Let's discover Ndebele art designs, why they exist, and identify their symmetries (Horizontal flip, Vertical flip &amp; Half-turn).</p>
+      </li>
+      <li>
+        <title><xref ref="chap-meaning-ndebele-art" text="title"/></title>
+        <p>Let's create murals with symmetries, discover their relations, and express different messages.</p>
+      </li>
+    </ol>
+  </paragraphs>
+
+  <objectives>
+    <title>Math</title>
+    <ul>
+      <li>
+        <p>Geometric Moves and Symmetry</p>
+        <ul>
+          <li><p>Given a shape, we will apply moves such as vertical and horizontal flips, and half turns, producing an output shape, and compare it to the original shape.</p></li>
+          <li><p>Given a shape, we will identify its symmetries and justify this in various ways.</p></li>
+          <li><p>We will classify shapes according to the number of symmetries that it has.</p></li>
+          <li><p>We will show why a shape can never have exactly 2 symmetries (considering X-flips, Y-flips, and half-turn rotations), using visual methods or reasoning with coordinates.</p></li>
+          <li><p>We will explore the <em>algebra</em> of geometric moves, discovering and writing equations (such as <q>X-flip + X-flip = identity</q>), where the operation is composition.</p></li>
+          <li><p>We will explain the difference between symmetry with coloring and without coloring.</p></li>
+        </ul>
+      </li>
+    </ul>
+  </objectives>
+
+  <objectives>
+    <title>Enrichment</title>
+    <dl>
+      <li>
+        <title>Celebrate</title>
+        <p>We will celebrate African heritage through the math in traditional art.</p>
+      </li>
+      <li>
+        <title>Learn</title>
+        <p>We will learn how Ndebele art expressed resistance and identity under colonial rule.</p>
+      </li>
+      <li>
+        <title>Reflect</title>
+        <p>We will reflect on mathematics as a lens for cultural knowledge and inclusion, and highlight African contributions to art, symbolism, and geometry.</p>
+      </li>
+      <li>
+        <title>Explore</title>
+        <p>We will explore the intersection of art, math, and storytelling in African traditions, and create symmetrical patterns to express personal and cultural identity.</p>
+      </li>
+    </dl>
+  </objectives>
+</preface>

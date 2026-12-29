@@ -195,6 +195,19 @@
     </xsl:template>
 
     <!-- =============================================================== -->
+    <!-- Bold for a header cell that holds a paragraph                   -->
+    <!--                                                                 -->
+    <!-- Text wraps to the width of its column only in a cell with a     -->
+    <!-- <p>. PreTeXt sets a header cell in bold in print, except when   -->
+    <!-- it has a <p>. This puts the bold back.                          -->
+    <!-- =============================================================== -->
+    <xsl:template match="row[@header = 'yes']/cell/p">
+      <xsl:text>{\bfseries{}</xsl:text>
+      <xsl:apply-imports/>
+      <xsl:text>}</xsl:text>
+    </xsl:template>
+
+    <!-- =============================================================== -->
     <!-- The monospace font, loaded in every book                        -->
     <!--                                                                 -->
     <!-- PreTeXt loads its monospace font, Inconsolata, only when a book -->

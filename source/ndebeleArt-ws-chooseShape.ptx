@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="ndebeleArt-ws-chooseShape" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Kgetha Isimo</title>
+  <page>
+    <assemblage component="TODO">
+      <title>Structure: numbers and Ndebele words added</title>
+      <p>On this page the slides show the shapes without numbers (SW p. 2), so students cannot tell which are cards 2–7. The numbers and Ndebele number words here come from the shape cards (TG p. 53). The name Esther Mahlangu, beside the shapes on SW p. 2, is left out. The sentence about its symmetries is at the end of the page there. The word for 1 is hidden behind the picture on SW p. 2.</p>
+    </assemblage>
+
+    <exercise xml:id="ex-choose-shape">
+      <statement>
+        <p>Choose one shape card 2–7. You will discover its symmetries<ellipsis/></p>
+        <sidebyside widths="32% 32%" margins="8% 8%" valign="top">
+          <stack>
+            <p>1. <em>kunye</em></p>
+            <image source="ndebeleArt-shape1.png">
+              <shortdescription>Shape 1. A wide cross shape with stepped sides, and a curved band at the top and at the bottom.</shortdescription>
+            </image>
+          </stack>
+          <stack>
+            <p>2. <em>kubili</em></p>
+            <image source="ndebeleArt-shape2.png">
+              <shortdescription>Shape 2. A shape like a letter X, with a V-shaped notch at the top and at the bottom, and zigzag sides.</shortdescription>
+            </image>
+          </stack>
+        </sidebyside>
+        <sidebyside widths="32% 32%" margins="8% 8%" valign="top">
+          <stack>
+            <p>3. <em>kuthathu</em></p>
+            <image source="ndebeleArt-shape3.png">
+              <shortdescription>Shape 3. A triangle that points up, with a striped border and a circle with a dot inside.</shortdescription>
+            </image>
+          </stack>
+          <stack>
+            <p>4. <em>kune</em></p>
+            <image source="ndebeleArt-shape4.png">
+              <shortdescription>Shape 4. A stepped shape that points left, with two half circles on its right side.</shortdescription>
+            </image>
+          </stack>
+        </sidebyside>
+        <sidebyside widths="32% 32%" margins="8% 8%" valign="top">
+          <stack>
+            <p>5. <em>kuhlanu</em></p>
+            <image source="ndebeleArt-shape5.png">
+              <shortdescription>Shape 5. A long rectangle with a zigzag band, one small rectangle at the top center and two at the bottom.</shortdescription>
+            </image>
+          </stack>
+          <stack>
+            <p>6. <em>isithupha</em></p>
+            <image source="ndebeleArt-shape6.png">
+              <shortdescription>Shape 6. A tall rectangle crossed by a slanted band, with a half circle on each side of the band.</shortdescription>
+            </image>
+          </stack>
+        </sidebyside>
+        <sidebyside widths="32% 40%" margins="8% 0%" valigns="top middle">
+          <stack>
+            <p>7. <em>isikhombisa</em></p>
+            <image source="ndebeleArt-shape7.png">
+              <shortdescription>Shape 7. A square shape with half circles cut out at the top and bottom, and a striped rectangle in the center.</shortdescription>
+            </image>
+          </stack>
+          <stack>
+            <p>Southern Ndebele (South Africa)
+              <ul>
+                <li><p><em>Kgetha</em>: choose</p></li>
+                <li><p><em>Isimo</em>: shape</p></li>
+              </ul>
+            </p>
+          </stack>
+        </sidebyside>
+      </statement>
+    </exercise>
+  </page>
+
+  <page>
+    <assemblage component="TODO">
+      <title>Structure: this exercise is not in the Student Workbook</title>
+      <p>The Teaching Guide talks about the 4 drawings (TG pp. 16, 17) and has their solutions (pp. 23–29), but the workbook has no page for them. This exercise is rebuilt from the solutions. An older version of it, with other wording, is hidden behind the table on the slide of SW p. 3.</p>
+    </assemblage>
+
+    <exercise xml:id="ex-four-drawings">
+      <introduction>
+        <p>Use the shape that you chose.</p>
+      </introduction>
+      <task>
+        <statement>
+          <p><alert>Draw your shape.</alert> Call it <alert>A</alert>.</p>
+          <sidebyside widths="44% 52%" margins="0% 0%" valign="top">
+            <p></p>
+            <p workspace="4.5cm"></p>
+          </sidebyside>
+        </statement>
+      </task>
+      <task>
+        <statement>
+          <p>Flip A left-right.</p>
+          <sidebyside widths="44% 52%" margins="0% 0%" valign="top">
+            <stack>
+              <image>
+                <latex-image>
+                  <xi:include parse="text" href="tikz/ndebeleArt-moves-leftRight.tex"/>
+                </latex-image>
+                <shortdescription>A small house shape flipped left-right across a vertical dashed line.</shortdescription>
+              </image>
+              <p>Is it the same as A? (If not, what fails?)</p>
+            </stack>
+            <p workspace="4.5cm"></p>
+          </sidebyside>
+        </statement>
+      </task>
+      <task>
+        <statement>
+          <p>Flip A up-down.</p>
+          <sidebyside widths="44% 52%" margins="0% 0%" valign="top">
+            <stack>
+              <image>
+                <latex-image>
+                  <xi:include parse="text" href="tikz/ndebeleArt-moves-upDown.tex"/>
+                </latex-image>
+                <shortdescription>A small house shape flipped up-down across a horizontal dashed line.</shortdescription>
+              </image>
+              <p>Is it the same as A? (If not, what fails?)</p>
+            </stack>
+            <p workspace="4.5cm"></p>
+          </sidebyside>
+        </statement>
+      </task>
+      <task>
+        <statement>
+          <p>Rotate A one half-turn.</p>
+          <sidebyside widths="44% 52%" margins="0% 0%" valign="top">
+            <stack>
+              <image>
+                <latex-image>
+                  <xi:include parse="text" href="tikz/ndebeleArt-moves-halfTurn.tex"/>
+                </latex-image>
+                <shortdescription>A small house shape turned by a half-turn.</shortdescription>
+              </image>
+              <p>Is it the same as A? (If not, what fails?)</p>
+            </stack>
+            <p workspace="4.5cm"></p>
+          </sidebyside>
+        </statement>
+        <!-- The solution of the whole exercise is here, so that the four drawings -->
+        <!-- of each shape stay together. An exercise with tasks cannot have its own. -->
+        <solution>
+          <p>[[[Each row shows the four drawings of one shape.]]]</p>
+          <sidebyside widths="21% 21% 21% 21%" margins="0% 0%" valign="top">
+            <stack>
+              <image source="ndebeleArt-shape1.png">
+                <shortdescription>Shape 1, as on its card.</shortdescription>
+              </image>
+              <p>Shape 1: A</p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape1.png">
+                <shortdescription>Shape 1 flipped left-right. It looks the same as the original.</shortdescription>
+              </image>
+              <p>Y-axis reflection: <alert>same as A</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape1.png">
+                <shortdescription>Shape 1 flipped up-down. It looks the same as the original.</shortdescription>
+              </image>
+              <p>X-axis reflection: <alert>same as A</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape1.png">
+                <shortdescription>Shape 1 after a half-turn. It looks the same as the original.</shortdescription>
+              </image>
+              <p>Half-turn: <alert>same as A</alert></p>
+            </stack>
+          </sidebyside>
+          <sidebyside widths="21% 21% 21% 21%" margins="0% 0%" valign="top">
+            <stack>
+              <image source="ndebeleArt-shape2.png">
+                <shortdescription>Shape 2, as on its card.</shortdescription>
+              </image>
+              <p>Shape 2: A</p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape2.png">
+                <shortdescription>Shape 2 flipped left-right. It looks the same as the original.</shortdescription>
+              </image>
+              <p>Y-axis reflection: <alert>same as A</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape2.png">
+                <shortdescription>Shape 2 flipped up-down. It looks the same as the original.</shortdescription>
+              </image>
+              <p>X-axis reflection: <alert>same as A</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape2.png">
+                <shortdescription>Shape 2 after a half-turn. It looks the same as the original.</shortdescription>
+              </image>
+              <p>Half-turn: <alert>same as A</alert></p>
+            </stack>
+          </sidebyside>
+          <sidebyside widths="21% 21% 21% 21%" margins="0% 0%" valign="top">
+            <stack>
+              <image source="ndebeleArt-shape3.png">
+                <shortdescription>Shape 3, as on its card.</shortdescription>
+              </image>
+              <p>Shape 3: A</p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape3.png">
+                <shortdescription>Shape 3 flipped left-right. It looks the same as the original.</shortdescription>
+              </image>
+              <p>Y-axis reflection: <alert>same as A</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape3Flipped.png">
+                <shortdescription>Shape 3 flipped up-down. It looks different from the original.</shortdescription>
+              </image>
+              <p>X-axis reflection: <alert>not same</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape3Flipped.png">
+                <shortdescription>Shape 3 after a half-turn. It looks different from the original.</shortdescription>
+              </image>
+              <p>Half-turn: <alert>not same</alert></p>
+            </stack>
+          </sidebyside>
+          <sidebyside widths="21% 21% 21% 21%" margins="0% 0%" valign="top">
+            <stack>
+              <image source="ndebeleArt-shape4.png">
+                <shortdescription>Shape 4, as on its card.</shortdescription>
+              </image>
+              <p>Shape 4: A</p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape4Flipped.png">
+                <shortdescription>Shape 4 flipped left-right. It looks different from the original.</shortdescription>
+              </image>
+              <p>Y-axis reflection: <alert>not same</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape4.png">
+                <shortdescription>Shape 4 flipped up-down. It looks the same as the original.</shortdescription>
+              </image>
+              <p>X-axis reflection: <alert>same as A</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape4Flipped.png">
+                <shortdescription>Shape 4 after a half-turn. It looks different from the original.</shortdescription>
+              </image>
+              <p>Half-turn: <alert>not same</alert></p>
+            </stack>
+          </sidebyside>
+          <sidebyside widths="21% 21% 21% 21%" margins="0% 0%" valign="top">
+            <stack>
+              <image source="ndebeleArt-shape5.png">
+                <shortdescription>Shape 5, as on its card.</shortdescription>
+              </image>
+              <p>Shape 5: A</p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape5.png">
+                <shortdescription>Shape 5 flipped left-right. It looks the same as the original.</shortdescription>
+              </image>
+              <p>Y-axis reflection: <alert>same as A</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape5Flipped.png">
+                <shortdescription>Shape 5 flipped up-down. It looks different from the original.</shortdescription>
+              </image>
+              <p>X-axis reflection: <alert>not same</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape5Flipped.png">
+                <shortdescription>Shape 5 after a half-turn. It looks different from the original.</shortdescription>
+              </image>
+              <p>Half-turn: <alert>not same</alert></p>
+            </stack>
+          </sidebyside>
+          <sidebyside widths="21% 21% 21% 21%" margins="0% 0%" valign="top">
+            <stack>
+              <image source="ndebeleArt-shape6.png">
+                <shortdescription>Shape 6, as on its card.</shortdescription>
+              </image>
+              <p>Shape 6: A</p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape6Flipped.png">
+                <shortdescription>Shape 6 flipped left-right. It looks different from the original.</shortdescription>
+              </image>
+              <p>Y-axis reflection: <alert>not same</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape6Flipped.png">
+                <shortdescription>Shape 6 flipped up-down. It looks different from the original.</shortdescription>
+              </image>
+              <p>X-axis reflection: <alert>not same</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape6.png">
+                <shortdescription>Shape 6 after a half-turn. It looks the same as the original.</shortdescription>
+              </image>
+              <p>Half-turn: <alert>same as A</alert></p>
+            </stack>
+          </sidebyside>
+          <sidebyside widths="21% 21% 21% 21%" margins="0% 0%" valign="top">
+            <stack>
+              <image source="ndebeleArt-shape7.png">
+                <shortdescription>Shape 7, as on its card.</shortdescription>
+              </image>
+              <p>Shape 7: A</p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape7Flipped.png">
+                <shortdescription>Shape 7 flipped left-right. It looks different from the original.</shortdescription>
+              </image>
+              <p>Y-axis reflection: <alert>not same</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape7Flipped.png">
+                <shortdescription>Shape 7 flipped up-down. It looks different from the original.</shortdescription>
+              </image>
+              <p>X-axis reflection: <alert>not same</alert></p>
+            </stack>
+            <stack>
+              <image source="ndebeleArt-shape7.png">
+                <shortdescription>Shape 7 after a half-turn. It looks the same as the original.</shortdescription>
+              </image>
+              <p>Half-turn: <alert>same as A</alert></p>
+            </stack>
+          </sidebyside>
+        </solution>
+      </task>
+    </exercise>
+
+    <assemblage component="TODO">
+      <title>check Tikz redrawn small figures</title>
+      <p>AF, compare the small houses that show each move with TG pp. 23–29. Delete this note if they look ok. They look fine to me.</p>
+    </assemblage>
+  </page>
+</worksheet>

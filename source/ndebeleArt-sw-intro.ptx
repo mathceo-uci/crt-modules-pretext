@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preface xml:id="preface-introduction-student" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Introduction</title>
+
+  <p><em>Let's explore transformations and symmetries in Ndebele art, and their social and cultural meaning</em></p>
+
+  <image source="ndebeleArt-architecture.jpg" width="100%">
+    <shortdescription>Ndebele houses and walls painted with bold geometric designs in white, black, blue, yellow and red.</shortdescription>
+  </image>
+
+  <paragraphs>
+    <title>Overview</title>
+    <sidebyside widths="55% 20%" margins="0% 0%" valign="top">
+      <ol>
+        <li>
+          <title><xref ref="chap-create-transform" text="title"/></title>
+          <p>Let's discover Ndebele art designs, why they exist, and identify their symmetries (Horizontal flip, Vertical flip &amp; Half-turn).</p>
+        </li>
+        <li>
+          <title><xref ref="chap-meaning-ndebele-art" text="title"/></title>
+          <p>Let's create murals with symmetries, discover their relations, and express different messages.</p>
+        </li>
+      </ol>
+      <image source="ndebeleArt-diamondPanel.jpg" decorative="yes"/>
+    </sidebyside>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Math Topics</title>
+    <ul>
+      <li><p>geometric transformations</p></li>
+      <li><p>logical reasoning</p></li>
+      <li><p>symmetries (vertical, horizontal, rotational)</p></li>
+    </ul>
+  </paragraphs>
+
+  <objectives>
+    <title>Enrichment</title>
+    <ul>
+      <li><p>Africa</p></li>
+      <li><p>Ndebele art and culture</p></li>
+      <li><p>identity preservation and culture</p></li>
+    </ul>
+  </objectives>
+</preface>

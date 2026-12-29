@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="ndebeleArt-ws-symmetryWithColor" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Symmetry with Color</title>
+  <page>
+    <assemblage component="TODO">
+      <title><q>Motive</q> or <q>motif</q>?</title>
+      <p>The source says <q>motive</q> and <q>mini-motives</q> (SW p. 4). The word for a design is <q>motif</q>, and the Teaching Guide calls these pages mini-murals. Which one?</p>
+    </assemblage>
+
+    <assemblage component="TODO">
+      <title>Change the first sentence?</title>
+      <p>AF, <q>like this</q> sounds as if students should copy the picture. Suggestion: <q>We will think about different ways to color this motif:</q></p>
+    </assemblage>
+
+    <p>Color this motive like this:</p>
+    <sidebyside widths="30% 44% 20%" margins="0% 0%" valign="top">
+      <image source="ndebeleArt-mural.png">
+        <shortdescription>Mini-mural to color: a diamond, four circles, and a band of triangles at the top and bottom.</shortdescription>
+      </image>
+      <stack>
+        <p>Work in teams of 2!</p>
+        <p>Use the separate mini-motives provided!</p>
+      </stack>
+      <stack>
+        <image source="ndebeleArt-estherMahlangu.jpg">
+          <shortdescription>Portrait of Esther Mahlangu from the side, with a beaded headband, neck rings and a blue, red and yellow blanket.</shortdescription>
+        </image>
+        <p>Esther Mahlangu</p>
+      </stack>
+    </sidebyside>
+
+    <exercise xml:id="ex-color-one">
+      <statement>
+        <p>First, color it to have <em>exactly</em> <alert>one</alert> of the three symmetries. Pick!
+          <ul>
+            <li><p>vertical-axis symmetry</p></li>
+            <li><p>horizontal-axis symmetry</p></li>
+            <li><p>rotational half-turn symmetry</p></li>
+          </ul>
+        </p>
+      </statement>
+      <solution>
+        <assemblage component="TODO">
+          <title>PENDING: more examples</title>
+          <p>The source has an example with no symmetry, which this exercise does not ask for but the Teaching Guide does (TG p. 31), and one with only the half-turn symmetry (p. 34). It has none for the other two choices.</p>
+        </assemblage>
+        <p>
+        <dl>
+          <li>
+            <title>No symmetry</title>
+            <p>Note that all four drawings are different.</p>
+            <sidebyside widths="23% 23% 23% 23%" margins="0% 0%" valign="top">
+              <stack>
+                <image source="ndebeleArt-muralNoSymmetry.png">
+                  <shortdescription>Colored mini-mural. Its four corners have different colors.</shortdescription>
+                </image>
+                <p>Original</p>
+              </stack>
+              <stack>
+                <image source="ndebeleArt-muralNoSymmetry-halfTurn.png">
+                  <shortdescription>The mural after a half-turn. It looks different from the other three.</shortdescription>
+                </image>
+                <p>Half-turn</p>
+              </stack>
+              <stack>
+                <image source="ndebeleArt-muralNoSymmetry-xFlip.png">
+                  <shortdescription>The mural flipped up-down. It looks different from the other three.</shortdescription>
+                </image>
+                <p>X-axis flip</p>
+              </stack>
+              <stack>
+                <image source="ndebeleArt-muralNoSymmetry-yFlip.png">
+                  <shortdescription>The mural flipped left-right. It looks different from the other three.</shortdescription>
+                </image>
+                <p>Y-axis flip</p>
+              </stack>
+            </sidebyside>
+          </li>
+          <li>
+            <title>Only Rotational symmetry</title>
+            <p>Note that X-axis flip and Y-axis flip produce the same shapes.</p>
+            <sidebyside widths="23% 23% 23% 23%" margins="0% 0%" valign="top">
+              <stack>
+                <image source="ndebeleArt-muralHalfTurn.png">
+                  <shortdescription>Colored mini-mural. Opposite corners have the same colors.</shortdescription>
+                </image>
+                <p>Original</p>
+              </stack>
+              <stack>
+                <image source="ndebeleArt-muralHalfTurn.png">
+                  <shortdescription>The mural after a half-turn. It looks the same as the original.</shortdescription>
+                </image>
+                <p>Half-turn</p>
+              </stack>
+              <stack>
+                <image source="ndebeleArt-muralHalfTurn-flip.png">
+                  <shortdescription>The mural flipped up-down. It looks different from the original.</shortdescription>
+                </image>
+                <p>X-axis flip</p>
+              </stack>
+              <stack>
+                <image source="ndebeleArt-muralHalfTurn-flip.png">
+                  <shortdescription>The mural flipped left-right. It looks the same as after the up-down flip.</shortdescription>
+                </image>
+                <p>Y-axis flip</p>
+              </stack>
+            </sidebyside>
+          </li>
+        </dl>
+        </p>
+      </solution>
+    </exercise>
+
+    <exercise xml:id="ex-color-two" workspace="4cm">
+      <statement>
+        <p>Now, can you color it to have <em>exactly</em> <alert>two</alert> of the symmetries? Try!</p>
+        <p>What happens? Why?</p>
+        <p>(Hint: could the 3 transformations <mdash/>the two reflections and the half-turn<mdash/> relate to each other? How?)</p>
+        <p>For example, pick any 2 moves. Apply them to a shape in any order. What do you obtain?</p>
+      </statement>
+      <solution>
+        <p>
+          <ul>
+            <li>
+              <title>V.axis flip + H.axis flip = Half-turn</title>
+              <p>A half turn visualized as a 2-step move. Follow the red dot, for example! With students, you could use a square, and chase the four corners.</p>
+              <image>
+                <latex-image>
+                  <xi:include parse="text" href="tikz/ndebeleArt-heartsHalfTurn.tex"/>
+                </latex-image>
+                <shortdescription>A heart figure in three positions, joined by arrows for the moves.</shortdescription>
+                <description>
+                  <p>Three square panels show a heart with two crescents and a red dot: the original, its left-right mirror image, and the original after a half-turn. Vertical axis reflection, then horizontal axis reflection, gives the half-turn.</p>
+                </description>
+              </image>
+            </li>
+            <li>
+              <title>Half-turn + V.axis flip = H.axis flip</title>
+              <p>Take the first diagram, and change some arrow directions (why can we do this?).</p>
+              <p>We then see that it is ALSO true that a half-turn followed by a vertical axis reflection is the same as a single horizontal axis reflection.</p>
+              <image>
+                <latex-image>
+                  <xi:include parse="text" href="tikz/ndebeleArt-heartsHorizontalFlip.tex"/>
+                </latex-image>
+                <shortdescription>A heart figure in three positions, joined by arrows for the moves.</shortdescription>
+                <description>
+                  <p>Three square panels show a heart with two crescents and a red dot: the original, its left-right mirror image, and the original after a half-turn. Starting from the last one, a half-turn and then a vertical axis reflection gives the horizontal axis reflection.</p>
+                </description>
+              </image>
+            </li>
+            <li>
+              <title>H.axis flip + Half-turn = V.axis flip</title>
+              <p>We see that it is ALSO true that a horizontal axis reflection followed by a half turn is the same as a single vertical axis reflection.</p>
+              <image>
+                <latex-image>
+                  <xi:include parse="text" href="tikz/ndebeleArt-heartsVerticalFlip.tex"/>
+                </latex-image>
+                <shortdescription>A heart figure in three positions, joined by arrows for the moves.</shortdescription>
+                <description>
+                  <p>Three square panels show a heart with two crescents and a red dot: the original, its left-right mirror image, and the original after a half-turn. Starting from the middle one, a horizontal axis reflection and then a half-turn gives the vertical axis reflection.</p>
+                </description>
+              </image>
+            </li>
+            <li>
+              <title>Conclusion</title>
+              <p>Any two different symmetries composed are equal to the third one.</p>
+            </li>
+          </ul>
+        </p>
+        <assemblage component="TODO">
+          <title>check Tikz redrawn heart diagrams</title>
+          <p>AF, compare the three diagrams with TG p. 35. Delete this note if they look ok. They look fine to me.</p>
+        </assemblage>
+      </solution>
+    </exercise>
+  </page>
+</worksheet>

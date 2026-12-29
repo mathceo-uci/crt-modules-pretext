@@ -1,0 +1,11 @@
+% The short version of the logical progression, for the Murals activity.
+% The boxes and arrows are set in tikzPreamble.tex.
+\begin{tikzpicture}[progression]
+\def\progresswidth{9.5cm}
+\node[progresstry]     (try)     {Try examples, \emph{feel} that it's impossible};
+\node[progressmain]    (main)    {Say the main conjecture (in your own words)};
+\node[progressnew]     (new)     {Say a conjecture \#2 relating the three moves};
+\node[progressjustify] (justify) {Justify conjecture \#2 (visually)};
+\node[progressuse]     (use)     {Use conjecture \#2 to prove the main conjecture};
+\pic {progressarrows};
+\end{tikzpicture}

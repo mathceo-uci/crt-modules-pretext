@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="ndebeleArt-ws-symmetryTable" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Symmetry Table</title>
+  <page>
+    <assemblage component="TODO">
+      <title>The title of this worksheet is new</title>
+      <p>AF, the page has no title in the source (SW p. 3). Delete this note if <q>Symmetry Table</q> looks ok.</p>
+    </assemblage>
+
+    <assemblage component="TODO">
+      <title>Structure: the shapes are above the table</title>
+      <p>In the source each shape is drawn inside its row (SW p. 3), but PreTeXt does not officially support pictures in a table. Here the shapes are in a row above it, and the table has their numbers.</p>
+    </assemblage>
+
+    <exercise xml:id="ex-symmetry-table">
+      <statement>
+        <p>Complete the table in your group. Ask them for information!</p>
+        <sidebyside widths="13% 13% 13% 13% 13% 13% 13%" margins="0% 0%" valign="top">
+          <stack>
+            <p>1</p>
+            <image source="ndebeleArt-shape1.png">
+              <shortdescription>Shape 1. A wide cross shape with stepped sides, and a curved band at the top and at the bottom.</shortdescription>
+            </image>
+          </stack>
+          <stack>
+            <p>2</p>
+            <image source="ndebeleArt-shape2.png">
+              <shortdescription>Shape 2. A shape like a letter X, with a V-shaped notch at the top and at the bottom, and zigzag sides.</shortdescription>
+            </image>
+          </stack>
+          <stack>
+            <p>3</p>
+            <image source="ndebeleArt-shape3.png">
+              <shortdescription>Shape 3. A triangle that points up, with a striped border and a circle with a dot inside.</shortdescription>
+            </image>
+          </stack>
+          <stack>
+            <p>4</p>
+            <image source="ndebeleArt-shape4.png">
+              <shortdescription>Shape 4. A stepped shape that points left, with two half circles on its right side.</shortdescription>
+            </image>
+          </stack>
+          <stack>
+            <p>5</p>
+            <image source="ndebeleArt-shape5.png">
+              <shortdescription>Shape 5. A long rectangle with a zigzag band, one small rectangle at the top center and two at the bottom.</shortdescription>
+            </image>
+          </stack>
+          <stack>
+            <p>6</p>
+            <image source="ndebeleArt-shape6.png">
+              <shortdescription>Shape 6. A tall rectangle crossed by a slanted band, with a half circle on each side of the band.</shortdescription>
+            </image>
+          </stack>
+          <stack>
+            <p>7</p>
+            <image source="ndebeleArt-shape7.png">
+              <shortdescription>Shape 7. A square shape with half circles cut out at the top and bottom, and a striped rectangle in the center.</shortdescription>
+            </image>
+          </stack>
+        </sidebyside>
+        <tabular halign="center" top="minor" left="minor" right="minor" rowstretch="2">
+          <col width="19%"/>
+          <col width="22%"/>
+          <col width="22%"/>
+          <col width="22%"/>
+          <row header="yes" bottom="minor">
+            <cell>Shape</cell>
+            <cell><p>Fixed under left-right reflection? (vertical<nbsp/>axis)</p></cell>
+            <cell><p>Fixed under up-down reflection? (horizontal<nbsp/>axis)</p></cell>
+            <cell><p>Fixed under half-turn? (180°<nbsp/>rotation)</p></cell>
+          </row>
+          <row bottom="minor"><cell>1</cell><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+          <row bottom="minor"><cell>2</cell><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+          <row bottom="minor"><cell>3</cell><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+          <row bottom="minor"><cell>4</cell><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+          <row bottom="minor"><cell>5</cell><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+          <row bottom="minor"><cell>6</cell><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+          <row bottom="minor"><cell>7</cell><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+          <row bottom="minor"><cell>A new simple shape</cell><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+          <row bottom="minor"><cell>A new simple shape</cell><cell><nbsp/></cell><cell><nbsp/></cell><cell><nbsp/></cell></row>
+        </tabular>
+      </statement>
+      <solution>
+        <assemblage component="TODO">
+          <title>Keep shape 8?</title>
+          <p>The solutions have a shape 8 (TG p. 21), but the workbook and the shape cards only go up to 7. The student quotes and some teacher notes also use it (pp. 16, 17, 22). Add it to the workbook, or remove it here? It was recreated in TikZ from a small picture, so check it too.</p>
+        </assemblage>
+        <tabular halign="center" top="minor" left="minor" right="minor">
+          <col width="19%"/>
+          <col width="22%"/>
+          <col width="22%"/>
+          <col width="22%"/>
+          <row header="yes" bottom="minor">
+            <cell>Shape</cell>
+            <cell><p>Fixed under left-right reflection? (vertical<nbsp/>axis)</p></cell>
+            <cell><p>Fixed under up-down reflection? (horizontal<nbsp/>axis)</p></cell>
+            <cell><p>Fixed under half-turn? (180°<nbsp/>rotation)</p></cell>
+          </row>
+          <row bottom="minor"><cell>1</cell><cell>YES</cell><cell>YES</cell><cell>YES</cell></row>
+          <row bottom="minor"><cell>2</cell><cell>YES</cell><cell>YES</cell><cell>YES</cell></row>
+          <row bottom="minor"><cell>3</cell><cell>YES</cell><cell>NO</cell><cell>NO</cell></row>
+          <row bottom="minor"><cell>4</cell><cell>NO</cell><cell>YES</cell><cell>NO</cell></row>
+          <row bottom="minor"><cell>5</cell><cell>YES</cell><cell>NO</cell><cell>NO</cell></row>
+          <row bottom="minor"><cell>6</cell><cell>NO</cell><cell>NO</cell><cell>YES</cell></row>
+          <row bottom="minor"><cell>7</cell><cell>NO</cell><cell>NO</cell><cell>YES</cell></row>
+          <row bottom="minor"><cell>8</cell><cell>NO</cell><cell>YES</cell><cell>NO</cell></row>
+        </tabular>
+        <p>[[[Shape 8:]]]</p>
+        <image>
+          <latex-image>
+            <xi:include parse="text" href="tikz/ndebeleArt-shape8.tex"/>
+          </latex-image>
+          <shortdescription>Shape 8. A tall rectangle filled with V-shaped stripes that point right.</shortdescription>
+        </image>
+      </solution>
+    </exercise>
+
+    <exercise xml:id="ex-new-behavior" workspace="2cm">
+      <statement>
+        <p>What do you see? Can you try a new shape that has a different <q>behavior</q>?</p>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

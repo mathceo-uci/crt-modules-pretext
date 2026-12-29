@@ -1,0 +1,9 @@
+% Flip left-right: the axis is vertical.
+\begin{tikzpicture}[movehouses]
+\node[movehousebox] (before) {};
+\node[movehousebox, right=of before] (after) {};
+\pic at (before) {movehouse};
+\pic[xscale=-1] at (after) {movehouse};
+\draw[movearrow, shorten <=0.25cm, shorten >=0.1cm] (before) -- (after);
+\draw[moveaxis, shorten <=-0.2cm, shorten >=-0.2cm] (before.north) -- (before.south);
+\end{tikzpicture}

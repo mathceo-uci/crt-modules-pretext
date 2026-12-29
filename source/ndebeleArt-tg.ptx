@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <xi:include href="./docinfo.ptx"/>
+  <book xml:id="ndebeleArt-tg">
+    <title>Symmetry in Ndebele Art</title>
+    <subtitle>Teaching Guide</subtitle>
+
+    <frontmatter xml:id="frontmatter">
+      <xi:include href="./ndebeleArt-bibinfo.ptx"/>
+      <titlepage>
+        <titlepage-items/>
+      </titlepage>
+      <colophon>
+        <colophon-items/>
+      </colophon>
+      <xi:include href="./ndebeleArt-tg-intro.ptx"/>
+      <xi:include href="./aboutMathCEO.ptx"/>
+      <!-- <xi:include href="./mentoringTips.ptx"/> -->
+    </frontmatter>
+
+    <chapter xml:id="chap-create-transform">
+      <title>Create &amp; Transform (35 min)</title>
+      <introduction>
+        <image source="ndebeleArt-shape2.png" decorative="yes" width="25%"/>
+
+        <p>In this part, students discover facts about Africa, South Africa and the Ndebele people and their art designs, all done at a rapid pace. Then, students are introduced to the three main geometric moves (transformations) of this meeting: horizontal flips, vertical flips, and half-turns.</p>
+
+        <p>Finally, students analyze Ndebele designs (without colors yet), according to their symmetries and discover that, in general, shapes can have 0, 1, or all 3 symmetries, but never two exactly. In this part, they arrive at that conjecture, without necessarily discussing why. (In <xref ref="chap-meaning-ndebele-art" text="type-global"/>, they will try to justify why with visual methods.)</p>
+
+        <assemblage component="TODO">
+          <title><q>Art Symmetry</q> or <q>Symmetries</q>?</title>
+          <p>The Breakdown in the source calls the second activity <q>iii. Symmetries</q> (TG p. 11). Its own pages say <q>ii. Art Symmetry</q> (p. 16), which is the name used here.</p>
+          <p>Delete if ok.</p>
+        </assemblage>
+
+        <paragraphs>
+          <title>Breakdown</title>
+          <p>
+          <dl>
+            <li>
+              <title><xref ref="sec-africa" text="type-global"/></title>
+              <p><xref ref="sec-africa" text="title"/></p>
+              <p>A challenges &amp; sharing dynamic partially led by students through 4 stages, arriving at Ndebele art.</p>
+            </li>
+            <li>
+              <title><xref ref="sec-art-symmetry" text="type-global"/></title>
+              <p><xref ref="sec-art-symmetry" text="title"/></p>
+              <p>Students analyze symmetries of Ndebele patterns, and try to realize all the possible symmetry combinations for shapes in general.</p>
+            </li>
+          </dl>
+          </p>
+        </paragraphs>
+
+        <objectives>
+          <ul>
+            <li><p>Learn about Africa and Ndebele culture.</p></li>
+            <li><p>Given a 2-dimensional shape, apply moves such as flips and rotations, to obtain a new shape.</p></li>
+            <li><p>Given a 2-dimensional shape and a transformation of it, compare them to see what changes and what stayed the same.</p></li>
+          </ul>
+        </objectives>
+
+        <assemblage component="TODO">
+          <title>Structure: one list of materials per part</title>
+          <p>It joins the Materials page, the opening page of the part, and the covers of the printables (TG pp. 10, 11, 30, 43, 52, 54, 57).</p>
+        </assemblage>
+
+        <paragraphs>
+          <title>Materials</title>
+          <ul>
+            <li><p>Student Workbook (<url href="https://mathceo-uci.github.io/ndebeleArt-sw.pdf">pdf</url> / <url href="https://mathceo-uci.github.io/ndebeleArt-workbook">web</url>)</p></li>
+            <li><p>Topic Cards 1 to 4 (<url href="external/ndebeleArt-blm-topicCards.pdf">pdf</url>), 2-sided. Give them to students.</p></li>
+            <li><p>Shape Cards 2 to 7 (<url href="external/ndebeleArt-blm-shapeCards.pdf">pdf</url>), 1-sided. Make several copies. Cut them. Give 1 to each student.</p></li>
+            <li><p>Extra Shape Cards (<url href="external/ndebeleArt-blm-extraShapeCards.pdf">pdf</url>) (10, 1-sided, print in Yellow)</p></li>
+            <li><p>Whiteboards &amp; Markers</p></li>
+          </ul>
+        </paragraphs>
+
+        <paragraphs>
+          <title>Teacher background</title>
+          <p>Students first feel that a shape with exactly 2 of the 3 symmetries (left-right flip, up-down flip, half-turn) is impossible, then state it as a conjecture. In <xref ref="chap-meaning-ndebele-art" text="type-global"/> they find a new conjecture relating the three moves, justify it, and use it to prove the first one.</p>
+          <figure xml:id="fig-logical-progression">
+            <caption>A logical progression: try, discover (analyze), generalize, justify, apply</caption>
+            <image>
+              <latex-image>
+                <xi:include parse="text" href="tikz/ndebeleArt-logicalProgression.tex"/>
+              </latex-image>
+              <shortdescription>Diagram of five steps joined by arrows, from trying examples to proving the main conjecture.</shortdescription>
+              <description>
+                <p>Five boxes joined by arrows.
+                  <ul>
+                    <li><p>Try examples, feel that it's impossible. No general conjecture yet. Build intuition. An arrow goes to the next box.</p></li>
+                    <li><p>Say the main conjecture (students' own words). E.g.: No shape has exactly 2 symmetries. E.g.: If a shape has 2 of the symmetries, it has the third one. An arrow goes to the last box.</p></li>
+                    <li><p>Say a new conjecture relating the three moves. Many are possible! (E.g.: Half-turn + X-flip = Y-flip). Arrows go to the next box and to the last box.</p></li>
+                    <li><p>Justify this new conjecture (visually).</p></li>
+                    <li><p>Use the new conjecture to prove the main conjecture.</p></li>
+                  </ul>
+                </p>
+                <p>The first two boxes belong to Art Symmetry, and the other three to Murals.</p>
+              </description>
+            </image>
+          </figure>
+          <assemblage component="TODO">
+          <title>check Tikz redrawn diagram</title>
+          <p>Compare with TG p. 12. Delete this note if it looks ok. Note that the two bars on the right say the names of the activities, instead of <q>Part 1ii</q> and <q>Part 2 i</q>.</p>
+        </assemblage>
+        </paragraphs>
+      </introduction>
+
+      <section xml:id="sec-africa">
+        <title>Africa (15 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Contextualize Ndebele Art (Africa, South Africa, <ellipsis/>)</p></li>
+              <li><p>Open the door to cultural exchanges</p></li>
+              <li><p>Introduce Ndebele patterns</p></li>
+            </ul>
+          </paragraphs>
+
+          <p>This collective activity gradually introduces Ndebele art. It's a discovery process with 4 rounds, in which students make guesses, read, and ask and answer personal questions.</p>
+
+          <paragraphs>
+            <title>Setup</title>
+            <p>Make teams of 1-3 students each (2 is ideal). Select 4 special teams, and give one large 2-sided page to each one. Each page has a large number 1-4 that indicates the order. All 4 pages are in the <url href="external/ndebeleArt-blm-topicCards.pdf" visual="separate">topic cards PDF</url>. Print it 2-sided.</p>
+          </paragraphs>
+
+          <paragraphs>
+            <title>Each round</title>
+            <ul>
+              <li><p>The pair of students of a special team show the picture to the other students (do NOT show the back of the page!)</p></li>
+              <li>
+                <p>They follow the instructions on the back (which they only see), guided if needed. During these activities:</p>
+                <ul>
+                  <li><p>Other students try to guess some trivia</p></li>
+                  <li><p>The students in charge read some information</p></li>
+                  <li><p>The students in charge read personal questions to students, select one, and that student answers.</p></li>
+                </ul>
+              </li>
+            </ul>
+          </paragraphs>
+
+          <assemblage component="TODO">
+            <title>PENDING: fix topic card 2 in the PDF</title>
+            <p>The card does not answer whether the flag is symmetric, or why South Africa is called the rainbow nation (TG p. 47). It has a typo, <q>Why is if called</q>. It also says 11 official languages, but South Africa has had 12 since 2023, when South African Sign Language was added.</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Topic cards</title>
+            <sbsgroup widths="35% 55%" margins="0% 0%" valign="middle">
+              <sidebyside>
+                <image source="ndebeleArt-topicCard1.jpg">
+                  <shortdescription>Front of topic card 1: a blank map of the world and a large number 1.</shortdescription>
+                </image>
+                <p>Goal: locate Africa and share basic facts about this continent.</p>
+              </sidebyside>
+              <sidebyside>
+                <image source="ndebeleArt-topicCard2.jpg">
+                  <shortdescription>Front of topic card 2: the outline of the flag of South Africa and a large number 2.</shortdescription>
+                </image>
+                <p>Goal: locate South Africa, very quickly discuss symmetry of its flag, and share basic facts about this country.</p>
+              </sidebyside>
+              <sidebyside>
+                <image source="ndebeleArt-topicCard3.jpg">
+                  <shortdescription>Front of topic card 3: a photo of a painted Ndebele house and a large number 3.</shortdescription>
+                </image>
+                <p>Goal: Introduce Ndebele community and the arts that they do.</p>
+              </sidebyside>
+              <sidebyside>
+                <image source="ndebeleArt-topicCard4.jpg">
+                  <shortdescription>Front of topic card 4: a photo of five Ndebele women in colorful clothes and a large number 4.</shortdescription>
+                </image>
+                <p>Goal: go deeper, and connect Ndebele art to protest, identity, and Apartheid.</p>
+              </sidebyside>
+            </sbsgroup>
+          </paragraphs>
+
+          <assemblage component="TODO">
+            <title>PENDING: find sources for the next section</title>
+            <p>Its only source is the Duende Art Projects article, and the address in the slides (TG p. 14) shows that the link came from ChatGPT. The quotation is in the article.</p>
+            <p>These claims are not in the article. For each one, find a source or remove it:
+              <ol>
+                <li><p>The meanings of the six colors.</p></li>
+                <li><p>The murals were originally a <q>secret code</q>.</p></li>
+                <li><p>The meanings of circles and semicircles.</p></li>
+                <li><p>The meanings of angular, zigzag, or <q>step-like</q> edges.</p></li>
+                <li><p>New murals are painted for marriages and harvesting seasons. (The article only mentions an initiation.)</p></li>
+                <li><p>Esther Mahlangu's work on canvases and objects, such as cars.</p></li>
+              </ol>
+            </p>
+          </assemblage>
+
+          <assemblage component="TODO">
+            <title>Structure: one list instead of two</title>
+            <p>The last five points, from <q>Ndebele focuses on</q>, are a separate column in the source (TG p. 14).</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Symbolism, function, and meaning</title>
+            <p>The Ndebele mural art is deeply gendered: traditionally it has been practiced by women and passed down through matrilineal teaching (mothers <m>\to</m> daughters). The patterns, symmetrical divisions, and strong color contrasts serve as a sort of <em>visual language</em> or code. They can signal identity, membership, commentary, and decorated identity.</p>
+            <ul>
+              <li>
+                <p><alert>Colors</alert> (in Ndebele beadwork, murals, and late-style works) are often ascribed symbolic or dual (positive/negative) meanings:</p>
+                <ul>
+                  <li><title>White</title><p>often used as the background: purity, spiritual realm, or the <q>neutral</q> field.</p></li>
+                  <li><title>Red</title><p>strong emotions, love, or anger/struggle.</p></li>
+                  <li><title>Black</title><p>sometimes connected to rebirth, marriage, or renewal (or: sadness/death)</p></li>
+                  <li><title>Yellow</title><p>wealth, gardens, but also drought or thirst in negative sense</p></li>
+                  <li><title>Green</title><p>contentment or well-being, but (in a contrasting sense) also illness or dispute.</p></li>
+                  <li><title>Blue</title><p>faithfulness, or a special request; negatively it may connote hostility or dislike.</p></li>
+                </ul>
+              </li>
+              <li><p><alert>Shapes</alert> (triangles, chevrons, zigzags, diagonal divisions) are often drawn from architectural elements, beadwork patterns, and daily structural forms (doors, windows, walls, gates).</p></li>
+              <li><p>Some argue that the murals originally served as a <q>secret code</q> among Ndebele groups, for lineage, prayers, family news, or subtle social messages not obvious to outside observers.</p></li>
+              <li><p>A caution against over-interpretation: many patterns do <alert>not</alert> have fully fixed <q>religious or cosmological symbols,</q> and newer works may be more expressive or aesthetic than strictly symbolic. <q>Designs in Ndebele art do <alert>not</alert> symbolize specific cosmological or religious concepts, yet are adapted from various inspirations from daily life<ellipsis/></q> <url href="https://www.duendeartprojects.com/blog/669-ndebele-three-artists-you-want-to-get-to/" visual="duendeartprojects.com">Duende Art Projects</url></p></li>
+              <li><p>The shift to acrylic paints and more vibrant color palettes after 1940s expanded the visual vocabulary but may have loosened some of the original symbolic strictness.</p></li>
+              <li><p>Esther Mahlangu's work bridges tradition and modernity. She retains the characteristic geometric structure and colors of Ndebele mural painting, but applies them on canvases, objects (cars, etc.), and often with her own innovations. Her works are often read not just as decoration but as celebration of cultural identity, resilience, and recognition of Ndebele aesthetics in the global art world.</p></li>
+              <li><p>Ndebele focuses on <alert>balance</alert>, <alert>community</alert>, <alert>order</alert>, and relational harmony (i.e. each side reflecting or relating to another).</p></li>
+              <li><p>Central <q>circles</q> or semicircles may hint at <alert>unity</alert>, wholeness, or focal points, echoing the notion of a <q>center</q> in a visual field.</p></li>
+              <li><p>Angular, zigzag, or <q>step-like</q> edges may reflect architectural or structural motifs (gates, walls, roofs) or refer to transitions, thresholds, or movement.</p></li>
+              <li><p>In Ndebele tradition, new murals are often painted at socially or ritually significant moments (marriage, initiation, harvesting seasons). The act of repainting itself is part of cultural maintenance.</p></li>
+              <li><p>Because these patterns are abstract and geometric, they are flexible in meaning. See them as <em>part of a visual language</em>, not a fixed <q>icon dictionary.</q></p></li>
+            </ul>
+          </paragraphs>
+        </introduction>
+
+        <xi:include href="./ndebeleArt-ws-africa.ptx"/>
+      </section>
+
+      <section xml:id="sec-art-symmetry">
+        <title>Art Symmetry (20 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Analyze each symmetry, for several shapes</p></li>
+              <li><p>Classify the shapes in categories, according to symmetries</p></li>
+              <li><p>Discover that <q>exactly 2 symmetries</q> is impossible</p></li>
+            </ul>
+          </paragraphs>
+
+          <p>Display the original cards 1−8 (same as in the Student Workbook page for <xref ref="ndebeleArt-ws-chooseShape" text="type-global-title"/>). Each student picks a card to analyze individually, and check which of the 3 symmetries apply. They use colors strategically to show their thinking. This takes 2-3 minutes. Students pair up to check together.</p>
+
+          <assemblage component="TODO">
+            <title>PENDING: solutions for the extra shape cards</title>
+            <p>The handout has a blank table for shapes 11 to 20 (TG p. 56), but the source has no solutions for it.</p>
+          </assemblage>
+
+          <p>Each student passes its SW to the right to be checked by another student. After, all students collaborate to fill out the table (<xref ref="ndebeleArt-ws-symmetryTable" text="type-global-title"/>) and discuss the results: not just the table, but the 4 drawings made by students (<xref ref="ex-four-drawings" text="type-local"/> of <xref ref="ndebeleArt-ws-chooseShape" text="type-global-title"/>). Also, students use the extra yellow shapes (<url href="external/ndebeleArt-blm-extraShapeCards.pdf">pdf</url>) to keep exploring.</p>
+
+          <image source="ndebeleArt-extraShapes.png" width="65%">
+            <shortdescription>The ten extra shape cards, numbered 11 to 20.</shortdescription>
+          </image>
+
+          <p>Here are questions to help focus students:
+            <ul>
+              <li>
+                <title><q>Which particular elements helped you decide which symmetry would appear?</q></title>
+                <p>[Triangles, lines, arrow-like shapes, X-shape, S-shape, <q>House</q>, <q>UFO</q>, etc.]</p>
+              </li>
+              <li>
+                <title><q>Which shapes were alike? How were they alike?</q></title>
+                <p>(Follow up: <q>Which shapes had the same symmetries?</q>)</p>
+              </li>
+              <li>
+                <title><q>Which categories could we make to classify the shapes?</q></title>
+                <p>(Follow up if needed: <em><q>How about disjoint categories, that is, with no shapes in common?</q></em> [Those having no symmetries, those having 1, those having 2, and those having all.])</p>
+              </li>
+              <li>
+                <title><q>Are there categories with no shapes? Can you think of new shapes that would belong to them? I challenge you!</q></title>
+                <p>[The 0-category, the 2-category. It will be impossible to find shapes in the 2-category, so it's empty.]</p>
+              </li>
+              <li>
+                <title><q>Look for the shapes with exactly 1 symmetry, and go back to the drawings. What do you notice?</q></title>
+                <p>[There's always 2 equal drawings, and the remaining 2 are the same!]</p>
+              </li>
+              <li>
+                <title><q>What about shapes with 0 symmetries?</q></title>
+                <p>[All 4 drawings are different!]</p>
+              </li>
+            </ul>
+          </p>
+
+          <p>The most important exploration is the one about the <q>2 symmetries</q>. It will relate to other explorations.</p>
+
+          <paragraphs>
+            <title>Generalities</title>
+            <image source="ndebeleArt-wallPattern.jpg" width="55%">
+              <shortdescription>A wall under a thatched roof, painted with a row of stepped designs in red, blue and yellow.</shortdescription>
+            </image>
+            <p>Students should note these four generalities:
+              <ul>
+                <li><p>No shape from the original set 1-8 has 0 symmetries. Each has one or more symmetries. A natural question is: are there shapes with 0 symmetries? [The answer is yes. Students can give lots of examples.]</p></li>
+                <li><p>There is no shape with exactly 2 symmetries! This should be kind of surprising. Students now can look at the extra shapes (yellow ones), and check this, or for other shapes that they freely make.</p></li>
+                <li><p>For shapes with just 1 symmetry, the 4 drawings are two pairs of equal shapes!</p></li>
+                <li><p>For shapes with 0 symmetries, the 4 drawings are all different!</p></li>
+              </ul>
+            </p>
+            <p>At this point, students can launch the conjecture that the property <em><q>exactly 2 symmetries</q></em> can't ever happen, without justification or proof yet. This will be explored in <xref ref="chap-meaning-ndebele-art" text="type-global"/>.</p>
+          </paragraphs>
+
+          <assemblage component="TODO">
+            <title>Does the video match this version?</title>
+            <p>Its still shows a page about the symmetries of letters (TG p. 18), which is not in the module.</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Video: Overview of Art Symmetry (~13 min)</title>
+            <video youtube="Jqbp3LRDpsM" width="80%"/>
+          </paragraphs>
+        </introduction>
+
+        <xi:include href="./ndebeleArt-ws-chooseShape.ptx"/>
+        <xi:include href="./ndebeleArt-ws-symmetryTable.ptx"/>
+
+        <conclusion>
+          <paragraphs>
+            <title>Making student thinking visible: anticipating what they could think and say</title>
+            <p>
+            <dl>
+              <li>
+                <title>Shapes that are alike</title>
+                <ul>
+                  <li><p><q>Shapes 1 and 2 are alike. They look very balanced all around. They have all symmetries.</q></p></li>
+                  <li><p><q>3, 5, and 8 are all similar to me. All have triangles. If I rotate 8, then all 3 would have left-right symmetry. All of them have just 1 symmetry</q></p></li>
+                  <li><p><q>6 and 7 are similar. Both have some parallel diagonal line segments. I discovered that when doing a half-turn, diagonal segments don't change! 6 and 7 have both half-turn symmetry.</q></p></li>
+                  <li><p><q>4 and 8 are similar. They remind me of an arrow facing left or right. That's why they don't have left-right symmetry, but they have up-down symmetry.</q></p></li>
+                </ul>
+              </li>
+              <li>
+                <title>Creating Categories</title>
+                <ul>
+                  <li><p><q>Three categories: shapes with left-right flip symmetry, those with up-down flip symmetry, and those with half-turn symmetry.</q></p></li>
+                  <li><p><q>Just 2 categories: shapes without symmetry, and shapes with at least one symmetry</q></p></li>
+                  <li><p><q>No symmetries, just H-flip, just V-flip, just half-turn, all.</q></p></li>
+                  <li><p><q>We could ask how many symmetries. This would give us four categories: 0, 1, 2, and 3 symmetries. This would be a cool way to measure how much symmetry a shape has!</q></p></li>
+                </ul>
+              </li>
+              <li>
+                <title>The 2 category</title>
+                <ul>
+                  <li><p><q>I tried many times, but I just can't produce a shape with 2 symmetries.</q></p></li>
+                  <li><p><q>I want to keep trying, wait. I can get this!</q></p></li>
+                  <li><p><q>I give up, help! Can I get a hint?</q></p></li>
+                  <li><p><q>I'm starting to think that this is impossible.</q></p></li>
+                  <li><p><q>I feel like when you have the two flips, you somehow get the half-turn.</q></p></li>
+                  <li><p><q>I see that no shapes have exactly 2 symmetries. Don't know why, but it must be true.</q></p></li>
+                  <li><p><q>I tried like 10 times and it failed, so it MUST be impossible.</q></p></li>
+                </ul>
+              </li>
+              <li>
+                <title>Drawings</title>
+                <ul>
+                  <li><p><q>I discovered something interesting: for shapes with just 1 symmetry, 2 drawings are equal to each other, and the other 2 are equal to each other. I don't know why, but I tested it a lot.</q></p></li>
+                  <li><p><q>It's like: if a half-turn does not change the shape, then the flips produce the same new shape. But, why?</q></p></li>
+                  <li><p><q>I found that when there is no symmetry, the 4 shapes I drew were all different to each other, no repeats. Why?</q></p></li>
+                  <li><p><q>I discovered that if the two flips produced the same shape, then the original shape has half-turn symmetry!</q></p></li>
+                </ul>
+              </li>
+            </dl>
+            </p>
+          </paragraphs>
+        </conclusion>
+      </section>
+    </chapter>
+
+    <chapter xml:id="chap-meaning-ndebele-art">
+      <title>Meaning of Ndebele Art (20 min)</title>
+      <introduction>
+        <assemblage component="TODO">
+          <title>Connect this part more to the art?</title>
+          <p>AF, this part is called <q>Meaning of Ndebele Art</q>, but it is mostly about flips and half-turns. Two proposals:
+            <ol>
+              <li><p>Use the photos of the painted walls. Ask which symmetries they have, and where the painter broke them. The walls are painted by eye, so <q>almost symmetric</q> is a good discussion.</p></li>
+              <li><p>Let students choose a message for their mini-mural, and say how its colors and symmetry express it. The module introduction promises that they will <q>express different messages</q>.</p></li>
+            </ol>
+          </p>
+        </assemblage>
+
+        <sidebyside widths="20% 75%" margins="0% 0%" valign="middle">
+          <image source="ndebeleArt-diamondPanel.jpg" decorative="yes"/>
+          <p>In this part, we continue exploring symmetries of shapes for the same three basic moves, but we include coloring. So now the coloring can <q>destroy</q> a shape that was originally symmetric.</p>
+        </sidebyside>
+
+        <p>The main goal to this part is for students to relate the three types of moves, justify visually why each of them is equal to the other two combined, and put everything together.</p>
+
+        <p>The <q>logical progression</q> diagram in the <xref ref="chap-create-transform" text="type-global"/> introduction (<xref ref="fig-logical-progression" text="type-global"/>) shows how this part finishes the argument.</p>
+
+        <paragraphs>
+          <title>Breakdown</title>
+          <p>
+          <dl>
+            <li>
+              <title><xref ref="sec-murals" text="type-global"/></title>
+              <p><xref ref="sec-murals" text="title"/></p>
+              <p>Students color murals with the types of symmetries from <xref ref="chap-create-transform" text="type-global"/>, and reason about the relation between flips and rotation.</p>
+            </li>
+          </dl>
+          </p>
+        </paragraphs>
+
+        <objectives>
+          <ul>
+            <li><p>Justify why it's impossible for a shape to have just 2 symmetries (choosing from vertical axis reflection, horizontal axis reflection, and half-turn rotation)</p></li>
+            <li><p>Discover the relations between vertical axis reflections, horizontal axis reflections, and half turn rotations</p></li>
+            <li><p>Think <em>algebraically</em> about geometric moves (with the operation of composition) and express equations (such as <q>reflecting twice gives the identity move</q>)</p></li>
+          </ul>
+        </objectives>
+
+        <assemblage component="TODO">
+          <title>Structure: one list of materials per part</title>
+          <p>It joins the Materials page, the opening page of the part, and the covers of the printables (TG pp. 10, 11, 30, 43, 52, 54, 57).</p>
+        </assemblage>
+
+        <paragraphs>
+          <title>Materials</title>
+          <ul>
+            <li><p>Student Workbook (<url href="https://mathceo-uci.github.io/ndebeleArt-sw.pdf">pdf</url> / <url href="https://mathceo-uci.github.io/ndebeleArt-workbook">web</url>)</p></li>
+            <li><p>Mini Murals (<url href="external/ndebeleArt-blm-miniMurals.pdf">pdf</url>) (several, equal, small size, 1-sided). Make several copies. Cut them. Give 1 to each student. They will color them to show symmetries.</p></li>
+            <li><p>Whiteboards &amp; Markers</p></li>
+          </ul>
+        </paragraphs>
+      </introduction>
+
+      <section xml:id="sec-murals">
+        <title>Murals (20 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Explore symmetries with colors, building on <xref ref="chap-create-transform" text="type-global"/>.</p></li>
+              <li><p>Justify why having 2 symmetries is impossible.</p></li>
+            </ul>
+          </paragraphs>
+
+          <p>We now explore symmetries with color, not just figures. In teams, students color a mini-mural (<url href="external/ndebeleArt-blm-miniMurals.pdf">pdf</url>) to achieve a different goal each time:
+            <ul>
+              <li><p>First, no symmetry at all. This is the easiest, and there are many ways to make each symmetry fail.</p></li>
+              <li><p>Second, exactly one of the three symmetries. This task is a bit more challenging, because students need to make two symmetries fail, while keeping the other one.</p></li>
+              <li>
+                <p>Third, try to have exactly two symmetries. It's impossible to achieve this, so the task becomes about thinking about this. Two things can happen:</p>
+                <ul>
+                  <li><p>If students did not yet make the discovery on <xref ref="chap-create-transform" text="type-global"/> (that it's impossible to have exactly 2 symmetries), they can make it here, and if they have time, try to justify why or look at more examples.</p></li>
+                  <li>
+                    <p>If students already made the discovery in <xref ref="chap-create-transform" text="type-global"/>, here they will justify why this holds, by reasoning more abstractly and try to relate the three moves.</p>
+                    <ul>
+                      <li><p>You can help them discover that each move is equal to doing the other two (in any order.)</p></li>
+                      <li><p>Then, ask them to apply the previous result to see that any <q>2 symmetries</q> imply the other one.</p></li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </p>
+
+          <image>
+            <latex-image>
+              <xi:include parse="text" href="tikz/ndebeleArt-logicalProgressionShort.tex"/>
+            </latex-image>
+            <shortdescription>Diagram of five steps joined by arrows, from trying examples to proving the main conjecture.</shortdescription>
+            <description>
+              <p>Five boxes joined by arrows.
+                <ul>
+                  <li><p>Try examples, feel that it's impossible. An arrow goes to the next box.</p></li>
+                  <li><p>Say the main conjecture (in your own words). An arrow goes to the last box.</p></li>
+                  <li><p>Say a conjecture #2 relating the three moves. Arrows go to the next box and to the last box.</p></li>
+                  <li><p>Justify conjecture #2 (visually).</p></li>
+                  <li><p>Use conjecture #2 to prove the main conjecture.</p></li>
+                </ul>
+              </p>
+            </description>
+          </image>
+
+          <assemblage component="TODO">
+            <title>check Tikz redrawn diagram</title>
+            <p>AF, compare with TG p. 31. Delete this note if it looks ok. It looks fine to me.</p>
+          </assemblage>
+
+          <assemblage component="TODO">
+            <title>Should the workbook ask for no symmetry first?</title>
+            <p>The Teaching Guide starts with a mural with no symmetry (TG p. 31), but the workbook starts with exactly one symmetry (SW p. 4).</p>
+          </assemblage>
+
+          <assemblage component="TODO">
+            <title>Does this video need an update?</title>
+            <p>It is from the Fall 2025 version (TG p. 32). Check that it matches the activity as it is now.</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Video: Overview of Murals (~18 min)</title>
+            <video youtube="qf7kqKS9Nt4" width="80%"/>
+          </paragraphs>
+        </introduction>
+
+        <xi:include href="./ndebeleArt-ws-symmetryWithColor.ptx"/>
+
+        <conclusion>
+          <paragraphs>
+            <title>Using hands to illustrate moves' equations</title>
+            <sidebyside widths="60% 30%" margins="0% 0%" valign="middle">
+              <p>Verify these equations. Please use your hand or any other object!
+                <ul>
+                  <li><p>V.axis flip + V.axis flip = identity</p></li>
+                  <li><p>H.axis flip + H.axis flip = identity</p></li>
+                  <li><p>half-turn + half-turn = identity</p></li>
+                  <li><p>H.axis flip + V.axis flip = half-turn</p></li>
+                  <li><p>half-turn + H.axis flip = V.axis flip</p></li>
+                  <li><p>half-turn + V.axis flip = H.axis flip</p></li>
+                  <li><p>half-turn + H.axis flip + V.axis flip = identity</p></li>
+                </ul>
+              </p>
+              <image source="ndebeleArt-hand.jpg">
+                <shortdescription>The palm of an open right hand.</shortdescription>
+              </image>
+            </sidebyside>
+            <assemblage component="TODO">
+              <title>Structure: one hand corrected, and names added</title>
+              <p>In the slide, the hand for the H.axis flip is not flipped: it is a second copy of the original (TG p. 36). Here it is corrected, and each hand has the name of its move. AF, correct the slide too.</p>
+            </assemblage>
+            <sidebyside widths="21% 21% 21% 21%" margins="0% 0%" valign="top">
+              <stack>
+                <image source="ndebeleArt-hand.jpg">
+                  <shortdescription>The palm of an open right hand, with the fingers up and the thumb on the right.</shortdescription>
+                </image>
+                <p>Original</p>
+              </stack>
+              <stack>
+                <image source="ndebeleArt-hand-yFlip.jpg">
+                  <shortdescription>The hand flipped over a vertical axis: the fingers up and the thumb on the left.</shortdescription>
+                </image>
+                <p>V.axis flip</p>
+              </stack>
+              <stack>
+                <image source="ndebeleArt-hand-xFlip.jpg">
+                  <shortdescription>The hand flipped over a horizontal axis: the fingers down and the thumb on the right.</shortdescription>
+                </image>
+                <p>H.axis flip</p>
+              </stack>
+              <stack>
+                <image source="ndebeleArt-hand-halfTurn.jpg">
+                  <shortdescription>The hand after a half-turn: the fingers down and the thumb on the left.</shortdescription>
+                </image>
+                <p>Half-turn</p>
+              </stack>
+            </sidebyside>
+            <p>For the 3 <q>symmetry</q> moves:
+              <ul>
+                <li><p>doing each twice gives you the identity (X+X = id)</p></li>
+                <li><p>each of them is equal to composing the other two, in any order! (X+Y = Z)</p></li>
+                <li><p>doing all three of them (in any order) gives you the identity! (X+Y+Z = id)</p></li>
+              </ul>
+            </p>
+          </paragraphs>
+
+          <paragraphs>
+            <title>Video: Using hands to illustrate moves' equations</title>
+            <video youtube="ayhvIQd_Rqk" width="80%"/>
+          </paragraphs>
+        </conclusion>
+      </section>
+    </chapter>
+
+    <backmatter xml:id="backmatter">
+      <title>Backmatter</title>
+
+      <appendix xml:id="appendix-image-attributions">
+        <title>Image Attributions</title>
+
+        <p>The images listed below originate from an external source or an AI tool. All other images in this module were created by UCI MATH CEO and are released under the same license as the book, except the logos, which belong to their respective owners and are not covered by this license.</p>
+
+        <!-- Entry format, ordering, and xref anchoring: see -->
+        <!-- DOCUMENTATION/conventions.md, "Image attributions". -->
+        <ul>
+          <li><p><xref ref="preface-intro-instructor" text="custom">Painted house</xref>: <url href="https://commons.wikimedia.org/wiki/File:Middelburg_(SA)_reconstructed_Ndebele_village_01.jpg" visual="commons.wikimedia.org">Middelburg (SA) reconstructed Ndebele village 01</url> by Ad Meskens, <url href="https://creativecommons.org/licenses/by-sa/4.0/" visual="creativecommons.org">CC BY-SA 4.0</url>.</p></li>
+          <li><p><xref ref="preface-intro-instructor" text="custom">Roof with a skull</xref>: <url href="https://commons.wikimedia.org/wiki/File:Middelburg_(SA)_reconstructed_Ndebele_village_03.jpg" visual="commons.wikimedia.org">Middelburg (SA) reconstructed Ndebele village 03</url> by Ad Meskens, <url href="https://creativecommons.org/licenses/by-sa/4.0/" visual="creativecommons.org">CC BY-SA 4.0</url>.</p></li>
+          <li><p><xref ref="preface-intro-instructor" text="custom">Diamond panel</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="sec-africa" text="custom">Topic card 1, map of the world</xref>: drawn for this module from <url href="https://www.naturalearthdata.com/" visual="naturalearthdata.com">Natural Earth</url> data. Public domain.</p></li>
+          <li><p><xref ref="sec-africa" text="custom">Topic card 3, Ndebele house</xref>: <url href="https://commons.wikimedia.org/wiki/File:Constru%C3%A7%C3%B5es_de_Ndebele.jpg" visual="commons.wikimedia.org">Construções de Ndebele</url> by Lorena Muana, <url href="https://creativecommons.org/licenses/by-sa/4.0/" visual="creativecommons.org">CC BY-SA 4.0</url>.</p></li>
+          <li><p><xref ref="sec-africa" text="custom">Topic card 4, Ndebele women</xref>: <url href="https://commons.wikimedia.org/wiki/File:Ndebele_Village,_Mpumalanga,_South_Africa_(20328556430).jpg" visual="commons.wikimedia.org">Ndebele Village, Mpumalanga, South Africa (20328556430)</url> by South African Tourism, <url href="https://creativecommons.org/licenses/by/2.0/" visual="creativecommons.org">CC BY 2.0</url>.</p></li>
+          <li><p><xref ref="ndebeleArt-ws-africa" text="custom">Map of the world</xref>: drawn for this module from <url href="https://www.naturalearthdata.com/" visual="naturalearthdata.com">Natural Earth</url> data. Public domain.</p></li>
+          <li><p><xref ref="ndebeleArt-ws-africa" text="custom">Painted garden wall</xref>: <url href="https://commons.wikimedia.org/wiki/File:Middelburg_(SA)_reconstructed_Ndebele_village_05.jpg" visual="commons.wikimedia.org">Middelburg (SA) reconstructed Ndebele village 05</url> by Ad Meskens, <url href="https://creativecommons.org/licenses/by-sa/4.0/" visual="creativecommons.org">CC BY-SA 4.0</url>.</p></li>
+          <li><p><xref ref="ndebeleArt-ws-africa" text="custom">Painted wall under a roof</xref>: <url href="https://commons.wikimedia.org/wiki/File:Moger_diabarz_an_ti.JPG" visual="commons.wikimedia.org">Moger diabarz an ti</url> by Annadaou, <url href="https://creativecommons.org/licenses/by-sa/4.0/" visual="creativecommons.org">CC BY-SA 4.0</url>.</p></li>
+          <li><p><xref ref="ndebeleArt-ws-africa" text="custom">Portrait of Esther Mahlangu</xref>: <url href="https://commons.wikimedia.org/wiki/File:Esther_Mahlangu_(cropped).jpg" visual="commons.wikimedia.org">Esther Mahlangu (cropped)</url> by Claudia_midori, <url href="https://creativecommons.org/licenses/by/2.0/" visual="creativecommons.org">CC BY 2.0</url>.</p></li>
+          <li><p><xref ref="sec-art-symmetry" text="custom">Wall with stepped designs</xref>: <url href="https://commons.wikimedia.org/wiki/File:Karr-nij_livet_war_ar_voger.JPG" visual="commons.wikimedia.org">Karr-nij livet war ar voger</url> by Annadaou, <url href="https://creativecommons.org/licenses/by-sa/4.0/" visual="creativecommons.org">CC BY-SA 4.0</url>.</p></li>
+          <li><p><xref ref="chap-meaning-ndebele-art" text="custom">Diamond panel</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="ndebeleArt-ws-symmetryWithColor" text="custom">Portrait of Esther Mahlangu</xref>: <url href="https://commons.wikimedia.org/wiki/File:Esther_Mahlangu_(cropped).jpg" visual="commons.wikimedia.org">Esther Mahlangu (cropped)</url> by Claudia_midori, <url href="https://creativecommons.org/licenses/by/2.0/" visual="creativecommons.org">CC BY 2.0</url>.</p></li>
+          <li><p><xref ref="sec-murals" text="custom">Hand</xref>: <url href="https://commons.wikimedia.org/wiki/File:Right_hand_palm_against_wall.jpg" visual="commons.wikimedia.org">Right hand palm against wall</url> by OpalYosutebito, also flipped and turned. Public domain (CC0 1.0).</p></li>
+        </ul>
+      </appendix>
+
+      <xi:include href="./colophon.ptx"/>
+
+    </backmatter>
+  </book>
+</pretext>

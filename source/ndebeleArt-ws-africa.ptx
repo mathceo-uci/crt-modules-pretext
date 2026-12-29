@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="ndebeleArt-ws-africa">
+  <title>Ndebele Art</title>
+  <page>
+    <assemblage component="TODO">
+      <title>PENDING: instructions for this page</title>
+      <p>This is the cover of the Student Workbook (SW p. 1). It has no title and no instructions. Students could mark Africa and South Africa on the map, and color the flag, as topic cards 1 and 2 ask.</p>
+    </assemblage>
+
+    <image source="ndebeleArt-map-world.png" width="100%">
+      <shortdescription>Blank outline map of the world with the borders of the countries.</shortdescription>
+    </image>
+
+    <sidebyside widths="38% 57%" margins="0% 0%" valign="middle">
+      <stack>
+        <image source="ndebeleArt-flagOutline.png">
+          <shortdescription>Outline of the flag of South Africa, without colors.</shortdescription>
+        </image>
+        <p>South Africa</p>
+      </stack>
+      <stack>
+        <p>Ndebele art is full of math! The patterns repeat and flip.</p>
+        <p>Artists plan layouts by eye, not rulers, using balance and memory.</p>
+      </stack>
+    </sidebyside>
+
+    <sidebyside widths="40% 22.5% 22.6%" margins="0% 0%" valign="top">
+      <image source="ndebeleArt-village05.jpg">
+        <shortdescription>A long garden wall painted with colorful zigzags, triangles and stepped shapes.</shortdescription>
+      </image>
+      <image source="ndebeleArt-wallDetail.jpg">
+        <shortdescription>A wall under a thatched roof, painted with a stepped turquoise and brown design that is the same on its left and right sides.</shortdescription>
+      </image>
+      <stack>
+        <image source="ndebeleArt-estherMahlangu.jpg">
+          <shortdescription>Portrait of Esther Mahlangu from the side, with a beaded headband, neck rings and a blue, red and yellow blanket.</shortdescription>
+        </image>
+        <p>Esther Mahlangu</p>
+      </stack>
+    </sidebyside>
+  </page>
+</worksheet>

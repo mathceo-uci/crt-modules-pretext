@@ -39,6 +39,7 @@ Used only where a fix must change the LaTeX PreTeXt exports because a `customPre
 - **Visible task/inline workspace boxes**: `mode="workspace"` emits `\workspacebox` instead of stock's invisible `\rule`. This `\workspacebox` is then styled in [`external/latex/customPreambleLate.tex`](../external/latex/customPreambleLate.tex).
 - **Chapters open on any page** (`openany`): the `sidedness` template appends `openany` to `\documentclass`, so a chapter starts on the next page rather than being forced onto a recto (which the publication file's `open-odd` cannot switch off).
 - **Taller rows for one table** (`@rowstretch`): wraps any `tabular` that carries `rowstretch="1.5"` in a group that sets `\arraystretch` locally, so only that table stretches (a preamble `\arraystretch` would stretch every table). LaTeX only; HTML ignores the attribute. → [tables](conventions.md#tables)
+- **Bold table headers that wrap**: a header cell with a `<p>` keeps its bold in print, where stock PreTeXt loses it. → [tables](conventions.md#tables)
 - **Same font for web addresses in every book**: print shows a link's address in a typewriter font, and every book loads the same narrow one (Inconsolata). Stock PreTeXt loads it only for a book with code-style text; any other book gets a wider font, which can push a long address onto two lines.
 
 ## Shared macros & renames (`source/docinfo.ptx`)
