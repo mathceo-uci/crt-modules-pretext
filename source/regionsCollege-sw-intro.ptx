@@ -11,18 +11,16 @@
 
   <paragraphs>
     <title>Overview</title>
-    <p>
-      <dl>
-        <li>
-          <title><xref ref="chap-can-you-count-them" text="title"/></title>
-          <p>We will solve set counting problems, find abstract patterns, and reflect about privilege in sets of people and what to do about it.</p>
-        </li>
-        <li>
-          <title>Let's Talk College! (25 min)</title>
-          <p>Let's talk about roads to college in universities! What do we need to get there? Why does it matter?</p>
-        </li>
-      </dl>
-    </p>
+    <ol>
+      <li>
+        <title><xref ref="chap-can-you-count-them" text="title"/></title>
+        <p>We will solve set counting problems, find abstract patterns, and reflect about privilege in sets of people and what to do about it.</p>
+      </li>
+      <li>
+        <title>Let's Talk College! (25 min)</title>
+        <p>Let's talk about roads to college in universities! What do we need to get there? Why does it matter?</p>
+      </li>
+    </ol>
   </paragraphs>
 
   <paragraphs>
