@@ -24,7 +24,7 @@
           <row bottom="minor"><cell>$100,000</cell><cell><nbsp/></cell></row>
           <row bottom="medium"><cell>$1,000,000</cell><cell><nbsp/></cell></row>
         </tabular>
-        <image width="85%">
+        <image>
           <latex-image>
             <xi:include parse="text" href="tikz/betterWorld-moneyAxes.tex"/>
           </latex-image>

@@ -26,7 +26,7 @@
           <p>60 min in the source (TG pp. 3, 8), which counts the optional activity. The image map says it was changed to 30 min (+15 optional).</p>
         </assemblage>
 
-        <image decorative="yes" width="35%">
+        <image decorative="yes">
           <latex-image>
             <xi:include parse="text" href="tikz/regionsCollege-vennFilled.tex"/>
           </latex-image>
@@ -111,7 +111,7 @@
             </ul>
           </paragraphs>
 
-          <image width="100%">
+          <image>
             <latex-image>
               <xi:include parse="text" href="tikz/regionsCollege-fourSteps.tex"/>
             </latex-image>

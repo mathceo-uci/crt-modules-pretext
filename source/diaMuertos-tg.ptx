@@ -508,7 +508,7 @@
           </row>
         </tabular>
 
-      <image width="70%">
+      <image>
         <latex-image>
           <xi:include parse="text" href="tikz/diaMuertos-tree.tex"/>
         </latex-image>

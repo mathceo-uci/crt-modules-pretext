@@ -91,7 +91,7 @@
         <p>You may reveal only some clues (to make it non-unique solution), or enough clues to make it unique solution<ellipsis/></p>
         <p>Check that your puzzle is solvable: using logic, draw some conclusions: <em>If I know the sizes of<ellipsis/> then I can find the size of<ellipsis/></em></p>
         <p><alert>Have another team solve the problem!</alert></p>
-        <image width="60%">
+        <image>
           <latex-image>
             <xi:include parse="text" href="tikz/regionsCollege-vennBlank.tex"/>
           </latex-image>

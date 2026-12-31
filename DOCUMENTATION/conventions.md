@@ -94,7 +94,7 @@ An image whose license does not allow sharing never goes in `external/`. The fil
 </image>
 ```
 
-The arguments are the printed width, the printed height, and a description that names the restricted file. The description is LaTeX text, so write `_` as `\_`. The box prints at exactly that size, and the web shows it to scale (see [A `<latex-image>` keeps its native size](#a-latex-image-keeps-its-native-size)): the width is the image's `@width`, or its side-by-side column width, times the text width (16.1 cm on worksheet pages), and the height is that width times the image's pixel height over its pixel width.
+The arguments are the printed width, the printed height, and a description that names the restricted file. The description is LaTeX text, so write `_` as `\_`. The box prints at exactly that size, and the web shows it to scale (see [A `<latex-image>` keeps its native size](#a-latex-image-keeps-its-native-size)): the width is the `@width` that the real image will have, or its side-by-side column width, times the text width (16.1 cm on worksheet pages), and the height is that width times the image's pixel height over its pixel width.
 
 A module is ready to publish when `grep -l restrictedimage source/{module}-*.ptx` finds nothing. `publish.py` refuses to publish a target until then (see [Publishing](building.md#publishing-scriptspublishpy)). To clear a placeholder, put an openly licensed image in `external/` and go back to `<image source="…"/>`.
 
@@ -211,10 +211,10 @@ Worked example: the word-length table in `palabras-ws-espanglishemos.ptx`.
 ## latex-image and TikZ
 
 ### TikZ pictures live in `source/tikz/` as separate `.tex` files
-Each picture is its own `\begin{tikzpicture}…\end{tikzpicture}` file under `source/tikz/`, included in the `<latex-image>` as text:
+Each picture is its own `\begin{tikzpicture}…\end{tikzpicture}` file under `source/tikz/`, included in the `<latex-image>` as text. The `<image>` has no `width`, because [it does nothing](#a-latex-image-keeps-its-native-size):
 
 ```xml
-<image width="70%">
+<image>
   <latex-image>
     <xi:include parse="text" href="tikz/diaMuertos-tree.tex"/>
   </latex-image>
@@ -261,7 +261,15 @@ A TikZ picture can include an image file with `\includegraphics{external/name.pn
 `source/tikz/tikz-tester.tex` is a `standalone` document that `\input`s the shared preamble and one picture file. Point its `\input` at the picture you are editing and run `pdflatex tikz-tester.tex` inside `source/tikz/` to render just that picture, without building the whole target. It uses the same `tikzPreamble.tex` as the build, so the preview matches the book's image. Its `.pdf`/`.log`/`.aux` are gitignored.
 
 ### A `<latex-image>` keeps its native size
-`@width`/`@margins` on the `<image>` do nothing, in print or in HTML, so leave them out. To resize a picture, change the settings in its TikZ code. Stock PreTeXt wraps every latex-image in `\resizebox{\linewidth}{!}{…}`, stretching the whole picture (fonts, line widths, mark sizes and all) to fill the column whatever size it was drawn — so absolute lengths never come out at the size you set. `custom-latex.xsl` overrides that (see [its comments](../xsl/custom-latex.xsl)): in **print** the picture is centred at native size and nothing is scaled, so sizing lives entirely in the image code — a pgfplots `width=`/`height=`, or the cm coordinates of a hand-drawn TikZ box — and `@width`/`@margins` no longer touch it. A picture wider than the text block overflows the margin instead of shrinking (watch the compile log for `Overfull \hbox`), which is deliberate: native size, visible when it is too big. **In HTML** every picture of a book gets the same scale, chosen so that normal text in a picture is as large as the text of the page (see the comments in [`custom-common.css`](../external/css/custom-common.css)). A picture too wide for its place shrinks to fit, and its text with it. A picture at most 13 cm wide fits the page column in both books.
+Do not put `width` or `margins` on the `<image>` of a TikZ picture. They do nothing, on the web or in print. (They do work on an image file, as in `<image source="photo.jpg" width="80%">`.)
+
+**To make a picture bigger or smaller, change the sizes in its TikZ code**: a pgfplots `width=`/`height=`, the settings at the top of the file, or the cm coordinates of a drawing.
+
+- **In print**, the picture is centred and has the size that its code gives it. Nothing is scaled. A picture wider than the text block goes over the margin instead of shrinking, on purpose, so that you can see it is too big. Look for `Overfull \hbox` in the compile log.
+- **On the web**, all the pictures of a book have the same scale, chosen so that normal text in a picture is as large as the text of the page (see the comments in [`custom-common.css`](../external/css/custom-common.css)). A picture too wide for its place shrinks to fit, and its text with it. A picture at most 13 cm wide fits the page column in both books.
+- **In a `<sidebyside>`**, `widths` sets the size of the panels, not of the picture. If the panel is narrower than the picture, the picture goes over the edge in print, and shrinks on the web.
+
+Stock PreTeXt does the opposite: it stretches every picture to fill the width it is given, with its text and its lines, so no length comes out as written. We override that in [`custom-latex.xsl`](../xsl/custom-latex.xsl) and in the CSS.
 
 ### Keep the normal text size in pictures
 Do not change the font size in a TikZ picture (`\small`, `\large` and so on) without a good reason. The main one is text that does not fit at the normal size. Pictures keep their native size, so normal text matches the page and the other pictures.
@@ -425,6 +433,7 @@ These problems build without any error but drop or wrongly render content. They 
 | A credit/attribution is missing from the **PDF** | it was put in an assemblage (discarded in print) | [TODOs](#todos-and-assemblages) |
 | An `<icon>` renders as an empty box | name not in the closed 22-name list | [Images & media](#images-and-media) |
 | A table ignores its width | `@width` in HTML without the CSS rule, or inside `<sidebyside>`; print needs `col/@width` on `<p>` cells | [Tables](#tables) |
+| A TikZ picture does not change size | `width` on its `<image>` does nothing; change the sizes in its code | [Native size](#a-latex-image-keeps-its-native-size) |
 | Text in a table cell disappears | the cell has a `<line>` and other text next to it | [Tables](#tables) |
 | A `<credit>` renders nowhere | `title`/`author` mixed with `role`/`entity` | [Authors & credits](#authors-and-credits) |
 | An author's institution is missing on the title page | bare `<institution>` not nested in `<affiliation>` | [Authors & credits](#authors-and-credits) |

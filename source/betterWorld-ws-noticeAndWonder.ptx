@@ -10,7 +10,7 @@
       <image source="betterWorld-thinkingBoy.png" decorative="yes"/>
     </sidebyside>
 
-    <image width="95%">
+    <image>
       <latex-image>
         <xi:include parse="text" href="tikz/betterWorld-dietsBars.tex"/>
       </latex-image>

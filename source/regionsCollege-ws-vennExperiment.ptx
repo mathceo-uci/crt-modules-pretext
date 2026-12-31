@@ -32,7 +32,7 @@
   <exercise xml:id="ex-label-venn">
     <statement>
       <p><alert>Label</alert> the Venn diagram. How many regions / sets / categories of people do you see?</p>
-      <image width="60%">
+      <image>
         <latex-image>
           <xi:include parse="text" href="tikz/regionsCollege-vennABC.tex"/>
         </latex-image>

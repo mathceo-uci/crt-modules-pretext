@@ -18,7 +18,7 @@
             <li><p>Year 2050: <fillin characters="6"/> %</p></li>
           </ul>
         </p>
-        <image width="95%">
+        <image>
           <latex-image>
             <xi:include parse="text" href="tikz/betterWorld-literacyAxes.tex"/>
           </latex-image>

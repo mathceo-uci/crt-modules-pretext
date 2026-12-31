@@ -72,7 +72,7 @@
     <p>Using the correct matching, someone created the following graph to relate the 20 phrases in the lists. Each point represents a pair of corresponding phrases from the two languages.</p>
 
     <!-- <image source="palabras-tagalog-graph.png" width="80%"/> -->
-    <image margins="0%">
+    <image>
       <shortdescription>A scatter plot titled "Comparing lengths of phrases English (ENG) Vs. Tagalog (TAG)", with the length of the phrase in English on the horizontal axis (0 to 50) and the length of the phrase in Tagalog on the vertical axis (0 to 50). Twenty points rise roughly along a line, with one point around (29, 49) standing above the others.</shortdescription>
       <latex-image>
         <xi:include parse="text" href="tikz/palabras-graph.tex"/>

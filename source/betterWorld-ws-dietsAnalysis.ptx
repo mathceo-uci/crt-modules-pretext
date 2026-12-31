@@ -3,7 +3,7 @@
   <title>Healthy Diets: Analysis</title>
   <introduction>
     <p>Share of population that <em>cannot</em> afford a healthy diet, 2021</p>
-    <image width="95%">
+    <image>
       <latex-image>
         <xi:include parse="text" href="tikz/betterWorld-dietsBarsValues.tex"/>
       </latex-image>
@@ -20,7 +20,7 @@
         <p>We want 60.5% of 27.2. Approximating (use 60% or 3/5), 3/5 of 27.2 is about <m>(60+21+0.6)/5 = 12+4+(1.6/5) = 16+0.32 = 16.32</m>. So the answer is about 16.4. (If we want to be exact: 0.5% of 27.2 is half of 0.272, or 0.136. So the answer is <m>16.32 + 0.136 = 16.456</m> million.)</p>
         <p>Note: it is acceptable to round 60.5 to 60. But have students say that the answer is (slightly larger than 16.32)</p>
         <p>Note: ask students to draw a tape diagram or similar visual to show their answer.</p>
-        <image width="35%">
+        <image>
           <latex-image>
             <xi:include parse="text" href="tikz/betterWorld-tapeCameroon.tex"/>
           </latex-image>
@@ -38,7 +38,7 @@
       </statement>
       <solution>
         <p>Since the question is about people that could afford, we work with <m>100 - 74.1 = 25.9</m>% (close to 1/4). So the answer is close to <m>(1/4)(1.4)</m>, which is 0.35 billion. For a better approximation, 0.9% is close to 1%, and 1% of 1,400,000,000 is 14,000,000, so the answer is close to 350,000,000 + 14,000,000 = 364,000,000.</p>
-        <image width="30%">
+        <image>
           <latex-image>
             <xi:include parse="text" href="tikz/betterWorld-tapeIndia.tex"/>
           </latex-image>

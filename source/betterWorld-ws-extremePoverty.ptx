@@ -36,7 +36,7 @@
             <shortdescription>Matching diagram. Years on the left: 1990, 2000, 2010, 2019. Percentages on the right, in a different order: 9.1%, 38.0%, 16.3%, 29.3%. Below them, 2045 is already joined to a blank percentage.</shortdescription>
           </image>
         </sidebyside>
-        <image width="95%">
+        <image>
           <latex-image>
             <xi:include parse="text" href="tikz/betterWorld-povertyAxes.tex"/>
           </latex-image>

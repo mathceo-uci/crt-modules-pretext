@@ -59,7 +59,7 @@
         </sidebyside>
       </statement>
       <solution>
-        <image width="55%">
+        <image>
           <latex-image>
             <xi:include parse="text" href="tikz/regionsCollege-vennTraitsSolution.tex"/>
           </latex-image>

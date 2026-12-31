@@ -20,7 +20,7 @@
     <chapter xml:id="chap-can-you-count-them">
       <title>Can You Count Them? (60 min)</title>
       <introduction>
-        <image decorative="yes" width="60%">
+        <image decorative="yes">
           <latex-image>
             <xi:include parse="text" href="tikz/regionsCollege-vennFilled.tex"/>
           </latex-image>

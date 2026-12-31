@@ -13,7 +13,7 @@
 
   <page>
   <p>
-    <image width="50%">
+    <image>
       <latex-image>
         \begin{tikzpicture}
           \fill[rounded corners=14pt, fill=yellow!20] (0,0) rectangle (7,7);
