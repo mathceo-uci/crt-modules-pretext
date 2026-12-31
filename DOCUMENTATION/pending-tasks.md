@@ -11,6 +11,10 @@
   - Two things to decide first: what the credit line should say, and whether to keep or remove the PreTeXt, Runestone, and MathJax logos.
 
 
+## Publishing and scripts (all modules)
+- [ ] **Publish again the modules published before 2026-12-29.** Leaving out the TODO notes could make a picture go missing, with no error, on any page with a diagram after a note. `publish.py` now makes the missing pictures.
+- [ ] **Try `scripts/watch.py` on Windows.** It is written to work there, but has only been tested on a Mac.
+
 ## Handouts built from the source (all modules)
 - [ ] (Maybe later; it adds a new moving part) **Build some handout PDFs from the source instead of exporting them from Google Slides**, so a handout cannot drift from the book. Not started. Notes for whoever picks this up:
   - Picture handouts (such as the Time and Togetherness large graphic, graph cards and solution cards) would be standalone LaTeX files that reuse the book's picture code and data, with only their Settings changed. A script, or a step in `publish.py`, would compile them with pdflatex into `external/`. Each file can have its own page size, such as 11x17.
@@ -74,6 +78,7 @@ The first draft has both books and all five worksheets. It follows the TG and SW
 The first draft has both books and all four worksheets. It follows the TG and SW PDFs. The TG deck also has notes, outside the slides, about a revised "Ready" version of the deck; they are not used, and neither is the Spanish workbook. Most open questions are TODO notes in the Teaching Guide. The other tasks are:
 - [ ] Add a cover, `external/ndebeleArt-cover.pdf`. Until it exists, `publish.py` publishes the Student Workbook PDF without one. Credit it in the SW image attributions (see [Image attributions](conventions.md#image-attributions-appendix-image-attributions)).
 - [ ] Check the pictures recreated in TikZ against the slides. Still to check by the editor: the logical progression diagram of Part 1, and shape 8. The others have a TODO note for AF.
+- [ ] **Before publishing**, find sources for the claims in "Symbolism, function, and meaning" (`sec-africa`), such as the meanings of the colors, or remove them. A TODO note there lists them, but the published site leaves out the notes and keeps the claims.
 - [ ] Decide what to do with shape 8. It is in the solutions and the teacher notes, but not in the workbook or the cards.
 - [ ] Write the missing solutions: the extra shape cards 11 to 20, and topic card 2.
 - [ ] Consider building the handouts from the source (see [Handouts built from the source](#handouts-built-from-the-source-all-modules)): the topic cards as a PreTeXt `<handout>`, and the shape cards, extra shape cards and mini murals as standalone LaTeX files. For now a correction has to be made in Google Slides and exported again.
