@@ -17,7 +17,7 @@ Source slides bold or color text for many different reasons — never map "looks
 - `<em>` — inline emphasis. (PreTeXt has no `<strong>`; `<em>` is the only emphasis element.)
 - Words in another language — use `<em>` too, not `<foreign>`: with Spanish text, `<foreign>` makes pdflatex stop with an error.
 - `<alert>` — **only** genuine inline alerting (a key warning/equation). Never for headings or labels.
-- Headings and labels are structure, not emphasis — use a `<title>`. This covers prompt labels ("Key principles:", "Example:", "Discuss:") via `<paragraphs><title>...</title>`, and a list item's lead-in label (e.g. the `sec-introduction` discussion aspects "Longest word", "Where is Spanish spoken?") via `<li><title>...</title><p>...</p></li>` — never `<li><p><term>...:</term> ...</p></li>`.
+- Headings and labels are structure, not emphasis — use a `<title>`. This covers prompt labels ("Key principles:", "Example:", "Discuss:") via `<paragraphs><title>...</title>`, and a list item's lead-in label (e.g. the `sec-introduction` discussion aspects "Longest word", "Where is Spanish spoken?") via `<li><title>...</title><p>...</p></li>` — never `<li><p><term>...:</term> ...</p></li>`. When every item has a short label, see [Lists of short labels](#lists-of-short-labels).
 - When unsure, prefer `<term>`/`<em>` over `<alert>`.
 
 ### Don't hard-code numbers or list markers
@@ -32,6 +32,12 @@ An unmarked `<ol>` inside an exercise prints `1. 2. 3.`, so its items read as mo
 A list always goes inside a `<p>`, never directly in the `<exercise>` or its `<statement>`. PreTeXt warns about a list placed there.
 
 In an exercise with tasks, `workspace` goes on each task. A task's box has the height you give it, while an exercise's box grows to fill the page, so choose heights that fit the page (see [Response and workspace](#response-and-workspace)).
+
+### Not every worksheet page is an exercise
+Use `<exercise>` when the page needs something it gives: a number, a writing box, a solution, or something to link to. A page that is one single activity, such as a sheet to fill in, can go directly in the `<page>`. Worked example: `citiesRadar-ws-dreamCity.ptx`.
+
+### Lists of short labels
+For a list where each item is a short label and its explanation, use a `<dl>`. The labels line up in a column of their own. Put the list in its own `<p>`, not in the paragraph of the sentence before it, so that there is some space above it. Worked example: "City awards" in `citiesRadar-tg.ptx`. If the labels are short and the texts long, `<dl width="narrow">` gives the texts more room.
 
 ### Breakdown lists
 A Breakdown is a **description list** (`<dl>`, wrapped in a `<p>`), one `<li>` per activity. The `<title>` (the term) is the activity's live number — `<xref ref="sec-…" text="type-global"/>`, which renders "Activity N.N". The definition is the section title in its own `<p>` (`<xref ref="sec-…" text="title"/>`), then the summary in one or more further `<p>`s. When the summary is genuinely multi-point, make it a `<ul>` — and keep that `<ul>` inside the *same* `<p>` as the title-xref (a `<ul>` split off as its own paragraph is the silent-drop trap; see [TODOs](#todos-and-assemblages)). Worked example: any chapter `<introduction>` in `diaMuertos-tg.ptx`.
@@ -75,6 +81,9 @@ Bare `<image>` without a `<figure>` wrapper. `<figure>` adds "Figure x.y.z" numb
 
 #### `decorative="yes"` for purely ornamental images
 `<image decorative="yes" source="…"/>` marks an image as carrying **no information** — a divider, flourish, or repeated ornament — so HTML emits empty alt text (`alt=""`), or `aria-hidden="true"` for an SVG/interactive image, and a screen reader skips it entirely. This is an accessibility decision, not a shortcut: mark an image decorative **only** when it truly conveys nothing a reader would miss, never to skip alt text for a meaningful image (which silently hides real content from assistive-technology users). Rule of thumb: if removing the image would lose any information, it is not decorative — give it a `<shortdescription>` instead.
+
+#### Several images in a row, at the same height
+In a `<sidebyside>`, give each image a width proportional to its width divided by its height. Then all of them have the same height. Worked example: the three vehicles in `citiesRadar-ws-vehicles.ptx`.
 
 #### Restricted images: `\restrictedimage` placeholders
 An image whose license does not allow sharing never goes in `external/`. The file is kept outside this repository, in a local folder of your choice, and the `.ptx` gets a gray box of the same printed size in its place — the `\restrictedimage` command, defined in `source/tikz/tikzPreamble.tex`. Keep the real image's `<shortdescription>` or `decorative="yes"` on the `<image>`:
@@ -159,10 +168,11 @@ A table's width is set in **completely different ways in HTML and print**, and s
 
 **Print — the width comes from `col/@width`; `tabular/@width` is ignored completely.** The catch is that a column's width only takes hold on cells that contain a `<p>`, and the decision is made per *cell*, not per column (core keys on `test="p"`). A `<p>` cell becomes a fixed `m{width}` column that wraps to that width; a plain cell becomes an auto `l`/`c`/`r` column that ignores the width and stretches to its own content. So a single plain cell defeats the width for its whole column. **To hold a column to its `col/@width` in print, wrap every body cell in that column in a `<p>`** — setting it on one row is not enough.
 
-Three more silent traps:
+Four more silent traps:
 - A `<col>` with no `@width` counts as 20%.
 - A header cell that does not fit on one line goes in a `<p>`, so that it wraps to its column. Put `<nbsp/>` between words that should stay together. Stock PreTeXt loses the bold of such a header in print; the repo's [`custom-latex.xsl` override](customizations.md#print--latex-emitted-latex-overrides-xslcustom-latexxsl) keeps it. Worked example: the table in `ndebeleArt-ws-symmetryTable.ptx`.
 - Avoid `<line>` in a cell. A `<line>` never wraps, so a long one makes the table too wide, and `rowstretch` spreads the lines apart in print. A cell with a `<line>` must hold only `<line>`s: any other text in it disappears, in print and on the web.
+- In a `<sidebyside>`, leave a gap between the table and the panel next to it, as in `widths="56% 40%"`. With `60% 40%` the text can touch the table in print, even if the web looks fine.
 
 Worked example: the two side-by-side tables in `palabras-ws-letsReadTagalog.ptx`.
 
@@ -194,7 +204,7 @@ The value multiplies the normal row height. Only that table changes: the repo's 
 `rowstretch` is not a PreTeXt attribute, so three things follow silently:
 - HTML ignores it, and rows there keep their usual height. Empty write-in rows still need `<nbsp/>` in every cell (see [Empty rows](#empty-rows)).
 - Schema validation flags it as unknown. The build does not care.
-- Inside a `<sidebyside>` the table goes through the side-by-side override instead, and `rowstretch` may have no effect there. Check the PDF.
+- Inside a `<sidebyside>` it works too, but a table that is too wide for its panel is then shrunk to fit, text included.
 
 Worked example: the word-length table in `palabras-ws-espanglishemos.ptx`.
 
@@ -233,11 +243,19 @@ The contents of `<latex-image>`, `<latex-image-preamble>`, and the LaTeX macro b
 The shared preamble is `source/tikz/tikzPreamble.tex`. It gets loaded by `docinfo.ptx`'s `<latex-image-preamble>`, so all picture setup is defined in one file.
 It loads packages and libraries, defines global colors (like `treeblue`) and settings that several pictures of a module share (like the Regions & College Venn diagrams), and sets Lato as the font (see "`<latex-image>` text renders in Lato" below).
 
-Put colors, styles and small figures that more than one picture uses here, not in a setup file next to the pictures. That way a common style can grow across modules. Look here before you define a new color or arrow. Every picture in every module loads this file, so:
+Put colors, styles and small figures that more than one picture uses here, not in a setup file next to the pictures. That way a common style can grow across modules. Look here before you define a new color or arrow. Use the shared commands also for a picture that is a small variation: if a command almost fits, add an option to it instead of copying its code.
+
+Every picture in every module loads this file, so:
 
 - Give each new name a prefix that says what it is for, such as `move` in `movearrow`.
 - Do not set general options, such as `node distance`, for all pictures. Put them in a named style that a picture asks for, as in `\begin{tikzpicture}[movehouses]`.
 - After a change, build with `-g` (see [Asset (re)generation](building.md#asset-regeneration)).
+
+### Names of styles in a picture
+Styles that only one picture uses go in the options of its `\begin{tikzpicture}`. Do not name them after a TikZ option, such as `grid`, `shape`, `step` or `left`: that replaces the option, and the picture fails to build. Use a longer name, such as `smallgrid`.
+
+### Images inside a picture
+A TikZ picture can include an image file with `\includegraphics{external/name.png}`. The file has to be in `external/`, because PreTeXt copies that folder to where it runs LaTeX, and it does not copy `source/tikz/`. Credit it like any other image. Worked example: the icons in `citiesRadar-blankDreamCity.tex`.
 
 ### Preview a picture with `tikz-tester.tex`
 `source/tikz/tikz-tester.tex` is a `standalone` document that `\input`s the shared preamble and one picture file. Point its `\input` at the picture you are editing and run `pdflatex tikz-tester.tex` inside `source/tikz/` to render just that picture, without building the whole target. It uses the same `tikzPreamble.tex` as the build, so the preview matches the book's image. Its `.pdf`/`.log`/`.aux` are gitignored.
@@ -249,7 +267,11 @@ Put colors, styles and small figures that more than one picture uses here, not i
 Do not change the font size in a TikZ picture (`\small`, `\large` and so on) without a good reason. The main one is text that does not fit at the normal size. Pictures keep their native size, so normal text matches the page and the other pictures.
 
 ### Place things relative to each other
-Avoid fixed coordinates and measured lengths in a TikZ picture. Describe how its parts relate instead: this goes below that, this starts where that ends. Then the picture still fits together when a text or a size changes. Put the few sizes that remain in the settings at the top of the file, and explain in a comment any number whose value is not obvious. Worked example: the logical progression styles in `tikzPreamble.tex`, used by `ndebeleArt-logicalProgression.tex`.
+Avoid fixed coordinates and measured lengths in a TikZ picture. Describe how its parts relate instead: this goes below that, this starts where that ends. Then the picture still fits together when a text or a size changes. Put the few sizes that remain in the settings at the top of the file, and explain in a comment any number whose value is not obvious. Worked example: the logical progression styles in `tikzPreamble.tex`, used by `ndebeleArt-logicalProgression.tex`. To test a picture, change a size or add a row, and check that everything else still fits.
+
+For rows of nodes, use a chain (`start chain=going below`, and `on chain` for each node): TikZ puts each node below the one before it and names them, so nothing has to be counted. Worked example: the City Olympics commands in `tikzPreamble.tex`.
+
+To line up words next to each other, use the anchors `base`, `base west` or `base east`. The others line up the middle of the words, so a word with a letter like "p" sits higher.
 
 A picture redrawn from a slide does not have to match it exactly. Prefer simple code that is easy to change.
 
@@ -263,6 +285,8 @@ Set once in the shared `tikz/tikzPreamble.tex` (`\usepackage[default]{lato}`), w
 
 ### TikZ response/write-in boxes
 Use the shared `workspaceboxstyle` defined in `tikz/tikzPreamble.tex` (which `docinfo.ptx` loads via its `<latex-image-preamble>`): `\draw[workspaceboxstyle] (0,0) rectangle (6,0.7);`. Never hardcode the fill inline — always use the named style so the box stays consistent across all modules. The print write-in workspace box (`\workspacebox`) uses the same style, so editing the `\tikzset` in `tikz/tikzPreamble.tex` changes both.
+
+Use it only for boxes that students write in. If a box means something else, such as a city in a diagram, give it its own style and colors, even if they look the same. Then it does not change when the write-in boxes do. Worked example: `citiesRadar-tournament.tex`.
 
 ## xref constraints
 
@@ -322,7 +346,7 @@ The one exception is the cover of a Student Workbook. It comes first and has no 
 
 A listed entry's fields are set by the image's licence, not a house style. The element set follows the legal status; matching entries then look alike on their own. Three tiers get an entry (Hawaii's appendix is the worked example); the fourth is the unlisted case the top note covers:
 
-- **CC BY / SA / NC**: full TASL: title (linked to source), author, and the licence *name linked to its deed*. Dropping any is a licence violation.
+- **CC BY / SA / NC**: full TASL: title (linked to source), author, and the licence *name linked to its deed*. Dropping any is a licence violation. If you changed the image, say so after the author: "cropped".
 - **Public domain / CC0**: title linked to source, then `Public domain`. Author only if known (omit it for an unattributed CC0 vector — the licence waives it); no licence link needed. E.g. `<url href="…source…" visual="commons.wikimedia.org">Waikiki Beach, Diamond Head, O'ahu</url> (1928) by D. Howard Hitchcock. Public domain.`
 - **AI-generated (no copyright holder)**: a *disclosure*, not a credit: name the tool and year, no source, no licence. E.g. `Image generated with Google Gemini, 2026.` Add `and edited by …` when a human edited it (that edit is the only copyrightable part).
 - **Original project work (authored, non-AI)** — *not listed individually*: a diagram, chart, or illustration the team drew itself, from no external source (`<latex-image>`/TikZ included). These are covered wholesale by the top note, not given per-image entries. The exception is a piece whose *author should be named* (a specific contributor) — that one gets a listed entry crediting the person.

@@ -191,9 +191,9 @@
     <!-- Only the LaTeX output changes; HTML ignores @rowstretch, and    -->
     <!-- rows there keep their usual height. The attribute is not in     -->
     <!-- the PreTeXt schema, so validation flags it; the build does      -->
-    <!-- not care. A tabular inside a sidebyside goes through other      -->
-    <!-- templates (see the sidebyside-tabular override above) and may  -->
-    <!-- not be caught here.                                            -->
+    <!-- not care. In a sidebyside this template is used instead of the  -->
+    <!-- sidebyside-tabular override above, so PreTeXt's \resizebox      -->
+    <!-- stays: a table too wide for its panel is shrunk to fit.         -->
     <!-- =============================================================== -->
     <xsl:template match="tabular[@rowstretch]">
       <xsl:text>\begingroup\renewcommand{\arraystretch}{</xsl:text>

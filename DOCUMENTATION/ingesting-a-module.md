@@ -25,7 +25,7 @@ This is the method that has worked well — follow it when ingesting a new sourc
 2. **Copy an existing module as the structural template.**
    `diaMuertos` is the most complete reference for book roots, frontmatter, module intro, worksheets, and `project.ptx` targets.
    Mirror its patterns instead of inventing structure.
-   Chapters map to the source "Parts"; each activity `<section>` `<xi:include>`s one worksheet.
+   Chapters map to the source "Parts"; each activity `<section>` `<xi:include>`s one worksheet. If an activity has several workbook pages, they are the `<page>`s of that worksheet.
 
 3. **Extract the PDF images for reference first.**
    Keep the source PDF outside this repository, in a local folder of your choice.
@@ -51,6 +51,11 @@ This is the method that has worked well — follow it when ingesting a new sourc
    **By default every ingested image is restricted:** the `.ptx` gets a `\restrictedimage` placeholder at the image's printed size, never `<image source="…"/>` (see [Restricted images](conventions.md#restricted-images-restrictedimage-placeholders)).
    An image moves to `external/` only after its license is checked and allows sharing.
    If the source folder has an image map that gives each picture a checked license, those pictures go straight into `external/`, with their credits in the image attributions appendix. Take the files from the slide deck's media where they have a higher resolution than the PDF's.
+   A handout exported from Google Slides can be very large. This makes it smaller and keeps its links (check a page afterwards):
+   ```bash
+   gs -q -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -dPDFSETTINGS=/ebook -dAutoFilterColorImages=false \
+      -dColorImageFilter=/DCTEncode -dColorImageResolution=150 -sOutputFile=small.pdf large.pdf
+   ```
 
 4. **Build the full structure in one pass, filled with verbatim source text — not empty shells.**
    Do the **whole module at once** (every chapter and worksheet), not one chapter at a time.
@@ -80,12 +85,21 @@ This is the method that has worked well — follow it when ingesting a new sourc
    Unknown video IDs (`youtube="TODO"`), graph rendering (TikZ vs image), image attributions, SW page references, and source typos/inconsistencies are flagged and resolved in a later pass.
 
 9. **Check the draft against [`conventions.md`](conventions.md) before handing it off.**
-   Go through the new files once more, looking for these mistakes in particular:
+   First compare the text with the source by script: split the text of each PDF page into sentences, and list the ones that are not in the `.ptx` files. Each one should be a heading, a caption, a corrected typo, or a deliberate change.
+   Then go through the new files once more, looking for these mistakes in particular:
    - A definition is a `<definition>`, not a quotation or a note.
    - `<term>` marks a word being introduced, `<alert>` a key phrase in bold, `<em>` other emphasis. Slide styling (italics, colors, capitals) is not emphasis.
    - A label at the start of a list item ("Voting:") is the item's `<title>`, or an `<alert>` if it is part of the sentence; it is never plain text.
    - No `<tabular>` used only for layout: a fill-in list is a `<ul>`, and two lists side by side are a `<sidebyside>`.
    - Every TODO renders (see [TODOs](conventions.md#todos-and-assemblages)), and every worksheet is numbered.
+
+10. **Before publishing, check that the source is right.** This can be a later pass, after the draft. The published site leaves out the TODO notes but keeps the text, so a wrong claim would reach students. Do this for the handouts too, not only for the books.
+    - **It agrees with itself**: times, names and rules are the same on every page, and in the Student Workbook.
+    - **The rules work**: follow each game with its highest and lowest numbers. In Cities in Your Radar, a score could reach 13 on a chart that ends at 10.
+    - **The links work**: open every link and read the title of the page. Some links look right but open another article.
+    - **The facts are true and current**: find a source for each claim about a real place, person or program. Search for the claim itself, even if its link works.
+
+    Write what you find in a TODO, with the source and a suggested correction, and add a "Before publishing" task to [`pending-tasks.md`](pending-tasks.md).
 
 ## Faithful ingestion: flag any non-verbatim text with `[[[ … ]]]`
 

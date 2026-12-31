@@ -34,8 +34,8 @@ Print/PDF only. PreTeXt exports the LaTeX for the modules with its own preamble,
 
 Used only where a fix must change the LaTeX PreTeXt exports because a `customPreambleLate.tex` override would not work. See [`xsl/custom-latex.xsl`](../xsl/custom-latex.xsl) — its comments explain each override.
 
-- **latex-images print at native size**: drops stock's `\resizebox{\linewidth}{!}` wrapper so absolute sizes hold, and centers the picture whatever `@width` and `@margins` say. → [latex-images](conventions.md#latex-image-and-tikz)
-- **Side-by-side tables keep their type size**: drops stock's `\noindent\resizebox` around `tabular[ancestor::sidebyside]`. → [tables](conventions.md#tables)
+- **latex-images print at native size**: drops stock's `\resizebox{\linewidth}{!}` wrapper so absolute sizes hold, and centers the picture whatever `@width` and `@margins` say. In a side-by-side it adds no space above the picture, so `valign="top"` lines it up with the text. → [latex-images](conventions.md#latex-image-and-tikz)
+- **Side-by-side tables keep their type size**: drops stock's `\noindent\resizebox` around `tabular[ancestor::sidebyside]`, except for a table with `rowstretch`. → [tables](conventions.md#tables)
 - **Visible task/inline workspace boxes**: `mode="workspace"` emits `\workspacebox` instead of stock's invisible `\rule`. This `\workspacebox` is then styled in [`external/latex/customPreambleLate.tex`](../external/latex/customPreambleLate.tex).
 - **Chapters open on any page** (`openany`): the `sidedness` template appends `openany` to `\documentclass`, so a chapter starts on the next page rather than being forced onto a recto (which the publication file's `open-odd` cannot switch off).
 - **Taller rows for one table** (`@rowstretch`): wraps any `tabular` that carries `rowstretch="1.5"` in a group that sets `\arraystretch` locally, so only that table stretches (a preamble `\arraystretch` would stretch every table). LaTeX only; HTML ignores the attribute. → [tables](conventions.md#tables)
