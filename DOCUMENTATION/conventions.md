@@ -270,7 +270,7 @@ Use the shared `workspaceboxstyle` defined in `tikz/tikzPreamble.tex` (which `do
 - **A file shared by more than one book cannot `<xref>` a module-specific id.** Any `<xref>` in a shared file (`aboutMathCEO.ptx`, `copyright.ptx`, a `{module}-ws-*.ptx` used by both the TG and SW) must point to an id that exists in *every* book that includes it, or the build fails with "uses references … that do not point to any target". Section titles and other module-specific references must be plain text in shared files. This bit `palabras-sw-web` once (fixed Aug 2026 — two `<xref>`s to a TG-only subsection in a shared worksheet made plain text).
 - **Prefer pulling titles via `<xref ref="..." text="title"/>` over retyping them.** Whenever text refers to a titled element defined elsewhere (a section, exercise, `<li>`, etc., possibly in an `xi:include`d file), use `<title><xref ref="..." text="title"/></title>` instead of duplicating the title string. Requires an `xml:id` on the target. Keeps references in sync if the source title changes.
 - **Render a bare section number** (e.g. "1.1") with `<xref ref="sec-x" text="global"/>`. A bare `<xref ref="sec-x"/>` uses the project's `type-global` default, which renders "Section 1.1" (with the type word).
-- **Link to an exercise with `text="type-local"`** when the text is in the same activity as its worksheet: it renders "Exercise 2". From another activity, use `text="type-global"`, which renders the full number: "Exercise 1.2.1.3".
+- **Link to an exercise with `text="type-local"`** when the text is in the same activity as its worksheet: it renders "Exercise 2". From another activity, use `text="type-global"`, which renders the full number: "Exercise 1.2.1.3". For how much a link should say, see [Pointing teachers to a worksheet or an exercise](#pointing-teachers-to-a-worksheet-or-an-exercise).
 
 Related: hard-coded cross-references in source prose should be flagged for conversion to `<xref>` — see [Elements and semantics](#elements-and-semantics) and [TODOs](#todos-and-assemblages).
 
@@ -286,8 +286,12 @@ Each TG Materials list opens with the module's Student Workbook, both formats, o
 
 Web folder is the `{module}-workbook` that `publish.py` writes; PDF is `{module}-sw.pdf` at the site root.
 
-### Pointing teachers to a worksheet
-In Teaching Guide text, write "the Student Workbook page for" and then a link to the worksheet, never a page number: `Point students to the Student Workbook page for <xref ref="hawaii-ws-lengths" text="type-global-title"/>`.
+### Pointing teachers to a worksheet or an exercise
+Use a link, never a page number, and keep it short. Add only what the reader needs to find the place:
+
+- **On the same page**: the number is enough. Write "Exercise 2" (`text="type-local"`), or "Worksheet 2.1.1" (`text="type-global"`) for a worksheet without exercises: `Launch <xref ref="ex-new-vehicle" text="type-local"/> in teams of 2`.
+- **The activity has several worksheets**: also say which one, as in "Exercise 2 of Worksheet 1.2.1".
+- **On another page**: use the full number (`text="type-global"`), such as "Activity 1.2". Add the title (`text="type-global-title"`) only if the sentence is not clear without it.
 
 ### Material / BLM links
 Use `(<url href="external/{module}-blm-{name}.pdf">pdf</url>)` in the Materials list (diaMuertos style; `external/` is the folder itself), and repeat the link at the manipulative's point of use in the activity body when it has one.
