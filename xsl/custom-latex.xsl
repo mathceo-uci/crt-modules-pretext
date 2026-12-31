@@ -100,6 +100,15 @@
         <xsl:text>\end{center}%&#xa;</xsl:text>
     </xsl:template>
 
+    <!-- In a side-by-side, \centering instead of the center environment. -->
+    <!-- That environment adds space above the picture, so with           -->
+    <!-- valign="top" the picture started lower than the text next to it. -->
+    <xsl:template match="image[latex-image][ancestor::sidebyside]" mode="image-inclusion" priority="1">
+        <xsl:text>{\centering%&#xa;</xsl:text>
+        <xsl:apply-templates select="latex-image"/>
+        <xsl:text>\par}%&#xa;</xsl:text>
+    </xsl:template>
+
     <!-- The image's @width and @margins do nothing in print. PreTeXt    -->
     <!-- puts every image in a box of that width. The picture inside     -->
     <!-- keeps its native size, so in a narrower box it would stick out  -->
