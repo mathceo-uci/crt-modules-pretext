@@ -1,0 +1,15 @@
+% Empty radar chart for the dream city. Students choose the category at the
+% bottom and write it in the box. \radarblank is in tikzPreamble.tex.
+\begin{tikzpicture}[radar=4.6cm]
+  \def\radarstart{126}% so that the category without a name is at the bottom
+  \radarblank{Freedom, Teen-friendly, Nature, {}, Safety}
+  % The icons, next to the labels
+  \def\icon#1{\includegraphics[width=1cm]{external/citiesRadar-icon#1.png}}
+  \node[above=-1mm of label1] {\icon{Freedom}};
+  \node[above=-1mm of label2] {\icon{TeenFriendly}};
+  \node[below=-1mm of label3] {\icon{Nature}};
+  \node[below=-1mm of label5] {\icon{Safety}};
+  \node[workspaceboxstyle, minimum width=5cm, minimum height=0.9cm, below=2mm] (own) at (270:10) {};
+  \draw[{Stealth}-, line width=0.8pt, shorten <=1mm] (own.east) to[bend right=30] ++(1.2cm,0.5cm)
+    node[above] {decide!};
+\end{tikzpicture}

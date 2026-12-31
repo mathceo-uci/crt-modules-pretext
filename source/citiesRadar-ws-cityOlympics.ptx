@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="citiesRadar-ws-cityOlympics" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>The City Olympics</title>
+  <page>
+    <image>
+      <latex-image>
+        <xi:include parse="text" href="tikz/citiesRadar-olympicsBlank.tex"/>
+      </latex-image>
+      <shortdescription>Sheet to fill in with the cities of the tournament and their results.</shortdescription>
+      <description>
+        <p>The sheet has three columns, one for each group: A, B and C. From top to bottom, each column has:
+          <ul>
+            <li><p>four boxes for the cities of the group, each with a small box for its rank</p></li>
+            <li><p>two boxes for a match: 1A and 2B, 1B and 2C, or 1C and 2A</p></li>
+            <li><p>a box for the winner, one of the final three, and a small box for its place in the final</p></li>
+          </ul>
+        </p>
+      </description>
+    </image>
+
+    <assemblage component="TODO">
+      <title>check Tikz redrawn sheet</title>
+      <p>Compare with SW p. 4. Delete this note if it looks ok.</p>
+    </assemblage>
+
+    <assemblage component="TODO">
+      <title>The small charts BELOW are new</title>
+      <p>AF, they are not in the source (SW p. 4). They help students compare the 16 cities, but if a score changes in the city charts, it has to change here too. Delete this note if they look ok.</p>
+    </assemblage>
+
+    <image>
+      <latex-image>
+        <xi:include parse="text" href="tikz/citiesRadar-smallCharts.tex"/>
+      </latex-image>
+      <shortdescription>Small radar charts of the 16 cities, and a key with the six categories.</shortdescription>
+      <description>
+        <p>The scores of each city, in this order: Cheap, Safe, Nature, Freedom, Culture, Teen-friendly.
+          <ul>
+            <li><p>Amsterdam: 6, 8, 7, 10, 9, 10</p></li>
+            <li><p>Copenhagen: 3, 9, 9, 10, 6, 10</p></li>
+            <li><p>Zurich: 1, 10, 9, 10, 5, 9</p></li>
+            <li><p>Singapore: 2, 10, 10, 3, 10, 9</p></li>
+            <li><p>Tokyo: 5, 10, 5, 7, 4, 10</p></li>
+            <li><p>Shanghai: 6, 9, 6, 2, 4, 8</p></li>
+            <li><p>San Francisco: 1, 4, 9, 10, 10, 6</p></li>
+            <li><p>Irvine: 2, 10, 8, 9, 6, 4</p></li>
+            <li><p>Santa Ana: 5, 4, 3, 9, 10, 5</p></li>
+            <li><p>Mexico City: 6, 3, 6, 7, 10, 5</p></li>
+            <li><p>Delhi: 10, 4, 4, 5, 10, 4</p></li>
+            <li><p>Lagos: 8, 2, 3, 4, 10, 5</p></li>
+            <li><p>Cape Town: 6, 2, 10, 8, 9, 4</p></li>
+            <li><p>Hanoi: 9, 8, 5, 3, 8, 7</p></li>
+            <li><p>Taipei: 5, 10, 8, 9, 8, 9</p></li>
+            <li><p>Seattle: 2, 6, 9, 10, 8, 6</p></li>
+          </ul>
+        </p>
+      </description>
+    </image>
+  </page>
+</worksheet>

@@ -1,0 +1,821 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pretext xml:lang="en-US" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <xi:include href="./docinfo.ptx"/>
+  <book xml:id="citiesRadar-tg">
+    <title>Cities in Your Radar</title>
+    <subtitle>Teaching Guide</subtitle>
+
+    <frontmatter xml:id="frontmatter">
+      <xi:include href="./citiesRadar-bibinfo.ptx"/>
+      <titlepage>
+        <titlepage-items/>
+      </titlepage>
+      <colophon>
+        <colophon-items/>
+      </colophon>
+      <xi:include href="./citiesRadar-tg-intro.ptx"/>
+      <xi:include href="./aboutMathCEO.ptx"/>
+      <!-- <xi:include href="./mentoringTips.ptx"/> -->
+    </frontmatter>
+
+    <chapter xml:id="chap-radar-charts">
+      <title>Radar Charts (40 min)</title>
+      <introduction>
+        <p>In this part, we introduce radar charts, which rate objects in several categories with nonnegative numbers, giving a breakdown of <q>how good</q> or <q>how much value</q> the object has. We use the context of vehicles (bikes, scooters, etc) to engage students and present simple radar charts with just 4 categories. Then, we move to cities and quality of life (the main context of the meeting), having students create their own charts, compare them, and analyze their features.</p>
+        <image decorative="yes">
+          <latex-image>
+            <xi:include parse="text" href="tikz/citiesRadar-chartCopenhagen.tex"/>
+          </latex-image>
+        </image>
+        
+        <paragraphs>
+          <title>Breakdown</title>
+          <p>
+          <dl>
+            <li>
+              <title><xref ref="sec-warm-up" text="type-global"/></title>
+              <p><xref ref="sec-warm-up" text="title"/></p>
+              <p>Present a comparison between two vehicles, given by radar charts. Introduce radar charts through these examples.</p>
+            </li>
+            <li>
+              <title><xref ref="sec-dream-city" text="type-global"/></title>
+              <p><xref ref="sec-dream-city" text="title"/></p>
+              <p>Teams build their dream city by distributing scores in 5 different categories (one is of their choosing). Give city awards.</p>
+            </li>
+            <li>
+              <title><xref ref="sec-what-matters" text="type-global"/></title>
+              <p><xref ref="sec-what-matters" text="title"/></p>
+              <p>Build on <xref ref="sec-dream-city" text="type-global"/>, to discuss about what matters for quality of life in cities. Make it personal, and connect to social justice and real-life events.</p>
+            </li>
+          </dl>
+          </p>
+        </paragraphs>
+
+        <objectives>
+          <ul>
+            <li><p>Understand the parts of a radar chart and know how to interpret the data.</p></li>
+            <li><p>Describe orally different features of radar charts.</p></li>
+            <li><p>Use radar charts to compare cities.</p></li>
+            <li><p>Think about how to assign weights to numerical variables for different scoring categories.</p></li>
+          </ul>
+        </objectives>
+
+        <assemblage component="TODO">
+          <title>Structure: one list of materials per part</title>
+          <p>It joins the Materials page and the opening page of the part (TG pp. 9, 10). The same is done in the other part (pp. 9, 23).</p>
+        </assemblage>
+
+        <assemblage component="TODO">
+          <title>The city charts are new in this list</title>
+          <p>AF, the source lists them only for the next part (TG pp. 9, 10), but teachers need one or two of them at the end of What Matters? (p. 20). Delete this note if it looks ok.</p>
+        </assemblage>
+
+        <paragraphs>
+          <title>Materials</title>
+          <ul>
+            <li><p>Student Workbook (<url href="https://mathceo-uci.github.io/citiesRadar-sw.pdf">pdf</url> / <url href="https://mathceo-uci.github.io/citiesRadar-workbook">web</url>)</p></li>
+            <li><p>Dice. Several sets. A set has five dice with sides 6, 6, 6, 6, 8.</p></li>
+            <li><p>City Radar Charts (<url href="external/citiesRadar-blm-cityCharts.pdf">pdf</url>). One or two cities, for <xref ref="sec-what-matters" text="type-global"/>.</p></li>
+            <li><p>Whiteboards &amp; Markers</p></li>
+          </ul>
+          <image source="citiesRadar-dice.jpg" width="35%">
+            <shortdescription>Five red six-sided dice.</shortdescription>
+          </image>
+        </paragraphs>
+      </introduction>
+
+      <section xml:id="sec-warm-up">
+        <title>Warm Up (10 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Introduce radar charts using a Notice &amp; Wonder</p></li>
+              <li><p>Compare radar charts intuitively, and using calculations</p></li>
+              <li><p>Understand that there are many ways to compare radar charts</p></li>
+            </ul>
+          </paragraphs>
+
+          <paragraphs>
+            <title>Connect to personal experiences</title>
+            <p>Ask students about methods they or people they know use to move around on their own: walking, bicycle, scooter, skates, etc. You can ask:
+              <ul>
+                <li><p><q>What is the biggest challenge when people use these vehicles in your community?</q></p></li>
+                <li><p><q>If you had to travel a long distance quickly, which vehicle would you feel most confident or comfortable using?</q></p></li>
+              </ul>
+            </p>
+          </paragraphs>
+
+          <paragraphs>
+            <title>Analyzing the Two Radar Charts</title>
+            <p>Introduce the two radar charts (<xref ref="ex-notice-wonder" text="type-local"/>). Do a <em>Notice and Wonder</em>, where students first think individually before sharing. After, explain that the images seen are <term>radar charts</term> or <term>star charts</term>, which give numerical <q>multi-information</q> about something, in several aspects (categories). Use your hand/pen to <q>draw</q> line segments that start in the center of the large circle (black dot) and end on each of the big dots. The length of the line segment is the score in that category. We also call these <q>star</q> charts because of this. You can also fill out a table to show that we can extract the numerical information in another format.</p>
+            <p>Specific discussion points:</p>
+            <p>
+              <dl>
+                <li>
+                  <title>Strengths</title>
+                  <p>Have students look at the chart for the Sidewalk Surfer; ask which category is its strongest, and how does the shape of the chart show that. (Draw line segments from the center.) Do the same for the Fixie.</p>
+                </li>
+                <li>
+                  <title>Areas</title>
+                  <p>Ask students to eyeball and compare the areas of the shapes. (They are similar). Ask what that means. (Possibly similar scores, albeit permuted)</p>
+                </li>
+                <li>
+                  <title>The Concept of Trade-offs</title>
+                  <p>Ask: <q>The Street Flyer is significantly faster than the scooter, but did it have to sacrifice another category to achieve that speed?</q></p>
+                </li>
+                <li>
+                  <title>Visual Estimation</title>
+                  <p>Use the concentric scale rings (2, 4, 6, 8, 10) to visually determine the scores for both vehicles.</p>
+                </li>
+              </dl>
+            </p>
+          </paragraphs>
+
+          <paragraphs>
+            <title>The 28-Point Design Challenge</title>
+            <p>Launch <xref ref="ex-new-vehicle" text="type-local"/> in teams of 2: create a new vehicle (Skateboard, Rollerblades, etc) where the four category scores add up to exactly 28. Students share their charts, and then have a quick discussion around these two ideas:</p>
+            <p>
+              <dl>
+                <li>
+                  <title>Variance</title>
+                  <p>Which charts were more consistent? (Less variance of scores)</p>
+                </li>
+                <li>
+                  <title>Weights</title>
+                  <p>Overall, which 1 or 2 categories seemed to be the most important for each team? Why?</p>
+                </li>
+              </dl>
+            </p>
+          </paragraphs>
+
+          <paragraphs>
+            <title>Brainstorming New Data Categories</title>
+            <p>Make students aware that we can choose a new set of categories for the same object, and we'd have a brand new radar chart. Choosing the categories (axes) means what we will pay attention to, but it does not mean that all the categories are equally important to us. Ask.</p>
+            <p>
+              <dl>
+                <li>
+                  <title>The Comfort Metric</title>
+                  <p><q>Some rides are fast but feel very bumpy. Should we add a category for Smoothness to track the quality of the ride? Would that matter to you?</q></p>
+                </li>
+                <li>
+                  <title>More categories</title>
+                  <p><q>Which other categories could we add?</q> [Help students use clear language to name the categories in a solid, correct way.]</p>
+                </li>
+              </dl>
+            </p>
+          </paragraphs>
+
+          <assemblage component="TODO">
+            <title>Does this video need an update?</title>
+            <p>AF, check that the video below (TG p. 15) still matches this version of the activity. Its still shows an older drawing of the two charts.</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Video: Warm Up (~7 min)</title>
+            <p><video youtube="Qeld4rZNlPM" width="80%"/></p>
+          </paragraphs>
+        </introduction>
+
+        <xi:include href="./citiesRadar-ws-vehicles.ptx"/>
+      </section>
+
+      <section xml:id="sec-dream-city">
+        <title>Your Dream City (15 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Start thinking about variables (categories) for cities</p></li>
+              <li><p>Create our own radar charts, expressing personal choices</p></li>
+              <li><p>Think about properties and attributes of radar charts</p></li>
+            </ul>
+          </paragraphs>
+
+          <p>Make teams of 2. Ask students which aspects or factors are important in their dream town/city to live as a teenager, but also when they are older. This should take about 3 minutes or so. Write a list!</p>
+
+          <p>Tell students that each team will build their dream city using a radar chart for 5 categories only:
+          </p>
+          <p>
+            <dl>
+              <li>
+                <title>Safety</title>
+                <p>How safe is it in general when moving around during the daytime and also nighttime.</p>
+              </li>
+              <li>
+                <title>Nature</title>
+                <p>How many opportunities to connect to nature.</p>
+              </li>
+              <li>
+                <title>Freedom</title>
+                <p>How much can people express their opinions, have groups about different topics, etc.</p>
+              </li>
+              <li>
+                <title>Teen-friendly</title>
+                <p>How many opportunities are for teenagers to have fun and do interesting activities.</p>
+              </li>
+              <li>
+                <title>X-category</title>
+                <p>This is secretly chosen by the teams. It can thus vary from team to team. (Not fully ideal mathematically for full chart comparisons, but it gives some voice to students).</p>
+              </li>
+            </dl>
+          </p>
+
+          <assemblage component="TODO">
+            <title>Change <q>Rotate your city to the right</q>?</title>
+            <p>AF, in the third rule (TG p. 16), bullets below, <q>Rotate your city to the right</q> may sound like turning the chart. Suggestion, as in the worksheet: <q>Pass your city to your right.</q></p>
+          </assemblage>
+
+          <assemblage component="TODO">
+            <title>Shorten these rules?</title>
+            <p>AF, the rules below repeat most of the SW statement. Suggestion: point to the worksheet, and keep only what it does not say:
+              <ul>
+                <li><p>Dice: Four are 6-sided, one is 8-sided. Students can reroll their lowest result, but only once. They add the five values freely to their five categories (one value to each).</p></li>
+                <li><p>New mayor: This helps bond and share the cities in a fun way.</p></li>
+                <li><p>At the end: Each team shares the results.</p></li>
+              </ul>
+            </p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Rules</title>
+            <ul>
+              <li><p>Each category starts with a value of 3.</p></li>
+              <li><p>Roll 5 dice. Four are 6-sided, one is 8-sided. You can reroll your lowest result, but only once. You'll get five values. Add them freely to your five categories (one value to each).</p></li>
+              <li><p>Last touch<ellipsis/> <q>A new Mayor</q>: Rotate your city to the right. With the one you got, subtract <alert>1</alert> from any category, and add <alert>2</alert> to another one. Then, return the city to the team owner. [This helps bond and share the cities in a fun way.]</p></li>
+              <li><p>Finally, each team graphs their radar chart and shares the results.</p></li>
+            </ul>
+          </paragraphs>
+
+          <assemblage component="TODO">
+            <title>PENDING: update the video</title>
+            <p>AF, does the video below (TG p. 18) need to be updated to match this version of the activity?</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Video: Your Dream City (~10 min)</title>
+            <p><video youtube="CddkX4ZhBzI" width="80%"/></p>
+          </paragraphs>
+        </introduction>
+
+        <xi:include href="./citiesRadar-ws-dreamCity.ptx"/>
+
+        <conclusion>
+          <paragraphs>
+            <title>City awards</title>
+            <image source="citiesRadar-dreamCity.jpg" width="100%">
+              <shortdescription>Watercolor of a lively city street with shops, trees, a school bus, people walking and people on bikes.</shortdescription>
+            </image>
+            <assemblage component="TODO">
+              <title>Use <q>Tiebreaker</q> everywhere?</title>
+              <p>AF, the source says it in four ways (TG p. 19): <q>tie breaker</q>, <q>If tie again</q>, <q>Tiebreaker</q> and <q>Tiebreaks</q>.</p>
+            </assemblage>
+            <p>These awards are just for fun, and the main goal is to observe and be aware of different features of the distributions, which can be useful for doing comparisons later on (in <xref ref="chap-city-olympics" text="type-global"/>):
+            </p>
+            <p>
+              <dl>
+                <li>
+                  <title>Most teen-friendly</title>
+                  <p>Highest score in Teen-friendly. If there is a tie, the tie breaker is Safety. If tie again, the prize is shared.</p>
+                </li>
+                <li>
+                  <title>Most modern</title>
+                  <p>Find the average between Nature and Freedom. Highest average wins. Tiebreaker: look for highest X-category value!</p>
+                </li>
+                <li>
+                  <title>Most well-rounded</title>
+                  <p>Find the range of your city (max. minus min. scores). The lowest range wins. Tiebreaker: the city with the highest average (of all categories) wins.</p>
+                </li>
+                <li>
+                  <title>Highest median</title>
+                  <p>Order the 5 scores, and look for the middle one. Highest wins! Tiebreaks: look at minimum score for each city. Highest wins!</p>
+                </li>
+                <li>
+                  <title>The <q>best</q> city</title>
+                  <p>Every team votes for one (cannot vote for their own). Count votes to see who wins!</p>
+                  <p>Make students very aware that this vote may be very informal and ungrounded, and that for <xref ref="chap-city-olympics" text="type-global"/> we want to move slowly towards a more <q>mathematical / scientific</q> way to choose a winner.</p>
+                </li>
+              </dl>
+            </p>
+          </paragraphs>
+        </conclusion>
+      </section>
+
+      <section xml:id="sec-what-matters">
+        <title>What Matters? (15 min)</title>
+        <introduction>
+          <assemblage component="TODO">
+            <title>15 or 10 minutes?</title>
+            <p>The source says 15 minutes in the overview and the Breakdown (TG pp. 7, 10), but 10 on the page of this activity (p. 20). I think it needs to be 15 to add up to the 40 minutes of the part.</p>
+          </assemblage>
+
+          <assemblage component="TODO">
+            <title>What do students do in this activity?</title>
+            <p>AF, it is not clear what instructors should ask students to do (TG pp. 20 to 22):
+              <ul>
+                <li><p>Is it a whole-class discussion, or do students first discuss in groups?</p></li>
+                <li><p>How do students get the questions? The Student Workbook has no page for this activity.</p></li>
+              </ul>
+            </p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Ask about which variables matter for a city</p></li>
+              <li><p>Relate to personal experiences, ideals, and dreams</p></li>
+              <li><p>Facilitate opposite views in productive ways</p></li>
+              <li><p>Introduce the six variables and quickly analyze a city</p></li>
+            </ul>
+          </paragraphs>
+
+          <paragraphs>
+            <title>Discuss about variables</title>
+            <p>This activity builds on <xref ref="sec-dream-city" text="type-global"/> to make the city values (categories) that students prefer more explicit. It's also an opportunity for you to bring useful content about metrics for equity in cities, explaining ideas and new terminology with depth. Students already shared their dream cities, and the score limitation forced them to prioritize some categories over others. This is a space for them to justify their choices, or think about them again upon listening to you and other students.</p>
+            <image source="citiesRadar-capeTownParade.jpg" width="60%">
+              <shortdescription>A band in blue and white costumes and white hats plays trumpets and trombones at a street parade in Cape Town.</shortdescription>
+            </image>
+          </paragraphs>
+
+          <assemblage component="TODO">
+            <title>The link to the city charts is new</title>
+            <p>AF, I added <q>(City Radar Charts, pdf)</q> to the next paragraph, because the source only links to the charts in the next part (TG pp. 9, 23) and it is not clear here which is the <term>official list</term>. Delete this note if it looks ok.</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Analyze a concrete city</title>
+            <p>At the end of this activity (the last 3 minutes or so), you can present to students one or two cities of your choice from the official list (City Radar Charts, <url href="external/citiesRadar-blm-cityCharts.pdf">pdf</url>), and together analyze the categories (introducing two new with respect to <xref ref="sec-dream-city" text="type-global"/>: <term>cheap</term> (10 means a very affordable city), and <term>culture</term> (opportunities to experience different and diverse cultural aspects in a broad sense)).</p>
+            <figure xml:id="fig-cape-town">
+              <caption>Cape Town</caption>
+              <image>
+                <latex-image>
+                  <xi:include parse="text" href="tikz/citiesRadar-chartCapeTown.tex"/>
+                </latex-image>
+                <shortdescription>Radar chart of Cape Town. Cheap 6, Safe 2, Nature 10, Freedom 8, Culture 9, Teen-friendly 4.</shortdescription>
+              </image>
+            </figure>
+          </paragraphs>
+
+          <assemblage component="TODO">
+            <title>Scores that are not in the module</title>
+            <p>The texts below mention the scores Future Prep, Health, Academic Boost and agency, and the Speed of daily life (TG pp. 21, 22). None is a category for cities here. I think this is fine since they are explained in the texts, but it is a bit strange that they are not part of the standard categories. Maybe mention to the instructor? Suggestion: <q>These conversations also mention other scores a city could have, such as Health or Academic Boost. They are not in the city charts.</q></p>
+          </assemblage>
+
+          <assemblage component="TODO">
+            <title>Change <q>10 degrees hotter</q> to <q>up to 10 °F hotter</q>?</title>
+            <p>AF, this is in Concrete vs. Trees, below (TG p. 21). A <url href="https://doi.org/10.1073/pnas.1817561116" visual="doi.org">2019 study</url> in one US city found summer differences of up to 5.7 °C (10 °F) in air temperature, and it was cooler where there were more trees. So 10 degrees is the most, not the usual, and the unit is missing.</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Conversation Starters</title>
+            <ul>
+              <li>
+                <title>The Power of Your Age</title>
+                <p><q>Santa Ana is special because it's one of the youngest cities around: almost half the people are under 30! That means a <term>Future Prep</term> score of this whole city depends on whether you have the tools you need to succeed right now.</q></p>
+              </li>
+              <li>
+                <title>The Wi-Fi Gap</title>
+                <p><q>Think about when we are trying to study at home. If your Wi-Fi is slow or keeps cutting out, it's harder to get things done. That's called the <term>digital divide</term>, and it's a huge hurdle for a lot of families in California.</q></p>
+              </li>
+              <li>
+                <title>Banks vs. Payday Loans</title>
+                <p><q>If you walk around some neighborhoods, you'll see more places that charge huge fees to cash a check than actual banks. That makes it really hard for families to save up money for the future compared to people who have a bank on every corner.</q></p>
+              </li>
+              <li>
+                <title>Room to Play</title>
+                <p><q>When we talk about equity, we look at parks. In some wealthy neighborhoods, there's a ton of grass for every person, but in crowded areas with lots of apartments, there might not even be a safe place to kick a soccer ball.</q></p>
+              </li>
+              <li>
+                <title>Seeing Yourself in the Job</title>
+                <p><q>Justice in cities is also about who gets which jobs. Right now, for example, there aren't enough Latinx people working in math and science, but we can change that!</q></p>
+              </li>
+              <li>
+                <title>Fresh Food Access</title>
+                <p><q>In some parts of our community, it's easier to find a bag of chips than a fresh apple. We call these <term>food deserts</term>, and they make it much tougher for families to keep their <term>Health</term> scores high.</q></p>
+              </li>
+              <li>
+                <title>Concrete vs. Trees</title>
+                <p><q>Have you ever noticed that a street with no trees feels much hotter than a park? It's actually a math fact: neighborhoods with more concrete and fewer trees can be 10 degrees hotter, making it harder for kids to play outside safely.</q></p>
+              </li>
+              <li>
+                <title>The Rent Squeeze</title>
+                <p><q>A lot of families in cities are <term>rent burdened</term>, which is just a fancy way of saying they spend so much money on their house that they don't have much left over for other things.</q></p>
+              </li>
+              <li>
+                <title>The Bus Struggle</title>
+                <p><q>Transportation is a huge equity issue. Having to take several different buses for more than 2 hours just to get to a job that someone else could drive to in 15 minutes. That <term>time tax</term> makes it really hard to keep up.</q></p>
+              </li>
+            </ul>          
+          </paragraphs>
+
+          <paragraphs>
+            <title>Questions to ask students</title>
+            <p>
+              <ol>
+                <li>
+                  <title>Transportation Equity</title>
+                  <ol>
+                    <li><p>How do you usually get to school or practice<mdash/>do you walk, bike, or take the bus?</p></li>
+                    <li><p>If your neighborhood had better bike lanes or faster buses, how would that change the <term>Speed</term> and <term>Safety</term> scores of your daily life?</p></li>
+                  </ol>
+                </li>
+                <li>
+                  <title>Digital Access</title>
+                  <ol>
+                    <li><p>Where is your favorite place to go when you need really fast, reliable Wi-Fi for a project?</p></li>
+                    <li><p>How does a city's <term>Academic Boost</term> score change if some neighborhoods have free public Wi-Fi and others don't?</p></li>
+                  </ol>
+                </li>
+                <li>
+                  <title>Green Space and Health</title>
+                  <ol>
+                    <li><p>Is there a park near your house where you feel safe playing sports or just hanging out?</p></li>
+                    <li><p>If we added more <term>Nature</term> points to a city's star, what other categories do you think would also go up?</p></li>
+                  </ol>
+                </li>
+                <li>
+                  <title>Economic Opportunity</title>
+                  <ol>
+                    <li><p>Have you ever seen a business in your neighborhood that was started by someone who lives there?</p></li>
+                    <li><p>Why is it important for a city to have a high agency score so that residents can lead their own community projects?</p></li>
+                  </ol>
+                </li>
+                <li>
+                  <title>Housing and Stability</title>
+                  <ol>
+                    <li><p>Do you know people that have moved to a different part of the neighborhood because the rent went up too high?</p></li>
+                    <li><p>When a city gets a low score for being <term>Cheap</term> or affordable, is that a problem for the city? How?</p></li>
+                  </ol>
+                </li>
+                <li>
+                  <title>Representation in Leadership</title>
+                  <ol>
+                    <li><p>If you were the Mayor of Santa Ana for one day, what are some things that you would like to change?</p></li>
+                    <li><p>Which skills are important for the mayor of a city? Which are not that important?</p></li>
+                  </ol>
+                </li>
+              </ol>
+            </p>
+          </paragraphs>
+        </introduction>
+      </section>
+    </chapter>
+
+    <chapter xml:id="chap-city-olympics">
+      <title>City Olympics (35 min)</title>
+      <introduction>
+        <image source="citiesRadar-skyline.png" decorative="yes" width="35%"/>
+
+        <p>In this part, students get approximate data from real world cities in the six categories from <xref ref="chap-radar-charts" text="type-global"/>, and engage in a tournament where the cities compete in a mixed-elimination format to crown the <q>best</q> city. There is not a single criterion to compare cities, which is part of the point to this activity, realizing that there may be several mathematical ways to compare two cities.</p>
+
+        <assemblage component="TODO">
+          <title>What is the <q>situation</q>?</title>
+          <p>The Breakdown says to do the <q>situation</q> together in the Closure (TG p. 23), but the page of that activity has only a discussion (p. 30).</p>
+        </assemblage>
+
+        <paragraphs>
+          <title>Breakdown</title>
+          <p>
+          <dl>
+            <li>
+              <title><xref ref="sec-tournament" text="type-global"/></title>
+              <p><xref ref="sec-tournament" text="title"/></p>
+              <p>From an initial pool of 16 cities, students pick 12 of them and help carry out a tournament to select the best city.</p>
+            </li>
+            <li>
+              <title><xref ref="sec-closure" text="type-global"/></title>
+              <p><xref ref="sec-closure" text="title"/></p>
+              <p>Do the <q>situation</q> together. Then, discuss about radar charts and the things that students learned.</p>
+            </li>
+          </dl>
+          </p>
+        </paragraphs>
+
+        <objectives>
+          <ul>
+            <li><p>Describe orally different features of radar charts.</p></li>
+            <li><p>Use radar charts to compare cities.</p></li>
+            <li><p>Think about how to assign weights to numerical variables for different scoring categories.</p></li>
+          </ul>
+        </objectives>
+
+        <assemblage component="TODO">
+          <title>PENDING: correct the city charts</title>
+          <p>AF, I checked the City Radar Charts and several seem to need fixing (TG pp. 38 to 68). Only 3 of the 16 links work: Amsterdam, Irvine and Santa Ana. Also, these texts need a change:
+            <ul>
+              <li><p><alert>Lagos</alert>: wrong. A court ruled for the residents in 2017, but the city has kept demolishing waterfront homes, most recently in Makoko in 2026. The old link does not work. New link: <url href="https://www.aljazeera.com/features/2026/2/12/colonial-era-classism-residents-decry-demolitions-in-nigerias-makoko" visual="aljazeera.com">Al Jazeera</url>.</p></li>
+              <li><p><alert>San Francisco</alert>: the program ended in 2024, after 18 months. I could not check the old link. New link: <url href="https://missionlocal.org/2024/06/transgender-universal-basic-income-ends/" visual="missionlocal.org">Mission Local</url>.</p></li>
+              <li><p><alert>Taipei</alert>: I found no city law that protects migrant workers. Pride is fine, though most sources say <q>East Asia</q>. The old link does not work. New link: <url href="https://www.voanews.com/a/thousands-gather-for-east-asia-s-largest-pride-march-/7840664.html" visual="voanews.com">VOA</url>.</p></li>
+              <li><p><alert>Seattle</alert>: the Indigenous-led housing is real, but the land returned to the Duwamish was not for housing. The old link does not work. New link: <url href="https://www.seattle.gov/housing/programs-and-initiatives/fort-lawton-redevelopment" visual="seattle.gov">City of Seattle</url>.</p></li>
+              <li><p><alert>Santa Ana</alert>: the year is 2021, not 2022. The link works.</p></li>
+              <li><p><alert>Delhi</alert>: travel is still free, but in 2026 a smart card was replacing the pink tickets. The old link does not work. New link: <url href="https://newsonair.gov.in/delhi-govt-extends-paper-based-pink-tickets-for-women-till-17th-september/" visual="newsonair.gov.in">Akashvani News</url>.</p></li>
+              <li><p><alert>Hanoi</alert>: this is a national program, and it does not cover <q>all city transit</q>. The old link opens an unrelated article, about Vietnam's new investment law. New link: <url href="https://vietnamnews.vn/society/1803390/new-plan-aims-to-empower-people-with-disabilities-promote-social-inclusion.html" visual="vietnamnews.vn">Viet Nam News</url>.</p></li>
+              <li><p><alert>Irvine</alert>: the city still calls the plan a final draft, so <q>accelerated</q> and <q>ensure</q> say too much. The link works.</p></li>
+              <li><p><alert>Zurich</alert>: the vote was in 2023. After a court case, the wage was allowed in 2026, and I found no start date. The old link opens an unrelated article, in German, about deaths in Swiss sports. New link: <url href="https://www.baerkarrer.ch/en/publications/swiss-federal-supreme-court-upholds-the-municipal-minimum-wage-regulations-in-the-cities-of-zurich-and-winterthur" visual="baerkarrer.ch">Bär &amp; Karrer</url>.</p></li>
+            </ul>
+          </p>
+          <p>These texts seem to be fine, but the old links do not work. New links:
+            <ul>
+              <li><p>Copenhagen: <url href="https://www.visitcopenhagen.com/copenhagen/planning/harbour-bath-islands-brygge-gdk482346" visual="visitcopenhagen.com">Visit Copenhagen</url></p></li>
+              <li><p>Singapore: <url href="https://www.msf.gov.sg/what-we-do/enabling-masterplans/emp2030" visual="msf.gov.sg">MSF</url></p></li>
+              <li><p>Shanghai: <url href="https://english.shanghai.gov.cn/en-Latest-WhatsNew/20250103/46a5a618a68245de9d9da48a815c9ed6.html" visual="english.shanghai.gov.cn">City of Shanghai</url></p></li>
+              <li><p>Mexico City: <url href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3673241" visual="pmc.ncbi.nlm.nih.gov">study of the program</url></p></li>
+              <li><p>Cape Town: <url href="https://www.capetown.gov.za/Media-and-news/Cape%20Town%20releases%20sixth%20inner%20city%20site%20for%20social%20housing" visual="capetown.gov.za">City of Cape Town</url></p></li>
+              <li><p>Tokyo: <url href="https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-905/" visual="tokyoupdates.metro.tokyo.lg.jp">Tokyo Updates</url> (I could not check the old link)</p></li>
+            </ul>
+          </p>
+          <p>Small changes in the sentences in italics: <q>safest in US</q> (Irvine) is only true for large cities, <q>perfect safety</q> and <q>total safety</q> (Zurich, Singapore, Taipei) could be <q>very safe</q>, and <q>frequent water shortages</q> (Cape Town) could be <q>risk of water shortages</q>.</p>
+        </assemblage>
+
+        <assemblage component="TODO">
+          <title>Structure: the city charts are only in the PDF</title>
+          <p>The source has the 32 pages at the end of the Teaching Guide (TG pp. 37 to 69). Here they are a separate file to print, as in the other modules.</p>
+        </assemblage>
+
+        <paragraphs>
+          <title>Materials</title>
+          <ul>
+            <li><p>Student Workbook (<url href="https://mathceo-uci.github.io/citiesRadar-sw.pdf">pdf</url> / <url href="https://mathceo-uci.github.io/citiesRadar-workbook">web</url>)</p></li>
+            <li><p>City Radar Charts (<url href="external/citiesRadar-blm-cityCharts.pdf">pdf</url>), 2-sided (16 cities). For students to see and use during the tournament.</p></li>
+            <li><p>Whiteboards &amp; Markers</p></li>
+          </ul>
+        </paragraphs>
+      </introduction>
+
+      <section xml:id="sec-tournament">
+        <title>The Tournament (25 min)</title>
+        <introduction>
+          <assemblage component="TODO">
+            <title>25 or 15 minutes?</title>
+            <p>The source says 25 minutes in the overview and the Breakdown (TG pp. 7, 23), but 15 on the page of this activity (p. 24). Only 25 adds up to the 35 minutes of the part.</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Develop skills comparing 2 or more radar charts</p></li>
+              <li><p>Realize that different criteria may be used for comparisons</p></li>
+            </ul>
+          </paragraphs>
+
+          <p>Present the 16 initial cities that will be in the tournament (<url href="external/citiesRadar-blm-cityCharts.pdf">pdf</url>). For each, a 1-page large radar chart shows their data. Have students take turns to select 12 in total that they like to include, and remove the other 4.</p>
+
+          <paragraphs>
+            <title>Make the three groups</title>
+            <p>Have students help you randomly create the groups: 3 groups of 4 cities each, and call them A, B, and C.</p>
+          </paragraphs>
+
+          <paragraphs>
+            <title>Knockouts</title>
+            <p>Then, group by group, designate a tiebreaker student, and have all students decide on the top 2 cities, and in which order, which classify for the next round. (The other 2 are eliminated from contention.) For example, for group A, all students discuss to select two cities, which they call 1A (best) and 2A (second best). In case of difficulty deciding, the tiebreaking student makes the decision for the team.</p>
+          </paragraphs>
+
+          <assemblage component="TODO">
+            <title>1B vs 2C?</title>
+            <p>The source says <q>1B vs 2A</q> here (TG p. 24), but 2A already plays against 1C. The diagram on the same page and the Student Workbook have 1B vs 2C, so the text is changed. Delete this note and the [[[ ]]] if ok.</p>
+          </assemblage>
+
+          <paragraphs>
+            <title>Elimination matches (3 matches)</title>
+            <p>After the knockouts, 6 cities remain: 1A, 2A, 1B, 2B, 1C, 2C.</p>
+            <p>Play three fast elimination matches: 1A vs 2B, 1B vs [[[2C]]], and 1C vs 2A.</p>
+          </paragraphs>
+
+          <paragraphs>
+            <title>The Final</title>
+            <p>Now only three cities remain. Students look at them to decide the best. They can award gold, silver, and bronze medals! Before looking at the cities, have students discuss what they will value more (approaching a well-defined criterion).</p>
+            <image>
+              <latex-image>
+                <xi:include parse="text" href="tikz/citiesRadar-tournament.tex"/>
+              </latex-image>
+              <shortdescription>Diagram of the tournament, from three groups of four cities to a final with three.</shortdescription>
+              <description>
+                <p>From top to bottom:
+                  <ul>
+                    <li><p>Groups A, B and C, with four cities each. All together, rank the top 2 cities in each group: 1A and 2A, 1B and 2B, 1C and 2C.</p></li>
+                    <li><p>Three matches: 1A and 2B, with winner X; 1B and 2C, with winner Y; 1C and 2A, with winner Z. All together, decide the winner in each match.</p></li>
+                    <li><p>The final. From the three finalists X, Y, Z, decide which city gets the gold. Use more solid criteria.</p></li>
+                  </ul>
+                </p>
+              </description>
+            </image>
+            <assemblage component="TODO">
+              <title>check Tikz redrawn diagram</title>
+              <p>Compare with TG p. 24. The two cities that lose in each group are not drawn here. Delete this note if it looks ok.</p>
+            </assemblage>
+          </paragraphs>
+
+          <paragraphs>
+            <title>The 16 cities</title>
+            <p>(students take turns picking, until 12 are chosen)</p>
+            <tabular top="minor" left="minor" right="minor">
+              <row bottom="minor"><cell right="minor">Amsterdam</cell><cell>NL</cell></row>
+              <row bottom="minor"><cell right="minor">Copenhagen</cell><cell>DK</cell></row>
+              <row bottom="minor"><cell right="minor">Zurich</cell><cell>CH</cell></row>
+              <row bottom="minor"><cell right="minor">Singapore</cell><cell>SG</cell></row>
+              <row bottom="minor"><cell right="minor">Tokyo</cell><cell>JP</cell></row>
+              <row bottom="minor"><cell right="minor">Shanghai</cell><cell>CN</cell></row>
+              <row bottom="minor"><cell right="minor">San Francisco</cell><cell>US</cell></row>
+              <row bottom="minor"><cell right="minor">Irvine</cell><cell>US</cell></row>
+              <row bottom="minor"><cell right="minor">Santa Ana</cell><cell>US</cell></row>
+              <row bottom="minor"><cell right="minor">Mexico City</cell><cell>MX</cell></row>
+              <row bottom="minor"><cell right="minor">Delhi</cell><cell>IN</cell></row>
+              <row bottom="minor"><cell right="minor">Lagos</cell><cell>NG</cell></row>
+              <row bottom="minor"><cell right="minor">Cape Town</cell><cell>ZA</cell></row>
+              <row bottom="minor"><cell right="minor">Hanoi</cell><cell>VN</cell></row>
+              <row bottom="minor"><cell right="minor">Taipei</cell><cell>TW</cell></row>
+              <row bottom="minor"><cell right="minor">Seattle</cell><cell>US</cell></row>
+            </tabular>
+            <sbsgroup widths="48% 48%" margins="0% 0%" valign="top">
+              <sidebyside>
+                <stack>
+                  <p>Copenhagen</p>
+                  <image>
+                    <latex-image>
+                      <xi:include parse="text" href="tikz/citiesRadar-chartCopenhagen.tex"/>
+                    </latex-image>
+                    <shortdescription>Radar chart of Copenhagen. Cheap 3, Safe 9, Nature 9, Freedom 10, Culture 6, Teen-friendly 10.</shortdescription>
+                  </image>
+                </stack>
+                <stack>
+                  <p>Delhi</p>
+                  <image>
+                    <latex-image>
+                      <xi:include parse="text" href="tikz/citiesRadar-chartDelhi.tex"/>
+                    </latex-image>
+                    <shortdescription>Radar chart of Delhi. Cheap 10, Safe 4, Nature 4, Freedom 5, Culture 10, Teen-friendly 4.</shortdescription>
+                  </image>
+                </stack>
+              </sidebyside>
+              <sidebyside>
+                <stack>
+                  <p>Cape Town</p>
+                  <image>
+                    <latex-image>
+                      <xi:include parse="text" href="tikz/citiesRadar-chartCapeTown.tex"/>
+                    </latex-image>
+                    <shortdescription>Radar chart of Cape Town. Cheap 6, Safe 2, Nature 10, Freedom 8, Culture 9, Teen-friendly 4.</shortdescription>
+                  </image>
+                </stack>
+                <stack>
+                  <p>Hanoi</p>
+                  <image>
+                    <latex-image>
+                      <xi:include parse="text" href="tikz/citiesRadar-chartHanoi.tex"/>
+                    </latex-image>
+                    <shortdescription>Radar chart of Hanoi. Cheap 9, Safe 8, Nature 5, Freedom 3, Culture 8, Teen-friendly 7.</shortdescription>
+                  </image>
+                </stack>
+              </sidebyside>
+            </sbsgroup>
+            <assemblage component="TODO">
+              <title>check Tikz redrawn charts</title>
+              <p>Compare the four charts with TG p. 27. Delete this note if they look ok.</p>
+            </assemblage>
+          </paragraphs>
+
+          <paragraphs>
+            <title>How to decide? Productive struggle is important</title>
+            <p>Use <xref ref="citiesRadar-ws-cityOlympics" text="type-global"/> to have students track the tournament in an organized way.</p>
+            <p>Give students time and space to explore and discuss ways to compare the different cities. They will have plenty of opportunities to do so, and in that sense, they may learn new ways along the way. Remember that there are several opportunities:
+              <ul>
+                <li>
+                  <title>Knockouts</title>
+                  <p>For each group (A to C): select the best 2 out of 4. This is a little easier because 2 cities classify. They can also <q>eliminate</q> two cities giving some justifications.</p>
+                </li>
+                <li>
+                  <title>Semifinals</title>
+                  <p>Three matches, each involving two cities: they can look at scores category by category at first, and make an early assessment, then perhaps look at weights, or other aspects. The trickiest may be when the two cities are quite different in scores, while similar in average.</p>
+                </li>
+                <li>
+                  <title>Final three</title>
+                  <p>This is the hardest because of the stakes. Maybe students can start by eliminating one city (if there is clear consensus), then compare the remaining two.</p>
+                </li>
+              </ul>
+            </p>
+          </paragraphs>
+
+          <paragraphs>
+            <title>Unacceptable comparison methods</title>
+            <ul>
+              <li><p>Just the city we like the most (don't even look at the data)</p></li>
+              <li><p>Select at Random</p></li>
+              <li><p>Vote without any justification nor discussion</p></li>
+              <li><p>Just one student votes</p></li>
+            </ul>
+            <p>These methods should be explicitly avoided. Set high expectations from your students. They need to provide reasoning and discuss to decide the best city. Also, the decision needs to be communal.</p>
+          </paragraphs>
+
+          <paragraphs>
+            <title>Methods that are in the right direction, but may need more depth and specifications</title>
+            <ul>
+              <li><p><alert>Just look at the size of the shape</alert> and seeing which is bigger: this can be part of an argument when comparing (especially at the start), but should not be just about the size of the shape. The main reason is that this just assumes that all categories matter the same, which is rarely the case.</p></li>
+              <li><p><alert>Add the categories</alert> (or equivalently, look for the average score) of each city, then just compare: again, this can be a great initial test, and one can build on this to start giving weights to some categories.</p></li>
+              <li><p><alert>Penalize cities with, say, two really low scores (below 4)</alert>: this is a good criterion that may help decide, but one should also look at the rest of the categories and discuss if they are high enough to compensate.</p></li>
+              <li><p><alert>Just look at one category</alert>: while this is a perfectly possible mathematical criterion (although tiebreaks would need to be specified), in reality it would be very dangerous and unbalanced.</p></li>
+            </ul>
+          </paragraphs>
+
+          <paragraphs>
+            <title>Example of more solid methods</title>
+            <p>Here is an example (still not 100% well defined):
+              <ul>
+                <li><p>First, eliminate cities that score a 4 or less in 3 or more categories (unless this eliminates all teams).</p></li>
+                <li><p>Now, look at the average of Teen-friendly, Freedom, and Safety. If there is an overwhelming winner, crown that city as the winner.</p></li>
+                <li><p>If there is still an almost tie between 2 or more cities, look at the rest of the categories to decide.</p></li>
+              </ul>
+            </p>
+          </paragraphs>
+        </introduction>
+
+        <xi:include href="./citiesRadar-ws-cityOlympics.ptx"/>
+
+        <conclusion>
+          <paragraphs>
+            <title>Example of the tournament</title>
+            <image>
+              <latex-image>
+                <xi:include parse="text" href="tikz/citiesRadar-olympicsExample.tex"/>
+              </latex-image>
+              <shortdescription>The tournament sheet filled in with an example, where Copenhagen wins.</shortdescription>
+              <description>
+                <p>
+                  <ul>
+                    <li><p>Group A: Delhi, Taipei (1A), San Francisco, Mexico City (2A).</p></li>
+                    <li><p>Group B: Copenhagen (1B), Santa Ana, Zurich (2B), Tokyo.</p></li>
+                    <li><p>Group C: Cape Town (2C), Hanoi, Irvine, Amsterdam (1C).</p></li>
+                    <li><p>Matches: Taipei wins against Zurich, Copenhagen against Cape Town, and Mexico City against Amsterdam.</p></li>
+                    <li><p>Final: Copenhagen is first, Taipei second, and Mexico City third.</p></li>
+                  </ul>
+                </p>
+              </description>
+            </image>
+            <assemblage component="TODO">
+              <title>check Tikz redrawn solution</title>
+              <p>Compare with TG p. 29. Delete this note if it looks ok.</p>
+            </assemblage>
+          </paragraphs>
+        </conclusion>
+      </section>
+
+      <section xml:id="sec-closure">
+        <title>Closure (10 min)</title>
+        <introduction>
+          <paragraphs>
+            <title>Checklist</title>
+            <ul>
+              <li><p>Reflect on the activities and things learned.</p></li>
+              <li><p>Summarize key aspects about working with data.</p></li>
+            </ul>
+          </paragraphs>
+
+          <p>During these 10 minutes, have a whole-team discussion about the previous activity, making general ideas visible, and making sure that all students are heard. Explain any unclear terms.</p>
+
+          <p>The <q>City Olympics</q> activity is designed to help students realize, through several cases, that <q>best</q> is a subjective term that depends on which mathematical criterion you use.</p>
+
+          <image source="citiesRadar-newYorkNight.jpg" width="60%">
+            <shortdescription>New York City at night, with lit streets between dark skyscrapers.</shortdescription>
+          </image>
+
+          <p>There is no single best criterion for comparison, and different people or groups will value different aspects of a city's profile. However, sometimes it's totally clear that one option is better (say, if all scores from a city are larger or equal to the ones from another city).</p>
+
+          <p>What makes it interesting for students is which categories matter most, and it can get a bit <em>messy</em> (in a good way) and students can have rich mathematical and contextual discussions to reach a decision. It's also a bit subjective, so it's not just about mathematics! For example, a student may hold a personal connection to a particular city and thus be biased (consciously or not) to favor it.</p>
+
+          <p>This closure gives you a good opportunity to surface all these <em>meta discussions</em> that apply in particular to cities, but also to radar charts in general.</p>
+
+          <assemblage component="TODO">
+            <title>Structure: a quotation is left out</title>
+            <p>The source repeats the second paragraph, almost word for word, as a large quotation above the photo (TG p. 30).</p>
+          </assemblage>
+        </introduction>
+      </section>
+    </chapter>
+
+    <backmatter xml:id="backmatter">
+      <title>Backmatter</title>
+
+      <appendix xml:id="appendix-image-attributions">
+        <title>Image Attributions</title>
+
+        <p>The images listed below originate from an external source or an AI tool. All other images in this module were created by UCI MATH CEO and are released under the same license as the book, except the logos, which belong to their respective owners and are not covered by this license.</p>
+
+        <!-- Entry format, ordering, and xref anchoring: see -->
+        <!-- DOCUMENTATION/conventions.md, "Image attributions". -->
+        <ul>
+          <li><p><xref ref="preface-intro-instructor" text="custom">Teenagers with skateboards</xref>: <url href="https://commons.wikimedia.org/wiki/File:Kolos_crew.jpg" visual="commons.wikimedia.org">Kolos crew</url> by Kiselo Dete, <url href="https://creativecommons.org/licenses/by-sa/3.0/" visual="creativecommons.org">CC BY-SA 3.0</url>.</p></li>
+          <li><p><xref ref="preface-intro-instructor" text="custom">Four friends</xref>: <url href="https://commons.wikimedia.org/wiki/File:Rachelle_Vinberg,_Loren_Michelle,_and_friends_at_FatKid.jpg" visual="commons.wikimedia.org">Rachelle Vinberg, Loren Michelle, and friends at FatKid</url> by Wil540, <url href="https://creativecommons.org/licenses/by-sa/4.0/" visual="creativecommons.org">CC BY-SA 4.0</url>.</p></li>
+          <li><p><xref ref="chap-radar-charts" text="custom">Dice</xref>: <url href="https://commons.wikimedia.org/wiki/File:Dice_-_1-2-4-5-6.jpg" visual="commons.wikimedia.org">Dice - 1-2-4-5-6</url> by PierreSelim, <url href="https://creativecommons.org/licenses/by/3.0/" visual="creativecommons.org">CC BY 3.0</url>.</p></li>
+          <li><p><xref ref="citiesRadar-ws-vehicles" text="custom">Scooter, bike, inline skate, small motorbike and go-kart</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="citiesRadar-ws-dreamCity" text="custom">Icons of the categories</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="sec-dream-city" text="custom">Dream city</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="sec-what-matters" text="custom">Street parade in Cape Town</xref>: <url href="https://commons.wikimedia.org/wiki/File:Kaapse_Klopse_marching_through_Cape_Town_(2017).jpg" visual="commons.wikimedia.org">Kaapse Klopse marching through Cape Town (2017)</url> by Olga Ernst, <url href="https://creativecommons.org/licenses/by-sa/4.0/" visual="creativecommons.org">CC BY-SA 4.0</url>.</p></li>
+          <li><p><xref ref="chap-city-olympics" text="custom">City skyline</xref>: Image generated with Claude (Anthropic), 2026. Watercolor style developed with reference to the work of Roberto Forero, with his permission.</p></li>
+          <li><p><xref ref="sec-closure" text="custom">New York City at night</xref>: <url href="https://commons.wikimedia.org/wiki/File:New_York_City_at_night_HDR.jpg" visual="commons.wikimedia.org">New York City at night HDR</url> by Paulo Barcellos Jr., <url href="https://creativecommons.org/licenses/by-sa/2.0/" visual="creativecommons.org">CC BY-SA 2.0</url>.</p></li>
+        </ul>
+      </appendix>
+
+      <xi:include href="./colophon.ptx"/>
+
+    </backmatter>
+  </book>
+</pretext>

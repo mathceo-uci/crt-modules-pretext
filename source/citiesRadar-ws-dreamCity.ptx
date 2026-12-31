@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="citiesRadar-ws-dreamCity" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Our Dream Town / City</title>
+  <page>
+    <assemblage component="TODO">
+      <title>Add a rule: no category can go above 10?</title>
+      <p>AF, a score can reach 13 (3 + 8 + 2), but this chart and all the city charts end at 10. Suggested rule, here and in the Teaching Guide: <q>No category can go above 10.</q></p>
+    </assemblage>
+
+    <assemblage component="TODO">
+      <title>The first line is new</title>
+      <p>AF, <q>Build your dream city!</q> is not in the source (SW p. 3). Delete this note if it looks ok.</p>
+    </assemblage>
+
+    <p>Build your dream city!</p>
+    <sidebyside widths="56% 40%" margins="0% 0%" valign="middle">
+    <p>
+      <ul>
+      <li>All 5 categories start at value = 3.</li>
+      <li>Roll 5 dice. Reroll lowest. Add each roll to category.</li>
+      <li>
+        <p><alert>New mayor:</alert> When it's time, pass your city to your right. With the city you get, do:
+          <ul>
+            <li><m>-1</m> to one category</li>
+            <li><m>+2</m> to another.</li>
+          </ul>
+        </p>
+      </li>
+      <li>Return it to the owners.</li>
+      <li>Graph your chart!</li>
+      </ul>
+    </p>
+    <tabular halign="center" top="minor" left="minor" right="minor" rowstretch="1.8">
+      <row header="yes" bottom="minor"><cell right="minor">Category</cell><cell right="minor">start</cell><cell right="minor">+dice</cell><cell>Final</cell></row>
+      <row bottom="minor"><cell right="minor">Safety</cell><cell right="minor">3</cell><cell right="minor"><nbsp/></cell><cell><nbsp/></cell></row>
+      <row bottom="minor"><cell right="minor">Freedom</cell><cell right="minor">3</cell><cell right="minor"><nbsp/></cell><cell><nbsp/></cell></row>
+      <row bottom="minor"><cell right="minor">Teen-friendly</cell><cell right="minor">3</cell><cell right="minor"><nbsp/></cell><cell><nbsp/></cell></row>
+      <row bottom="minor"><cell right="minor">Nature</cell><cell right="minor">3</cell><cell right="minor"><nbsp/></cell><cell><nbsp/></cell></row>
+      <row bottom="minor"><cell right="minor">X</cell><cell right="minor">3</cell><cell right="minor"><nbsp/></cell><cell><nbsp/></cell></row>
+    </tabular></sidebyside>
+    <image>
+      <latex-image>
+        <xi:include parse="text" href="tikz/citiesRadar-blankDreamCity.tex"/>
+      </latex-image>
+      <shortdescription>Empty radar chart with scores from 0 to 10 on five axes: Freedom, Teen-friendly, Nature, Safety, and one to decide, with a box for its name.</shortdescription>
+    </image>
+
+    <assemblage component="TODO">
+      <title>check Tikz redrawn chart</title>
+      <p>Compare the chart with SW p. 3. It has ticks on the axes, where the source has dots. Delete this note if it looks ok.</p>
+    </assemblage>
+  </page>
+</worksheet>

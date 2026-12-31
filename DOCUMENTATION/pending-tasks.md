@@ -84,3 +84,11 @@ The first draft has both books and all four worksheets. It follows the TG and SW
 - [ ] Consider building the handouts from the source (see [Handouts built from the source](#handouts-built-from-the-source-all-modules)): the topic cards as a PreTeXt `<handout>`, and the shape cards, extra shape cards and mini murals as standalone LaTeX files. For now a correction has to be made in Google Slides and exported again.
 - [ ] Get the TikZ code of the shapes, the extra shapes and the mini-mural from AF, add it to the module and clean it up. The image map says they were drawn in TikZ, but `external/` has only pictures of them. (Also a TODO note in the module introduction.)
 - [ ] Review the `[[[ … ]]]` text (`grep -rn '\[\[\[' source/ndebeleArt-*.ptx`).
+
+## Cities in Your Radar
+The first draft has both books and all three worksheets. It follows the TG and SW PDFs. The TG deck also has notes, outside the slides, about a revised "Ready" version of the deck; they are not used, and neither is the Spanish workbook. Most open questions are TODO notes in the Teaching Guide and the worksheets. The other tasks are:
+- [ ] Add a cover, `external/citiesRadar-cover.pdf`. Until it exists, `publish.py` publishes the Student Workbook PDF without one. Credit it in the SW image attributions (see [Image attributions](conventions.md#image-attributions-appendix-image-attributions)).
+- [ ] **Before publishing**, correct the city charts, `external/citiesRadar-blm-cityCharts.pdf`, in Google Slides and export them again. The TODO note at the start of City Olympics (`chap-city-olympics`) says what to change and gives new links.
+- [ ] **Before publishing**, decide on "10 degrees hotter" in "Conversation Starters" (`sec-what-matters`). The TODO note there has the sources and a suggestion. The published site leaves out the note and keeps the claim.
+- [ ] Consider building the city charts from the source (see [Handouts built from the source](#handouts-built-from-the-source-all-modules)). The book already draws four of them with the shared radar chart commands in `tikzPreamble.tex`.
+- [ ] Review the `[[[ … ]]]` text (`grep -rn '\[\[\[' source/citiesRadar-*.ptx`).

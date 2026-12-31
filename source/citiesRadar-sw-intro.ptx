@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preface xml:id="preface-introduction-student" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Introduction</title>
+
+  <p><em>Let's use radar charts to analyze data from cities, compare them, and decide which aspects matter most.</em></p>
+
+  <image source="citiesRadar-seattleFestival.jpg" width="100%">
+    <shortdescription>Hundreds of people sit on the grass or walk among tents at a festival in a city park in Seattle, with trees and hills behind.</shortdescription>
+  </image>
+
+  <paragraphs>
+    <title>Overview</title>
+    <sidebyside widths="54% 42%" margins="0% 0%" valign="top">
+      <ol>
+        <li>
+          <title><xref ref="chap-radar-charts" text="title"/></title>
+          <p>Let's learn about radar charts in different situations and learn about ways to compare things using them.</p>
+        </li>
+        <li>
+          <title><xref ref="chap-city-olympics" text="title"/></title>
+          <p>Let's carry out a 12-city olympics, using radar charts, to crown the <q>best</q> city together.</p>
+        </li>
+      </ol>
+      <image>
+        <latex-image>
+          <xi:include parse="text" href="tikz/citiesRadar-chartOverview.tex"/>
+        </latex-image>
+        <shortdescription>Radar chart with six axes, and the scores 2, 6, 9, 10, 8 and 6.</shortdescription>
+      </image>
+    </sidebyside>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Math Topics</title>
+    <ul>
+      <li><p>data analysis</p></li>
+      <li><p>radar charts</p></li>
+      <li><p>averages, centers, and variance</p></li>
+    </ul>
+  </paragraphs>
+
+  <objectives>
+    <title>Enrichment</title>
+    <ul>
+      <li><p>wellbeing in cities</p></li>
+      <li><p>factors of living in cities</p></li>
+    </ul>
+  </objectives>
+</preface>

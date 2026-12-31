@@ -1,0 +1,62 @@
+% Small radar charts of the 16 cities, in three rows of six, and a key with the
+% names of the categories. The scores are the ones of the city charts handout.
+% \radargrid, \radarangle and the colors are in tikzPreamble.tex.
+\begin{tikzpicture}[
+  % ---------- Settings ----------
+  radar=0.9cm,% radius of a chart
+  smallgrid/.style={gray!60, line width=0.3pt},
+  smallshape/.style={radarshape=#1, line width=0.7pt},
+  smallscore/.style={font=\scriptsize\bfseries, inner sep=0pt},
+  smallcity/.style={font=\small, anchor=base},
+  smallcategory/.style={font=\small, inner sep=0pt, outer sep=0.7mm},
+]
+  \def\chartwidth{2.65cm}%  from the center of a chart to the next one
+  \def\chartheight{3.7cm}%  from the center of a chart to the one below it
+  \def\spaceabove{8mm}%     empty space above the first row, in print; the web trims it
+  \def\scoreplace{12.3}%    where the scores go: the circle ends at 10
+  \def\cityplace{15}%       how high the name of the city is
+  \def\radarcount{6}%       number of categories
+
+  % ---------- One small chart ----------
+  % #1 = column, #2 = row, #3 = color, #4 = city, #5 = the six scores
+  \newcommand{\smallchart}[5]{
+    \begin{scope}[xshift=#1*\chartwidth, yshift=-#2*\chartheight]
+      \radargrid{smallgrid}
+      \foreach \score [count=\i] in {#5} {
+        \coordinate (radar\i) at (\radarangle{\i}:\score);
+        \node[smallscore] at (\radarangle{\i}:\scoreplace) {\score};
+      }
+      \draw[smallshape=#3] (radar1) \foreach \i in {2,...,\radarcount} {-- (radar\i)} -- cycle;
+      \node[smallcity] at (0,\cityplace) {#4};
+    \end{scope}
+  }
+
+  % ---------- The cities ----------
+  % Scores in this order: cheap, safe, nature, freedom, culture, teen-friendly
+  \smallchart{0}{0}{radarblue}{Amsterdam}{6, 8, 7, 10, 9, 10}
+  \smallchart{1}{0}{radarblue}{Copenhagen}{3, 9, 9, 10, 6, 10}
+  \smallchart{2}{0}{radarblue}{Zurich}{1, 10, 9, 10, 5, 9}
+  \smallchart{3}{0}{radarpurple}{Singapore}{2, 10, 10, 3, 10, 9}
+  \smallchart{4}{0}{radarpurple}{Tokyo}{5, 10, 5, 7, 4, 10}
+  \smallchart{5}{0}{radarpurple}{Shanghai}{6, 9, 6, 2, 4, 8}
+  \smallchart{0}{1}{radarteal}{San Francisco}{1, 4, 9, 10, 10, 6}
+  \smallchart{1}{1}{radarteal}{Irvine}{2, 10, 8, 9, 6, 4}
+  \smallchart{2}{1}{radarteal}{Santa Ana}{5, 4, 3, 9, 10, 5}
+  \smallchart{3}{1}{radarorange}{Mexico City}{6, 3, 6, 7, 10, 5}
+  \smallchart{4}{1}{radarpink}{Delhi}{10, 4, 4, 5, 10, 4}
+  \smallchart{5}{1}{radargold}{Lagos}{8, 2, 3, 4, 10, 5}
+  \smallchart{0}{2}{radargold}{Cape Town}{6, 2, 10, 8, 9, 4}
+  \smallchart{1}{2}{radarpurple}{Hanoi}{9, 8, 5, 3, 8, 7}
+  \smallchart{2}{2}{radarpurple}{Taipei}{5, 10, 8, 9, 8, 9}
+  \smallchart{3}{2}{radarteal}{Seattle}{2, 6, 9, 10, 8, 6}
+
+  % ---------- The key ----------
+  \begin{scope}[xshift=4.7*\chartwidth, yshift=-2*\chartheight]
+    \radargrid{smallgrid}
+    \foreach \name [count=\i] in {Cheap, Safe, Nature, Freedom, Culture, Teen-friendly}
+      \coordinate[label={[smallcategory]\radarangle{\i}:\name}] (key\i) at (\radarangle{\i}:10);
+  \end{scope}
+
+  % ---------- Empty space above everything ----------
+  \path (current bounding box.north) -- ++(0,\spaceabove);
+\end{tikzpicture}

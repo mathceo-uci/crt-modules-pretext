@@ -1,0 +1,10 @@
+% The tournament sheet, empty. Its commands are in tikzPreamble.tex.
+\begin{tikzpicture}
+  \olympicsgroup{0}{A}{{}/{}, {}/{}, {}/{}, {}/{}}
+  \olympicsgroup{1}{B}{{}/{}, {}/{}, {}/{}, {}/{}}
+  \olympicsgroup{2}{C}{{}/{}, {}/{}, {}/{}, {}/{}}
+  \olympicsmatch{A}{1A/{}, 2B/{}}{}{}
+  \olympicsmatch{B}{1B/{}, 2C/{}}{}{}
+  \olympicsmatch{C}{1C/{}, 2A/{}}{}{}
+  \node[anchor=west, align=left] at (0,0 |- placeA) {Final\\ Three:};
+\end{tikzpicture}

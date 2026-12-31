@@ -94,7 +94,18 @@
     <target name="ndebeleArt-sw-print" format="latex" source="ndebeleArt-sw.ptx" publication="publication-sw.ptx" xsl="custom-latex.xsl">
       <stringparams latex.preamble.late="\input{external/latex/customPreambleLate.tex}"/>
     </target>
-    
+
+    <!-- citiesRadar -->
+    <target name="citiesRadar-tg-web" format="html" source="citiesRadar-tg.ptx" publication="publication-tg.ptx">
+      <stringparams html.css.extra="external/css/custom-tg.css" author.tools="yes"/>
+    </target>
+    <target name="citiesRadar-sw-web" format="html" source="citiesRadar-sw.ptx" publication="publication-sw.ptx" xsl="custom-html-sw.xsl">
+      <stringparams html.css.extra="external/css/custom-sw.css" author.tools="yes"/>
+    </target>
+    <target name="citiesRadar-sw-print" format="latex" source="citiesRadar-sw.ptx" publication="publication-sw.ptx" xsl="custom-latex.xsl">
+      <stringparams latex.preamble.late="\input{external/latex/customPreambleLate.tex}"/>
+    </target>
+
   </targets>
 </project>
 

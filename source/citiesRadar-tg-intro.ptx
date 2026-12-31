@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preface xml:id="preface-intro-instructor" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Module introduction</title>
+
+  <sidebyside widths="50% 45%" margins="0% 0%" valign="middle">
+    <stack>
+      <p>This module involves explorations about data and statistics by introducing <term>radar charts</term>, which show, for a given object, numerical values (<q>scores</q>) in different dimensions (variables or categories), and help us decide how <q>good</q> that thing is.</p>
+      <p>Visualizing an object's data using radar charts is useful, as the area around an origin partially paints a picture of how good the object is, and one can also discuss variability.</p>
+    </stack>
+    <image source="citiesRadar-chartInRing.png">
+      <shortdescription>A radar chart with six axes and scores from 0 to 10. Red curves join the six scores, inside a blue-green ring.</shortdescription>
+    </image>
+  </sidebyside>
+  
+  <p>Students will first be introduced by a simple situation involving scooters and other vehicles to get around, creating their own radar chart with a limited amount of <q>points</q> to distribute and build the scores.</p>
+
+  <p>Most of the module is about using radar charts to make sense of assessing and comparing cities in different categories, some touching culture and social justice. Through a fun tournament, students will learn about different cities around the world, understand their problems and virtues, and dream about what their ideal city looks like. This has many subjective moments and opportunities to debate, both using math, and also in terms of values. Finally, we will discuss about more exact criteria to compare cities, involving weights or other mathematical ideas, and question the data given.</p>
+
+  <sidebyside widths="38% 38%" margins="8% 8%" valign="middle">
+    <image source="citiesRadar-skaterCrew.jpg">
+      <shortdescription>A large group of teenagers with skateboards in front of a wall with graffiti.</shortdescription>
+    </image>
+    <image source="citiesRadar-friends.jpg">
+      <shortdescription>Four friends smile, arm in arm, under a city bridge.</shortdescription>
+    </image>
+  </sidebyside>
+
+  <paragraphs>
+    <title>Overview</title>
+    <ol>
+      <li>
+        <title><xref ref="chap-radar-charts" text="title"/></title>
+        <p>We introduce radar charts as visuals that <q>paint a picture</q> of something in various categories (dimensions), make sense of them, and use them to decide between things by comparing the categories. We also discuss about what goes into imagining our dream city to live.</p>
+      </li>
+      <li>
+        <title><xref ref="chap-city-olympics" text="title"/></title>
+        <p>We select 12 out of 16 initial cities, randomly split them in three groups of four, and play a tournament using radar charts (with 6 categories of 1-10 scores) to decide the winner, discussing social and cultural aspects along the way.</p>
+      </li>
+    </ol>
+  </paragraphs>
+
+  <objectives>
+    <title>Math</title>
+    <dl>
+      <li>
+        <title>Understand Radar Charts</title>
+        <ul>
+          <li><p>We will learn how to read a radar chart, explaining the information that it contains, and interpreting the area covered in terms of <q>how good</q> the object is.</p></li>
+          <li><p>We will learn to create radar charts that can help us express our preferences about an object in terms of the categories.</p></li>
+        </ul>
+      </li>
+      <li>
+        <title>Compare Radar Charts</title>
+        <p>We will learn how to compare two or more radar charts in various ways, deciding and justifying which of the two associated objects is better.</p>
+      </li>
+    </dl>
+  </objectives>
+
+  <assemblage component="TODO">
+    <title>Do these enrichment goals belong to this module?</title>
+    <p>They talk about agreements and the principles of the quarter's meetings (TG p. 8), and none mentions cities. They may come from another module.</p>
+  </assemblage>
+
+  <objectives>
+    <title>Enrichment</title>
+    <dl>
+      <li>
+        <title>Appreciate</title>
+        <p>We will appreciate the life stories of students and mentors, and respect our differences.</p>
+      </li>
+      <li>
+        <title>Empower</title>
+        <p>We will empower mentors and students to ask lots of questions and participate, all in a positive environment.</p>
+      </li>
+      <li>
+        <title>Frame</title>
+        <p>We will frame the principles upon which we will be having all our quarter's meetings, and discuss why this is important.</p>
+      </li>
+      <li>
+        <title>Encourage</title>
+        <p>We will encourage everyone to follow our agreements with kindness, but with persistence.</p>
+      </li>
+    </dl>
+  </objectives>
+</preface>

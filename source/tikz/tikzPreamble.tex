@@ -2,6 +2,7 @@
 \usetikzlibrary{calc,positioning,matrix,arrows,arrows.meta}
 \usetikzlibrary{shapes,decorations,shadows,fadings,patterns}
 \usetikzlibrary{decorations.markings}
+\usetikzlibrary{chains}% each node goes next to the one before it
 % ----- Global Colors ----------
 \definecolor{treeblue}{RGB}{30,63,190} % Cobalt blue for the diaMuertos counting tree (sec-how-many).
 % ------ Global font setting -------------------
@@ -151,6 +152,137 @@
     \draw[progressaround=1.5] (main.west) to (use);% further left, clear of the next one
     \draw[progressaround=0.5] (new.west)  to (use);
     \draw[progressarrow] ([xshift=\progressindent]new.south west) |- (justify);},
+}
+% ---------- Radar charts --------------------------
+% Used by the citiesRadar-chart* and citiesRadar-blank* pictures. In a picture, write:
+%   \begin{tikzpicture}[radar]
+%     \radarchart{radarblue}{Speed/4, Safety/5, Portability/9, Style/8}
+% for a chart with scores, or
+%   \begin{tikzpicture}[radar=5cm]
+%     \radarblank{Speed, Safety, Portability, Style}
+% for an empty one. The length is the radius of the chart. The categories go
+% clockwise, and there can be any number of them. Scores go from 0 to 10.
+\def\radarstart{90}% angle of the first category; 90 is straight up
+% The colors of the city charts handout
+\definecolor{radarteal}{HTML}{2A8C7E}
+\definecolor{radarpink}{HTML}{BE4F6E}
+\definecolor{radarblue}{HTML}{3874BA}
+\definecolor{radargold}{HTML}{B49014}
+\definecolor{radarpurple}{HTML}{785AB0}
+\definecolor{radarorange}{HTML}{D27236}
+\tikzset{
+  % One unit is one point of the score.
+  radar/.style={x=0.1*#1, y=0.1*#1}, radar/.default=2.2cm,
+  radarline/.style={gray!70, line width=0.75pt},% rings and axes of a chart with scores
+  radarshape/.style={draw=#1, fill=#1, fill opacity=0.3, line width=1pt, line join=round},
+  radardot/.style={circle, fill=black, inner sep=0pt, minimum size=1.3mm},
+  radartick/.style={fill=black, inner sep=0pt, minimum width=0.8pt, minimum height=2mm},% a short line across an axis
+  radarlabel/.style={align=center, inner sep=0pt, outer sep=1.5mm},% outer sep = space to the circle
+  radarnumber/.style={fill=white, font=\small, text=black!60, inner sep=0.5mm},% numbers of the rings
+}
+% ----- Pieces used by both kinds of chart -----
+% \radarcount is the number of categories in the list #1.
+\newcommand{\radarcountnames}[1]{\foreach \name [count=\i] in {#1} {\xdef\radarcount{\i}}}
+% The direction of axis number #1. The axes go clockwise, evenly spaced.
+\newcommand{\radarangle}[1]{{\radarstart-360/\radarcount*(#1-1)}}
+% The text at the end of an axis: the name #1, if there is one, above the score #2.
+\newcommand{\radartext}[2]{\if\relax#1\relax\else#1\\ \fi\textbf{#2}}
+% The rings and the axes, drawn with the style #1.
+\newcommand{\radargrid}[1]{
+  \foreach \ring in {2,4,...,10} \draw[#1] (0,0) circle[radius=\ring];
+  \foreach \i in {1,...,\radarcount} \draw[#1] (0,0) -- (\radarangle{\i}:10);
+}
+% ----- A chart with scores: #1 = color, #2 = list of category/score -----
+% For a category without a name, write {}, as in {}/8. Then only its score shows.
+\newcommand{\radarchart}[2]{
+  \radarcountnames{#2}
+  \radargrid{radarline}
+  % The categories and their scores, and a point (radar1), (radar2)... for each score.
+  \foreach \name/\score [count=\i] in {#2} {
+    \coordinate[label={[radarlabel]\radarangle{\i}:\radartext{\name}{\score}}] (axis\i) at (\radarangle{\i}:10);
+    \coordinate (radar\i) at (\radarangle{\i}:\score);
+  }
+  % The numbers of the rings, halfway between the last axis and the first.
+  % They come before the colored shape, so that it is drawn over their white background.
+  \foreach \ring in {2,4,...,10}
+    \node[radarnumber] at ({\radarstart+180/\radarcount}:\ring) {\ring};
+  % The colored shape, then the dots on top of it.
+  \filldraw[radarshape=#1] (radar1) \foreach \i in {2,...,\radarcount} {-- (radar\i)} -- cycle;
+  \node[radardot] at (0,0) {};
+  \foreach \i in {1,...,\radarcount} \node[radardot] at (radar\i) {};
+}
+% ----- An empty chart: #1 = list of categories, with {} for one without a name -----
+\newcommand{\radarblank}[1]{
+  \radarcountnames{#1}
+  \radargrid{line width=0.8pt}
+  % The categories, with their labels named (label1), (label2)..., and a tick for each score from 1 to 10, turned to cross its axis.
+  \foreach \name [count=\i] in {#1} {
+    \coordinate[label={[radarlabel, outer sep=2.2mm, name=label\i]\radarangle{\i}:\name}] (axis\i) at (\radarangle{\i}:10);
+    \foreach \score in {1,...,10} \node[radartick, rotate=\radarangle{\i}] at (\radarangle{\i}:\score) {};
+  }
+  % The numbers of the rings, to the left of the first axis.
+  \foreach \ring in {2,4,...,10}
+    \node[radarnumber, text=black]
+      at ([shift={(\radarstart+90:3.5mm)}]\radarstart:\ring) {\ring};
+}
+% ---------- The City Olympics: the tournament sheet --------------------------
+% Used by the citiesRadar-olympics* pictures: the blank sheet and the example.
+% For each of the three groups, a picture has:
+%   \olympicsgroup{0}{A}{{}/Delhi, 1/Taipei, {}/San Francisco, 2/Mexico City}
+%   \olympicsmatch{A}{1A/Taipei, 2B/Zurich}{Taipei}{2}
+% Everything is placed below the thing before it. For the blank sheet, write {}.
+% ----- Sizes -----
+\def\olympicscolumn{4.8cm}%    width of a column
+\def\olympicscolumngap{0.45cm}% space between columns
+\def\olympicscode{1.1cm}%      width of the small boxes, such as 1A
+\def\olympicsboxgap{1mm}%      space between the small box and the long one
+\def\olympicsrowgap{2mm}%      space between rows
+\def\olympicsmatchgap{9mm}%    space between a group and its match
+\def\olympicsarrow{8.5mm}%     length of the arrow, with the space around it
+% ----- Styles -----
+\colorlet{olympicsanswer}{purple}% what students write: ranks, cities, winners and places
+\tikzset{
+  % The text height and depth line up the words, with or without a letter like p.
+  olympicsbox/.style={workspaceboxstyle, minimum height=0.85cm, inner sep=0pt, outer sep=0pt,
+                      text height=1.5ex, text depth=0.25ex},
+  olympicsrows/.style={start chain=#1 going below, node distance=\olympicsrowgap},% a chain named #1
+  olympicswrite/.style={olympicsbox, text=olympicsanswer},% a box that students write in
+  olympicssmall/.style={olympicsbox, minimum width=\olympicscode, anchor=north west},
+  olympicscity/.style={olympicswrite, minimum width=\olympicscolumn-\olympicscode-\olympicsboxgap},
+  olympicswinner/.style={olympicswrite, minimum width=0.75*\olympicscolumn, anchor=north},
+  olympicsplace/.style={olympicswrite, minimum width=0.85cm, xshift=0.6cm},% to the right, to fit the word "place"
+  olympicstitle/.style={anchor=base west, yshift=2.5mm},% above the first row
+  olympicsnext/.style={workspaceborder, line width=2.5pt, shorten <=2mm, shorten >=1mm,
+                       -{Triangle[length=2.5mm, width=4mm]}},
+}
+% ----- The text of a small box in a group, such as 1A -----
+% #1 = rank, which students write, #2 = letter of the group, which is printed.
+% The rank always takes 1em, even when it is empty: this leaves room to write it.
+\newcommand{\olympicsrank}[2]{\makebox[1em][r]{\textcolor{olympicsanswer}{\textbf{#1}}}#2}
+% ----- One row: #1 = text of the small box, #2 = text of the long one -----
+% The small boxes of a group are a chain: TikZ puts each one below the one
+% before it, and names them (A-1), (A-2)... The last one is also (A-end).
+\newcommand{\olympicsrow}[2]{
+  \node[olympicssmall, on chain] {#1};
+  \node[olympicscity, right=\olympicsboxgap of \tikzchaincurrent] {#2};
+}
+% ----- A group: #1 = column, from 0 to 2, #2 = letter, #3 = list of rank/city -----
+\newcommand{\olympicsgroup}[3]{
+  \begin{scope}[xshift=#1*(\olympicscolumn+\olympicscolumngap), olympicsrows=#2]
+    \foreach \rank/\city in {#3} {\olympicsrow{\olympicsrank{\rank}{#2}}{\city}}
+  \end{scope}
+  \node[olympicstitle] at (#2-1.north west) {rank};
+  \node[olympicstitle, xshift=\olympicscode+\olympicsboxgap] at (#2-1.north west) {Group #2};
+}
+% ----- The match below group #1: #2 = list of code/city, #3 = winner, #4 = its place -----
+\newcommand{\olympicsmatch}[4]{
+  \begin{scope}[shift={([yshift=-\olympicsmatchgap]#1-end.south west)}, olympicsrows=match#1]
+    \foreach \code/\city in {#2} {\olympicsrow{\code}{\city}}
+  \end{scope}
+  \draw[olympicsnext] ([xshift=0.5*\olympicscolumn]match#1-end.south west)
+    -- ++(0,-\olympicsarrow) node[olympicswinner] (winner#1) {#3};
+  \node[olympicsplace, below=3mm of winner#1] (place#1) {#4};
+  \node[left=1mm of place#1] {place};
 }
 % ---------- placeholder for a restricted image --------------------------
 % Stands in for an image whose license does not allow sharing yet, so the

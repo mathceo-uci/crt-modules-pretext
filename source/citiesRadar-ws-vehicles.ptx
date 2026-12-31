@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xml:id="citiesRadar-ws-vehicles" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Radar Charts for Vehicles</title>
+  <page>
+    <assemblage component="TODO">
+      <title>The title of this worksheet is new</title>
+      <p>AF, the two pages have no title in the source (SW pp. 1, 2). This one is from the slide in the Warm Up video (TG p. 15). Delete this note if it looks ok.</p>
+    </assemblage>
+
+    <!-- The widths and margins center each vehicle above its chart. -->
+    <sidebyside valign="top">
+      <p>Sidewalk Surfer (Pro Scooter)</p>
+      <p>Street Flyer (Fixie Bike)</p>
+    </sidebyside>
+    <sidebyside widths="13% 28%" margins="17.5% 7%" valign="bottom">
+      <image source="citiesRadar-scooter.png">
+        <shortdescription>A scooter with a low deck, two small wheels and a tall handlebar.</shortdescription>
+      </image>
+      <image source="citiesRadar-fixieBike.png">
+        <shortdescription>A purple bike with two large wheels.</shortdescription>
+      </image>
+    </sidebyside>
+    <sbsgroup widths="50% 50%" margins="0% 0%">
+      <sidebyside valign="top">
+          <image>
+            <latex-image>
+              <xi:include parse="text" href="tikz/citiesRadar-chartSidewalkSurfer.tex"/>
+            </latex-image>
+            <shortdescription>Radar chart of the Sidewalk Surfer. Speed 4, Safety 5, Portability 9, Style 8.</shortdescription>
+          </image>
+          <image>
+            <latex-image>
+              <xi:include parse="text" href="tikz/citiesRadar-chartStreetFlyer.tex"/>
+            </latex-image>
+            <shortdescription>Radar chart of the Street Flyer. Speed 9, Safety 7, Portability 3, Style 6.</shortdescription>
+          </image>
+      </sidebyside>
+    </sbsgroup>
+
+    <exercise xml:id="ex-notice-wonder" workspace="4cm">
+      <statement>
+        <p>What do you notice? What do you wonder?</p>
+      </statement>
+    </exercise>
+  </page>
+
+  <page>
+    <exercise xml:id="ex-new-vehicle">
+      <statement>
+        <p>Create a new vehicle, deciding the scores. Graph them!</p>
+        <!-- The widths of the pictures give all three the same height. -->
+        <sidebyside widths="26% 26% 6.7% 12.5% 18.8%" margins="0% 0%" valign="middle">
+          <p>Sum of scores must be<nbsp/><alert>28</alert>. Be ready to share!</p>
+          <tabular halign="center" top="minor" left="minor" right="minor" rowstretch="1.5">
+            <row header="yes" bottom="minor"><cell right="minor">Category</cell><cell>Score</cell></row>
+            <row bottom="minor"><cell right="minor">Style</cell><cell><nbsp/></cell></row>
+            <row bottom="minor"><cell right="minor">Speed</cell><cell><nbsp/></cell></row>
+            <row bottom="minor"><cell right="minor">Safety</cell><cell><nbsp/></cell></row>
+            <row bottom="minor"><cell right="minor">Portability</cell><cell><nbsp/></cell></row>
+            <row bottom="minor"><cell right="minor">Average</cell><cell>7</cell></row>
+          </tabular>
+          <image source="citiesRadar-inlineSkate.png" decorative="yes"/>
+          <image source="citiesRadar-miniBike.png" decorative="yes"/>
+          <image source="citiesRadar-goKart.png" decorative="yes"/>
+        </sidebyside>
+        <image>
+          <latex-image>
+            <xi:include parse="text" href="tikz/citiesRadar-blankVehicle.tex"/>
+          </latex-image>
+          <shortdescription>Empty radar chart with scores from 0 to 10 on four axes: Speed, Safety, Portability and Style.</shortdescription>
+        </image>
+      </statement>
+    </exercise>
+  </page>
+</worksheet>

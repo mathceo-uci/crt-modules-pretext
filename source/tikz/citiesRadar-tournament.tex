@@ -1,0 +1,65 @@
+% How the tournament works: three groups of four cities, then three matches,
+% then a final with three cities. Each thing is placed below the one before it.
+\begin{tikzpicture}[
+  % ---------- Settings ----------
+  % A city, and one of the four cities that start in a group
+  city/.style={draw=cityborder, line width=0.8pt, rounded corners=2pt,
+               top color=cityfill, bottom color=cityfill!20!white,
+               minimum size=\citysize, inner sep=0pt},
+  start/.style={city, top color=tourneyblue, bottom color=tourneyblue, draw=tourneyblue},
+  % Two cities side by side, hanging from the same point
+  leftcity/.style={anchor=north east, xshift=-0.75mm},
+  rightcity/.style={anchor=north west, xshift=0.75mm},
+  % The winner of a match, below the two cities that play it
+  winner/.style={city, anchor=north, yshift=-6mm},
+  % The final: an oval around the three cities, that grows with them
+  final/.style={ellipse, draw=tourneyblue, line width=1pt, anchor=north,
+                minimum width=6.4*\citysize, minimum height=2*\citysize},
+  % The sentence below each stage. inner ysep = space above it
+  explain/.style={anchor=north, align=center, text width=12cm, font=\itshape, inner ysep=2.5mm},
+  % The thick arrow from a group to its two best cities
+  next/.style={gray, line width=2.5pt, shorten <=2mm, shorten >=2mm,
+               -{Triangle[length=2.5mm, width=4mm]}},
+]
+  \definecolor{cityfill}{HTML}{E8F5E9}%    a city: light green
+  \definecolor{cityborder}{HTML}{2E7D32}%  its border: darker green
+  \definecolor{tourneyblue}{RGB}{30,63,190}% the cities at the start, and the oval
+  \def\citysize{0.75cm}%  side of the square of a city
+  \def\groupwidth{4.2cm}% from the middle of a group to the middle of the next one
+  \def\arrowlength{1cm}%  including the space above and below the arrow
+  \def\stagegap{4mm}%    extra space before the next stage
+
+  % ---------- 1. The groups ----------
+  \foreach \group [count=\i] in {A, B, C} {
+    \node (group\group) at (\i*\groupwidth, 0) {Group \group};
+    \node[start, leftcity]  (left)  at (group\group.south) {};
+    \node[start, rightcity] (right) at (group\group.south) {};
+    \node[start, below=1.5mm of left]  (left)  {};
+    \node[start, below=1.5mm of right] (right) {};
+    \draw[next] (left.south -| group\group) -- ++(0,-\arrowlength) coordinate (tip);
+    \node[city, leftcity]  (first\group) at (tip) {1\group};
+    \node[city, rightcity]               at (tip) {2\group};
+  }
+  \node[explain] (rank) at (firstB.south -| groupB)
+    {All together, rank the top 2 cities in each group.};
+  \coordinate[below=\stagegap of rank] (matches);
+
+  % ---------- 2. The matches ----------
+  \foreach \group/\one/\two/\winner in {A/1A/2B/X, B/1B/2C/Y, C/1C/2A/Z} {
+    \node[city, leftcity]  (one) at (matches -| group\group) {\one};
+    \node[city, rightcity] (two) at (matches -| group\group) {\two};
+    \node[winner] (\winner) at (one.south -| group\group) {\winner};
+    \draw (one.south) -- (\winner) (two.south) -- (\winner);
+  }
+  \node[explain] (decide) at (Y.south)
+    {All together, decide the winner in each ``match''.};
+  \coordinate[below=\stagegap of decide] (thefinal);
+
+  % ---------- 3. The final ----------
+  \node[final] (final) at (thefinal) {};
+  \node[city] (Y) at (final) {Y};
+  \node[city, left=3mm of Y]  {X};
+  \node[city, right=3mm of Y] {Z};
+  \node[explain] at (final.south)
+    {From the three finalists X, Y, Z, decide which city gets the gold. Use more solid criteria.};
+\end{tikzpicture}
